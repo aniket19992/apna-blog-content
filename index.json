@@ -1,23 +1,4 @@
 {
  "version": 1,
- "posts": [
-  {
-   "slug": "ai-chatbot-for-customer-support-guide",
-   "name": "Support chatbots",
-   "title": "AI Chatbot for Customer Support: A Plain Guide",
-   "excerpt": "What an AI chatbot for customer support can and cannot do for a small Indian business: real costs, human handover, WhatsApp and privacy duties.",
-   "section": "Automation",
-   "tags": [
-    "ai chatbot",
-    "customer support",
-    "whatsapp",
-    "dpdp act",
-    "automation"
-   ],
-   "date": "26 November 2026",
-   "imageAlt": "A woman and a colleague review a printed sheet together at a small support desk in an office.",
-   "minutes": 9,
-   "publishedAt": "2026-11-26T16:49:37+05:30"
-  }
- ]
+ "posts": []
 }
