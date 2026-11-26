@@ -1,0 +1,245 @@
+{
+ "name": "CRM for service business",
+ "title": "Best CRM for a Growing Service Business",
+ "excerpt": "How to choose the best CRM for a growing service business in India: five options by team size, the real monthly cost, and what the DPDP Act means.",
+ "slug": "best-crm-for-a-growing-service-business",
+ "section": "Product",
+ "tags": [
+  "CRM",
+  "service business",
+  "Zoho CRM",
+  "HubSpot",
+  "DPDP Act",
+  "small business India"
+ ],
+ "sections": [
+  {
+   "id": "how-to-choose",
+   "title": "How to choose before you compare names",
+   "navLabel": "How to choose",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many lists of the best CRM for a growing service business are written by the vendor that ranks itself first. We will not give you a single winner, because the right pick depends on how many people touch a customer record and how much you are willing to pay each month. What we can give you is a way to choose and five realistic options to test."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A service business, such as a repair company, a clinic group, an agency, a coaching centre or a field-service team, usually needs the same few things from a CRM. It needs one place for every enquiry, a clear record of who is following up with whom, reminders so that quotes do not go cold, and a simple view of what is won, lost and pending. Anything beyond that is a nice extra until your team grows."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Before you open any pricing page, answer three questions on paper. How many people will log in today and a year from now? How many enquiries come in each month, and from which channels? Who will own the CRM, meaning who cleans the data and trains new joiners? If nobody owns it, even the best tool is likely to struggle within a quarter."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Count the logins",
+       "text": "List everyone who needs to see or edit a customer record. Include the person who answers phones and the owner who only wants to look at reports."
+      },
+      {
+       "title": "Map your pipeline",
+       "text": "Write your stages in plain words, for example enquiry, site visit, quote sent, confirmed, delivered. If you need more than one pipeline, a free plan may not be enough."
+      },
+      {
+       "title": "List your channels",
+       "text": "Note where leads arrive: calls, website forms, WhatsApp, referrals. Ask each vendor how those reach the CRM without someone copying them by hand."
+      },
+      {
+       "title": "Name an owner",
+       "text": "Pick one person responsible for fields, stages and clean-up. Give them an hour a week."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "five-options",
+   "title": "Five options worth testing",
+   "navLabel": "Five options",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Below are five options that come up often for small and growing Indian teams. Prices and limits change, and the figures here come from third-party sources, so treat them as a guide and confirm on each vendor's own pricing page before you decide."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "1. Zoho CRM free edition",
+       "text": "Zoho offers a free edition for up to 3 users. It suits a founder and two colleagues who need a shared lead list and follow-ups. The catch is the cap: the day a fourth person joins, you are looking at a paid plan."
+      },
+      {
+       "title": "2. Zoho CRM paid editions",
+       "text": "Third-party sources put the paid editions at roughly Rs 800 (Standard), Rs 1,400 (Professional), Rs 2,400 (Enterprise) and Rs 2,600 (Ultimate) per user per month when billed annually, with 18% GST on top. Monthly billing costs more. One source says the Zoho India page may show dollars rather than rupees, so check which currency you are quoted."
+      },
+      {
+       "title": "3. HubSpot free CRM",
+       "text": "HubSpot's free CRM has no expiry date, but sources describe tight limits: two users, 1,000 contacts, one pipeline, and HubSpot branding on emails. Sources disagree on what the 1,000 contact limit counts, so check HubSpot's free CRM page to see whether it applies to all contacts or only to marketing contacts. Workflows are not in the free tier. Older guides mention far higher limits, so do not trust an article that says unlimited users. HubSpot's paid prices were reported inconsistently, so we are not quoting one."
+      },
+      {
+       "title": "4. Zoho Bigin",
+       "text": "Bigin is a lighter product from Zoho. Its free plan covers 1 user, and the Express plan is about Rs 400 per user per month billed yearly, plus GST, according to one source. Confirm the current rate on Zoho's Bigin page. It suits a very small team that mainly needs a simple pipeline and not much else."
+      },
+      {
+       "title": "5. Flat team-based plans from Indian vendors",
+       "text": "Some Indian tools charge per team and not per seat. One vendor blog says its plan covers up to 5 members at Rs 499 per month, or up to 15 members at Rs 999 per month. That is the vendor's own claim, so check the live page. Flat pricing can work out cheaper for a team of six to fifteen, if the features match what you listed earlier."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "We have not ranked these, and that is deliberate. A three-person plumbing business and a fifteen-person agency should not end up with the same answer."
+    }
+   ]
+  },
+  {
+   "id": "real-cost",
+   "title": "Working out the real monthly cost",
+   "navLabel": "Real cost",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The number on the pricing page is rarely the number on your bill. Three things change it, and a growing business should work through all three before signing."
+    },
+    {
+     "kind": "paragraph",
+     "text": "First, billing cycle. A per-user price quoted for annual billing is lower than the monthly price. One source puts Zoho's monthly rates between Rs 1,300 and Rs 3,200 per user, against the annual figures above. If you are not sure you will keep the tool for a year, ask what you pay to start monthly and switch later."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Second, GST. Sources say 18% GST is added on top of listed prices. A Rs 800 plan is therefore not Rs 800 on your invoice. If your business can claim input credit, the effect on you is different, and that is a question for your tax adviser."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Third, add-ons. Vendors may charge extra for premium support, additional team licences and paid setup or onboarding. We are not quoting amounts, because they differ by vendor and plan. Ask each vendor for a full written quote that lists them, and not just the headline price."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A simple test: multiply the per-user monthly price by the number of logins you counted for next year, then add 18% GST and any support fee the vendor quotes. That gives you a monthly figure. To get an annual total, multiply it by twelve and add any one-off setup fee once. Compare the annual total across your shortlist. If WhatsApp matters to you, also ask how each tool connects to it and how messages are billed, because we have not covered those costs here and they differ by vendor."
+    },
+    {
+     "kind": "diagram",
+     "title": "From pricing page to real monthly cost",
+     "steps": [
+      "Per-user price",
+      "Pick billing cycle",
+      "Multiply by logins",
+      "Add 18% GST",
+      "Add support and setup"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "title": "Mistakes that make a CRM fail",
+   "navLabel": "Common mistakes",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The tool is rarely the reason a CRM fails. The habits around it are. These are the warning signs we recommend you watch for in the first ninety days."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Leads are still tracked in a personal notebook or a WhatsApp group, with the CRM updated only on Fridays.",
+      "Every salesperson uses different stage names, so the pipeline report means nothing.",
+      "The free plan is full and people share one login to avoid paying for a seat.",
+      "Nobody owns the CRM, so duplicate contacts and old deals pile up.",
+      "You chose the tool because a ranking list named it best, without testing it on ten real enquiries.",
+      "Customer data sits in the CRM, but nobody has checked what consent was taken or why the data is held."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A common mistake is trying to configure everything on day one. Start with one pipeline, five or six stages and three required fields: name, phone and source. Add automation only after the team uses the basics daily. Teams that skip this stage tend to end up with a complicated setup that nobody trusts."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Another is picking the cheapest plan and ignoring the cap. If your team will be four people in six months, a free plan for three users is a short trial, not a long-term choice. Plan for the size you will be."
+    }
+   ]
+  },
+  {
+   "id": "customer-data",
+   "title": "Customer data and the DPDP Act",
+   "navLabel": "Customer data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A CRM is a store of personal data. According to the sources we reviewed, India's Digital Personal Data Protection Act can apply to organisations that process digital personal data in India, or that offer goods or services to people in India, and is not limited to large firms. A business that collects customer data is described as a data fiduciary. Read the Act itself or ask a lawyer to confirm how it applies to you, as this is not legal advice."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In practice, the Act describes consent as free, specific, informed, unconditional and unambiguous, given by a clear affirmative action. Notice should list what data you collect and why. Sources say the DPDP Rules were published in November 2025, with most obligations, including notice, security, breach notification and data rights, applying from 13 May 2027. Confirm the dates in the official notification."
+    },
+    {
+     "kind": "paragraph",
+     "text": "What does this mean for choosing a CRM? Ask a few practical questions. Can you record where a contact came from and what they agreed to? Can you delete or export one person's record when asked? Can you limit who on your team sees which records? Where does the vendor store the data? One source says Zoho uses an India data centre, but that is not verified, so ask any vendor directly."
+    }
+   ]
+  },
+  {
+   "id": "decide-and-faq",
+   "title": "A simple way to decide, and common questions",
+   "navLabel": "Decide and FAQ",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Shortlist two tools. Load the same fifty real contacts into both. Let the people who will use it daily run a week of actual follow-ups. Ask them which one they opened without being told to. That answer is worth more than any ranking."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Is a free CRM enough for a growing service business?",
+       "a": "It can be for the first few people. The free plans described above are capped, for example at three users on one and two users and 1,000 contacts on another. Once you cross the cap you move to a paid plan, so budget for that."
+      },
+      {
+       "q": "Why is the price on my invoice higher than the pricing page?",
+       "a": "Listed prices are often for annual billing and before 18% GST. Monthly billing, support plans and setup can add more. Ask for a full quote."
+      },
+      {
+       "q": "Do I need a CRM that connects to WhatsApp?",
+       "a": "If most of your enquiries arrive there, yes, it is worth asking. Check how each tool connects and how messages are billed, because charges vary by vendor and provider."
+      },
+      {
+       "q": "Does the DPDP Act apply to a small business?",
+       "a": "Sources describe it as applying to organisations processing digital personal data, not only large firms, with scope depending on where the processing happens or whether you offer goods or services to people in India. Check the Act or ask a lawyer for your case."
+      },
+      {
+       "q": "When should we switch from a simple tool to a bigger CRM?",
+       "a": "When you need more than one pipeline, automated follow-ups, or reports across teams, and your current plan cannot do them. Until then, a simple tool used daily beats a large one used rarely."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How to automate WhatsApp messages for business",
+       "to": "/blogs/how-to-automate-whatsapp-messages-for-business"
+      },
+      {
+       "text": "AI chatbot for customer support: a plain guide",
+       "to": "/blogs/ai-chatbot-for-customer-support-guide"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you want help connecting a CRM to your enquiry channels and follow-up process, tell us how your team works today.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "26 November 2026",
+ "imageAlt": "A small team of office workers in India discussing client work around a table in a bright office."
+}
