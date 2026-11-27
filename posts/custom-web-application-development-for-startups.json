@@ -1,0 +1,241 @@
+{
+ "name": "Custom web apps",
+ "title": "Custom Web App Development for Startups",
+ "excerpt": "A plain guide to custom web application development for startups in India: scope, cost drivers, GST, data protection and how to compare vendors.",
+ "slug": "custom-web-application-development-for-startups",
+ "section": "Web",
+ "tags": [
+  "custom web application",
+  "startups",
+  "MVP",
+  "GST",
+  "DPDP",
+  "software development India"
+ ],
+ "sections": [
+  {
+   "id": "what-it-means",
+   "title": "What custom web application development means for a startup",
+   "navLabel": "What it means",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Custom web application development for startups means building software that runs in the browser and is designed around your specific business process, rather than bending your process to fit a readymade tool. It could be a customer portal, a booking system, an internal dashboard, a marketplace or the first version of a product you plan to sell."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The word custom is where most confusion starts. A founder may expect a finished product, while a vendor may be quoting only a first working version. Before you ask anyone for a price, it helps to be clear about what you are actually buying: a tested first release that real users can use, with a defined list of features, and a plan for what happens after launch."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A simple test helps. If a good off-the-shelf tool, such as a CRM or a form builder with some automation, covers eighty percent of what you need, start there. Build custom only when the process itself is your advantage, when the data model is unusual, or when you plan to charge customers for the software."
+    }
+   ]
+  },
+  {
+   "id": "cost-drivers",
+   "title": "What actually decides the price",
+   "navLabel": "Cost drivers",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Price pages online give very wide ranges. Vendor articles we reviewed quote figures anywhere from a few lakh rupees to several tens of lakh for a custom web app in India. All of them come from sellers, and none is an independent benchmark, so treat them only as a sign that the price depends heavily on scope. Ask every vendor for a written quote tied to a written feature list."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Number of user roles",
+       "text": "An app with one type of user is far simpler than one with customers, staff, managers and admins, each seeing different screens and permissions."
+      },
+      {
+       "title": "Integrations",
+       "text": "Payments, WhatsApp, accounting software, email and government or bank APIs each add design, testing and ongoing upkeep."
+      },
+      {
+       "title": "Custom design",
+       "text": "A tidy, standard interface costs less than a heavily branded design with custom animations and many unique screens."
+      },
+      {
+       "title": "Data and reports",
+       "text": "Dashboards, exports and imports of old data take more effort than founders usually expect."
+      },
+      {
+       "title": "Security and access control",
+       "text": "Login, password reset, role permissions and activity logs need to be done carefully, and they take time."
+      },
+      {
+       "title": "Who owns the pieces",
+       "text": "Whether hosting, domain, third-party licences and first-year support are inside the quote or billed separately changes the real total."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Two quotes that differ by a factor of three are rarely comparing the same thing. One may include design, testing and a month of fixes after launch. The other may include only code. Put both on the same checklist before you decide which is cheaper."
+    }
+   ]
+  },
+  {
+   "id": "quote-checklist",
+   "title": "Taxes, upkeep and the costs outside the quote",
+   "navLabel": "Tax and upkeep",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Several secondary sources put GST on custom software development at 18 percent, commonly under SAC 998314. Within a state this is usually split into 9 percent CGST and 9 percent SGST, and across states it is charged as 18 percent IGST. Source pages disagree on the exact SAC code for custom development versus consulting, so ask your accountant to confirm the code and rate against the current CBIC schedule before you sign."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If your business is GST registered, you can normally claim the tax back as input tax credit. Whether you can depends on your own registration and on the invoice being in order, so confirm this with your accountant rather than assuming it. If you are not registered, GST is a real cost and should be in your budget from the start."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Plan for upkeep too. Some vendor guides suggest budgeting roughly 15 to 20 percent of the build cost per year for maintenance. That is a vendor rule of thumb, not a standard, but the principle is sound: software needs security updates, bug fixes, hosting and small changes after launch. Ask each vendor what monthly or yearly support costs and what it covers. Hosting and cloud costs depend on your traffic and provider, so check current rates directly."
+    }
+   ]
+  },
+  {
+   "id": "data-protection",
+   "title": "Data protection once your app holds customer data",
+   "navLabel": "Data protection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The moment your app collects names, phone numbers, emails or health or financial details, you take on duties under India's data protection law. The Digital Personal Data Protection Rules, 2025 were notified on 13 November 2025, and they apply in phases. Law-firm summaries mention 13 November 2026 for one early rule and 13 May 2027 for the main obligations. We could not tie those dates to the gazette here, so please check the official text or ask a lawyer. This is not legal advice."
+    },
+    {
+     "kind": "paragraph",
+     "text": "What this means for the build is practical. Decide early what data you truly need, because data you never collect cannot leak. Plan how a user gives and withdraws consent, how they can ask for their data to be corrected or deleted, and who in your company handles such requests. These are far cheaper to design in at the start than to bolt on later."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The vendor cannot say where your data will be stored and who can access it.",
+      "There is no plan for user consent, data deletion or access requests.",
+      "Everyone on the team shares one admin login.",
+      "Backups are not mentioned, or nobody has tested restoring one.",
+      "The quote has no line for security fixes after launch."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how-to-start",
+   "title": "How to go from idea to first release",
+   "navLabel": "Getting started",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Timelines quoted online conflict: vendor pages say anything from four weeks to four months for a simple first version. Treat those as marketing, not promises. Your actual timeline depends on how clear your scope is and how quickly you can give feedback. The surest way to shorten a project is to decide fewer things at once."
+    },
+    {
+     "kind": "diagram",
+     "title": "A sensible path to a first release",
+     "steps": [
+      "Write the problem and the users",
+      "List must-have features only",
+      "Agree scope, price and ownership",
+      "Build and review in short cycles",
+      "Test with a few real users",
+      "Launch, then fix and improve"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Write one page before you call anyone",
+       "text": "Describe who uses the app, what they do in it and what a successful first month looks like. Add two or three examples of apps you like."
+      },
+      {
+       "title": "Split must-have from later",
+       "text": "Anything not needed to test your idea with real users goes into a later list. A smaller first release gets feedback sooner."
+      },
+      {
+       "title": "Compare freelancer, agency and in-house on the same scope",
+       "text": "A freelancer may suit a small, well-defined build. An agency brings design, testing and continuity. An in-house hire makes sense once the product is clearly your core business and there is steady work. Ask each for the same breakdown: features, timeline, support and who owns the code."
+      },
+      {
+       "title": "Insist on ownership and access",
+       "text": "Your company should own the source code, the domain, the hosting account and the data. Get this in writing before work starts."
+      },
+      {
+       "title": "Review often",
+       "text": "Ask for a working demo every week or two. Problems found early cost little to fix."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you are a DPIIT-recognised startup, or plan to be, mention it to your accountant while planning, as it can affect tax and vendor choices. The official Startup India page lists the entity types and the ten-year limit. Turnover limits are reported differently across sources, so check the figure on the official portal. Sole proprietorships are reported as ineligible."
+    }
+   ]
+  },
+  {
+   "id": "faq-and-next",
+   "title": "Common questions and next steps",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Should a startup build custom or use an existing tool?",
+       "a": "Use an existing tool if it covers most of your needs. Build custom when your process is your advantage, when your data needs are unusual, or when the software itself is what you sell."
+      },
+      {
+       "q": "How much does a custom web app cost in India?",
+       "a": "Published ranges vary widely and come from vendors, so no single figure is reliable. The cost depends on user roles, integrations, design, data and security. Ask for a written quote tied to a written feature list, and check whether hosting, GST and support are included."
+      },
+      {
+       "q": "How long does it take to build?",
+       "a": "Vendor claims range from a few weeks to a few months for a first version. The real answer depends on how clear your scope is and how fast feedback comes. Be wary of anyone who promises a fixed date before seeing your requirements."
+      },
+      {
+       "q": "Can I claim back the GST on development?",
+       "a": "A GST-registered business can normally claim input tax credit, but eligibility depends on your own registration and the invoice. Confirm with your accountant."
+      },
+      {
+       "q": "Do I need to worry about data protection law?",
+       "a": "If your app collects personal data, yes. The DPDP Rules, 2025 were notified in November 2025 and apply in phases. Check the official text or ask a lawyer about your case, and design consent and deletion into the app early."
+      },
+      {
+       "q": "Who should own the code?",
+       "a": "Your company. Get ownership of the source code, domain, hosting account and data confirmed in the agreement before work begins."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services",
+       "to": "/services"
+      },
+      {
+       "text": "Our work",
+       "to": "/work"
+      },
+      {
+       "text": "CI/CD pipeline setup for small teams",
+       "to": "/blogs/ci-cd-pipeline-setup-for-small-teams"
+      },
+      {
+       "text": "Building SVAAS, our own product",
+       "to": "/blogs/building-svaas"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Planning a web app and want a second opinion on scope and quotes? Tell us what you are trying to build.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "27 November 2026",
+ "imageAlt": "Three people in a bright co-working space discuss rough sketches spread on a table in front of them."
+}

@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "custom-web-application-development-for-startups",
+   "name": "Custom web apps",
+   "title": "Custom Web App Development for Startups",
+   "excerpt": "A plain guide to custom web application development for startups in India: scope, cost drivers, GST, data protection and how to compare vendors.",
+   "section": "Web",
+   "tags": [
+    "custom web application",
+    "startups",
+    "MVP",
+    "GST",
+    "DPDP",
+    "software development India"
+   ],
+   "date": "27 November 2026",
+   "imageAlt": "Three people in a bright co-working space discuss rough sketches spread on a table in front of them.",
+   "minutes": 8,
+   "publishedAt": "2026-11-27T20:01:41+05:30"
+  },
+  {
    "slug": "automating-reports-with-power-bi",
    "name": "Power BI report automation",
    "title": "Automating Reports with Power BI: A Plain Guide",
