@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "ci-cd-pipeline-setup-for-small-teams",
+   "name": "CI/CD for small teams",
+   "title": "CI/CD Pipeline Setup for Small Teams",
+   "excerpt": "A plain guide to CI/CD pipeline setup for small teams: what it is, what to start with, what it costs, and who should hold the keys.",
+   "section": "Infrastructure",
+   "tags": [
+    "CI/CD",
+    "DevOps",
+    "GitHub Actions",
+    "GitLab CI",
+    "software delivery",
+    "small teams"
+   ],
+   "date": "27 November 2026",
+   "imageAlt": "Two colleagues sit together at a desk in a small Pune office, discussing a laptop screen while a whiteboard with hand-drawn diagrams hangs behind them.",
+   "minutes": 8,
+   "publishedAt": "2026-11-27T08:13:31+05:30"
+  },
+  {
    "slug": "best-crm-for-a-growing-service-business",
    "name": "CRM for service business",
    "title": "Best CRM for a Growing Service Business",

@@ -1,0 +1,262 @@
+{
+ "name": "CI/CD for small teams",
+ "title": "CI/CD Pipeline Setup for Small Teams",
+ "excerpt": "A plain guide to CI/CD pipeline setup for small teams: what it is, what to start with, what it costs, and who should hold the keys.",
+ "slug": "ci-cd-pipeline-setup-for-small-teams",
+ "section": "Infrastructure",
+ "tags": [
+  "CI/CD",
+  "DevOps",
+  "GitHub Actions",
+  "GitLab CI",
+  "software delivery",
+  "small teams"
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What a CI/CD pipeline actually is",
+   "navLabel": "What it is",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you run a business that depends on software, you will hear your developers say they need a CI/CD pipeline. This post explains what that means, what a sensible setup looks like for a small team, and which decisions belong to you rather than to the developers. It is written for owners and operators, not engineers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "CI stands for continuous integration. Every time a developer saves a change to the shared code, the system automatically builds the software and runs checks on it. CD stands for continuous delivery or deployment. Once the checks pass, the same system can push the change to a test site or to your live product. A pipeline is simply that chain of automatic steps."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Without a pipeline, releasing usually means one person logs into a server, copies files, runs commands from memory and hopes nothing was missed. That works until that person is on leave, or tired, or leaves the company. A pipeline writes the routine down as instructions the machine follows the same way every time."
+    },
+    {
+     "kind": "diagram",
+     "title": "A basic pipeline from change to release",
+     "steps": [
+      "Developer saves a change",
+      "Software is built automatically",
+      "Tests run on the change",
+      "A person reviews and approves",
+      "Change goes to the live product"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "For a small team, a CI/CD pipeline setup is not a large project. The goal is modest: fewer broken releases, less dependence on one person, and a clear record of what went live and when."
+    }
+   ]
+  },
+  {
+   "id": "do-you-need-one",
+   "title": "Does your team need one yet",
+   "navLabel": "Do you need it",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Not every team needs a pipeline on day one. If one developer is building a first version that only a few people use, a manual release may be fine for a while. The need grows as more people touch the code and more customers depend on it staying up."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Releases happen only when one particular person is available.",
+      "Fixes sometimes go live without anyone running the tests.",
+      "A change that worked on a developer's laptop breaks on the live site.",
+      "Nobody can say exactly what version is running in production.",
+      "Releases are put off because they feel risky or stressful.",
+      "A new developer takes days to learn how to release."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If two or three of these sound familiar, a basic pipeline will likely pay for itself in calmer releases. If none do, you can wait, but it is cheaper to set up early than to untangle a messy release habit later."
+    }
+   ]
+  },
+  {
+   "id": "where-to-start",
+   "title": "Where a small team should start",
+   "navLabel": "Where to start",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Our advice is to keep the first version small. Teams that try to automate everything at once tend to end up with a fragile setup that nobody understands. A modest start that people actually use is better than an ambitious one that is ignored."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Pick one tool",
+       "text": "Choose the tool that sits next to where your code already lives. If your code is on GitHub, GitHub Actions is the natural option. If it is on GitLab, use GitLab CI/CD. Do not run two."
+      },
+      {
+       "title": "Automate build and test first",
+       "text": "Set the pipeline to build the software and run tests on every push or pull request. Do this before automating deployment to the live site."
+      },
+      {
+       "title": "Turn on branch protection",
+       "text": "Make it a rule that changes to the main code cannot be merged until the checks pass and a second person has looked at them."
+      },
+      {
+       "title": "Add a test environment",
+       "text": "Deploy automatically to a test copy of the product so people can check a change before customers see it."
+      },
+      {
+       "title": "Automate the live release last",
+       "text": "Once the team trusts the earlier steps, let the pipeline release to production, ideally with a manual approval click at first."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The setup itself lives in a file inside the code repository. For GitLab, the official documentation says to add a file named .gitlab-ci.yml to the root of your project, and it has a quick start guide for a first pipeline. GitHub Actions similarly uses a workflow file kept in the repository. Because the instructions sit with the code, they are versioned, reviewed and recoverable like everything else. Check the current documentation of your chosen tool before your developers begin, as screens and steps change."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A warning about old tutorials: some older guides still tell readers to prepare an old server version by hand before anything works. You may not need that, depending on how you deploy. If your developer is following a guide that old, ask why."
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "title": "What it costs and what to ask about",
+   "navLabel": "Cost",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The cost has three parts: the tool, the machines that run the pipeline, and the time of the people who build and maintain it. The third is usually the largest and the one owners forget."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Tool and plan",
+       "text": "GitHub Actions has been reported as free for standard GitHub-hosted runners in public repositories. For private repositories, plans include a monthly allowance and then charge per minute of use. Check the current terms on the official GitHub documentation, because plans and rates change."
+      },
+      {
+       "title": "Type of machine",
+       "text": "The allowance is measured in money, so Windows and macOS runs use it up faster than Linux runs. If your product does not need Windows or macOS builds, tell your developers to prefer Linux."
+      },
+      {
+       "title": "Self-hosted runners",
+       "text": "You can run the pipeline on your own machines instead. GitHub announced a charge for this on private repositories and later postponed it, so confirm the current position before planning around it. Your own servers also have a hosting bill and need upkeep."
+      },
+      {
+       "title": "People time",
+       "text": "Someone has to write the pipeline, fix it when it breaks and update it over time. Ask who owns it after setup, and how many hours a month you should expect."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "We are not quoting rupee figures here because they depend on your plan, the number of builds and the machine type. Ask your developer or vendor for an estimate based on how many times a day your team saves changes, and ask them to show the current rate from the provider's own pricing page. Also check how GST applies to the subscription with your accountant."
+    }
+   ]
+  },
+  {
+   "id": "keys-and-people",
+   "title": "Who holds the keys",
+   "navLabel": "Access and secrets",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A pipeline needs passwords and access keys to reach your servers, databases and other services. This is the part owners most often overlook, and it matters if you ever change developers or vendors."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The common advice is to keep these secrets in the pipeline provider's encrypted secret store and never inside the code repository. Code gets copied, shared and sometimes exposed, and a key committed once is hard to take back."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Keep the account in the company's name",
+       "text": "The code hosting account and the pipeline should belong to your business, not to a developer's personal login."
+      },
+      {
+       "title": "Keep a list of what the pipeline can reach",
+       "text": "Know which servers, databases and third-party services its keys open."
+      },
+      {
+       "title": "Limit what each key can do",
+       "text": "A key used only for deploying a website should not also be able to delete your database."
+      },
+      {
+       "title": "Change keys when people leave",
+       "text": "When a developer or vendor moves on, remove their access and replace any keys they could see."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you are hiring outside help for the setup, ask for this list and these ownership arrangements in writing before work starts. It is much easier to agree on this at the beginning than to recover access later."
+    }
+   ]
+  },
+  {
+   "id": "measuring-and-help",
+   "title": "Measuring it and deciding who builds it",
+   "navLabel": "Measuring and help",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Once a pipeline is running, how do you know it is helping? The DORA research programme has long used four core delivery measures: how often you deploy, how long a change takes to reach customers, how often releases cause failures, and how quickly you recover when one does. It now tracks a fifth, deployment rework rate, as well. DORA's own site is a good place to read about the outcomes it cares about. We suggest looking at these as trends for your own team over a few months. DORA's team has warned against using such metrics to rank teams against each other, so do not turn them into a scoreboard or compare yourself with someone else's published numbers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On who should build it: if you have a developer who is comfortable with the tooling and has time, a basic pipeline is a reasonable task for them. If your team is stretched, or the product is already in production and risky to change, outside help can shorten the learning curve. Whoever does it, ask for a short written handover covering what the pipeline does, how to run a release, where the secrets live and who to call when it breaks."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "What is the simplest CI/CD pipeline setup for a small team?",
+       "a": "Pick one tool that matches where your code is hosted, run the build and tests on every change, and require those checks to pass before changes are merged. Add automatic deployment later, once the team trusts the process."
+      },
+      {
+       "q": "Is CI/CD free?",
+       "a": "Some use may be free, depending on the tool, plan and whether your repository is public or private. Private repositories usually have a limited allowance and then charge by usage. Check the current terms on the provider's official pricing page."
+      },
+      {
+       "q": "Do we need a DevOps engineer for this?",
+       "a": "Not necessarily. A basic pipeline can be set up by a developer who reads the tool's documentation. A dedicated person becomes more useful as the product, the team and the number of environments grow."
+      },
+      {
+       "q": "Where does the pipeline configuration live?",
+       "a": "In a file inside your code repository. GitLab uses a file called .gitlab-ci.yml at the project root, and GitHub Actions uses workflow files in the repository."
+      },
+      {
+       "q": "How do we keep passwords and keys safe in a pipeline?",
+       "a": "Store them in the pipeline provider's encrypted secret store, not in the code. Keep accounts in the company's name, limit each key's powers and replace keys when someone leaves."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services",
+       "to": "/services"
+      },
+      {
+       "text": "Our work",
+       "to": "/work"
+      },
+      {
+       "text": "Contact us",
+       "to": "/contact"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you want a second opinion on your release process, or help setting up a first pipeline, tell us how your team works today.",
+     "linkText": "Talk to Apna Project",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "27 November 2026",
+ "imageAlt": "Two colleagues sit together at a desk in a small Pune office, discussing a laptop screen while a whiteboard with hand-drawn diagrams hangs behind them."
+}
