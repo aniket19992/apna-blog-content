@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "automating-reports-with-power-bi",
+   "name": "Power BI report automation",
+   "title": "Automating Reports with Power BI: A Plain Guide",
+   "excerpt": "How automating reports with Power BI works: scheduled refresh, email subscriptions, gateways, licences, and what breaks when a refresh fails.",
+   "section": "Automation",
+   "tags": [
+    "Power BI",
+    "reporting",
+    "automation",
+    "dashboards",
+    "business intelligence"
+   ],
+   "date": "27 November 2026",
+   "imageAlt": "A manager and two colleagues in a Pune office review handwritten monthly figures on a whiteboard while one of them stands by the window holding a notebook.",
+   "minutes": 7,
+   "publishedAt": "2026-11-27T14:13:10+05:30"
+  },
+  {
    "slug": "ci-cd-pipeline-setup-for-small-teams",
    "name": "CI/CD for small teams",
    "title": "CI/CD Pipeline Setup for Small Teams",

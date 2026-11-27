@@ -1,0 +1,235 @@
+{
+ "name": "Power BI report automation",
+ "title": "Automating Reports with Power BI: A Plain Guide",
+ "excerpt": "How automating reports with Power BI works: scheduled refresh, email subscriptions, gateways, licences, and what breaks when a refresh fails.",
+ "slug": "automating-reports-with-power-bi",
+ "section": "Automation",
+ "tags": [
+  "Power BI",
+  "reporting",
+  "automation",
+  "dashboards",
+  "business intelligence"
+ ],
+ "sections": [
+  {
+   "id": "what-automation-means",
+   "title": "What automating reports with Power BI actually means",
+   "navLabel": "What it means",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many owners who want to automate reports want one thing: the Monday sales report should be in the right inboxes without someone exporting a spreadsheet on Sunday night. That is achievable, but it is really two separate jobs. The first is keeping the data fresh. The second is getting the result to people who need it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Power BI Desktop, the free tool where you build a report, does neither on its own. Desktop is free to download, but sharing a report and refreshing it on a schedule need a paid licence or paid capacity. Many articles skip this, and then a business discovers the cost only after the dashboard is built."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This guide explains the moving parts in plain terms: how scheduled refresh works, how email subscriptions work, when you need a gateway, what the licences cost and, importantly, what happens when something fails."
+    },
+    {
+     "kind": "diagram",
+     "title": "From raw data to an inbox",
+     "steps": [
+      "Data sits in your systems",
+      "Report built in Desktop",
+      "Report published to the service",
+      "Scheduled refresh keeps data current",
+      "Subscription emails the report"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scheduled-refresh",
+   "title": "Scheduled refresh: keeping the data current",
+   "navLabel": "Scheduled refresh",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Scheduled refresh is set up in the Power BI service, after the report is published. A common mistake is to change a data source or a setting in Desktop and assume the published version follows. It does not. Changes made only in Desktop do not reach the published report, so you must publish again and check the schedule there."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There are limits to plan around. On a Pro licence you can schedule up to 8 refreshes a day. Premium Per User and capacity allow up to 48. There is no monthly option, so a month-end report is usually handled by refreshing daily and letting the report show the right period. Refresh is targeted within 15 minutes of the time you set, but it can be delayed by up to an hour if resources are short, so do not promise a board member that numbers land at exactly 9:00."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Failure handling matters more than most people expect. Power BI switches a schedule off after four consecutive failures, or when an error such as expired credentials needs fixing. Failure emails can go to the report owner or to contacts you choose. We recommend naming at least two people, so a single person on leave does not leave a dead schedule for a week."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Numbers on the dashboard are a few days old and nobody noticed",
+      "The only person who receives failure emails has left the company",
+      "A password was changed and the data source credentials were never updated",
+      "The report was edited in Desktop but never published again",
+      "A report nobody opens for two months quietly stops refreshing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gateway",
+   "title": "When you need a gateway",
+   "navLabel": "Gateway",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If your data lives in a cloud service, the Power BI service can usually reach it directly. If it sits behind your office network, such as a SQL Server or a shared folder of files, the cloud service needs a bridge. That bridge is the on-premises data gateway."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This catches people out because a report that refreshes perfectly in Desktop, reading a local file, can fail once published. The gateway matters at the publishing stage, not while you build. A gateway also needs a machine that stays on and connected, so decide who looks after it."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Standard gateway",
+       "text": "Serves many users and many reports. This is the usual choice for a business with shared data."
+      },
+      {
+       "title": "Personal mode",
+       "text": "Serves one user, cannot be shared, and works only with Power BI. Fine for one person's experiment, weak as a company setup."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "We would not guess your setup from the outside. Check with Microsoft's gateway documentation and whoever manages your server before choosing."
+    }
+   ]
+  },
+  {
+   "id": "email-delivery",
+   "title": "Getting reports to people by email",
+   "navLabel": "Email delivery",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Email subscriptions are the simplest way to push a report to people. A recipient can be sent a snapshot daily, weekly, or after the data refreshes. The last option is often the most sensible, because the email arrives only when there is something new."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Subscriptions need a Pro or Premium Per User licence, or a workspace on paid capacity, and a Fabric administrator must switch the feature on for your organisation. Sending a full copy of the report as an attachment is a Pro feature."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For larger audiences there are dynamic subscriptions, which read recipients and filters from a data model, so each regional manager gets their own region. Dynamic subscriptions have their own licence or capacity requirements, which may be stricter than Pro, and they have a cap on how many recipients receive each email. Check both the requirements and the current recipient limit on Microsoft's dynamic subscriptions page before you plan around them. Getting the email does not give someone access to the report itself. Access is a separate permission."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Publish the report",
+       "text": "Put it in a workspace on the right licence."
+      },
+      {
+       "title": "Set the refresh schedule",
+       "text": "Fix credentials, add a gateway if needed, and name failure contacts."
+      },
+      {
+       "title": "Create the subscription",
+       "text": "Pick the page, the frequency and the recipients."
+      },
+      {
+       "title": "Check the first email",
+       "text": "Open it on a phone, since many recipients will read it there."
+      },
+      {
+       "title": "Review monthly",
+       "text": "Remove people who left and fix anything that failed quietly."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Know the limits too. Most custom visuals are not supported in subscriptions unless they are certified, dashboard tiles with row-level security do not show, and very large images can fail because of email size limits. Test with your real report, not a simple sample."
+    }
+   ]
+  },
+  {
+   "id": "cost-and-licences",
+   "title": "What it costs and who needs a licence",
+   "navLabel": "Cost",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "On Microsoft's India pricing page, as listed in November 2026, Pro is listed at 1,165 rupees per user per month, paid yearly, with GST extra. Premium Per User is listed at 1,995. Existing Pro users can step up with an add-on listed at 1,165. Prices change, and older blog posts quote figures that no longer match, so check the current rate on the Microsoft page and at checkout. Also read the GST line on your invoice rather than trusting a number from an article."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The practical point is that the cost grows with people. If ten managers need to receive and open reports, count licences for the people who build, and check what Microsoft requires for those who only view. Sources differ on sharing with free users, so confirm your case before budgeting. Capacity pricing in India is a separate conversation; ask Microsoft or a partner for a current quote."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also think about personal data. If report emails contain customer details, check your obligations under India's data protection law with a legal adviser before you automate the sending."
+    }
+   ]
+  },
+  {
+   "id": "faq-next-steps",
+   "title": "Questions, and where to go next",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Is Power BI free for business use?",
+       "a": "Desktop is free to build reports. Sharing and scheduled refresh need a paid licence or capacity, so budget for that."
+      },
+      {
+       "q": "How often can a report refresh?",
+       "a": "Pro allows up to 8 scheduled refreshes a day. Premium Per User and capacity allow up to 48. There is no monthly option."
+      },
+      {
+       "q": "Why did my scheduled refresh stop?",
+       "a": "Power BI switches a schedule off after four consecutive failures, or when an error such as expired credentials needs fixing. Check the failure emails and update the credentials."
+      },
+      {
+       "q": "Do I need a gateway?",
+       "a": "You need one when the cloud service must reach data behind your office network, such as a SQL Server or a file share. Desktop reading a local file does not need one, but the published report does."
+      },
+      {
+       "q": "Can I email a report to people who do not have Power BI access?",
+       "a": "With dynamic subscriptions, receiving the email does not give access to the report. Standard subscriptions may offer an option to give recipients access to the content. Check Microsoft's current licensing rules for your recipients before you rely on it."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If your reports still depend on someone copying numbers into a spreadsheet, a short review of your data sources, licences and recipients can show what to automate first. We can help you work that out."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services",
+       "to": "/services"
+      },
+      {
+       "text": "Best CRM for a Growing Service Business",
+       "to": "/blogs/best-crm-for-a-growing-service-business"
+      },
+      {
+       "text": "How to automate WhatsApp messages for business",
+       "to": "/blogs/how-to-automate-whatsapp-messages-for-business"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Want help setting up reports that refresh and reach the right people on their own?",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "27 November 2026",
+ "imageAlt": "A manager and two colleagues in a Pune office review handwritten monthly figures on a whiteboard while one of them stands by the window holding a notebook."
+}
