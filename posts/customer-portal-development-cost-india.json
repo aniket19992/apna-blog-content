@@ -1,0 +1,251 @@
+{
+ "name": "Customer portal cost",
+ "title": "Customer Portal Development Cost in India",
+ "excerpt": "What a customer portal costs in India: planning ranges, what drives the price, running costs, build versus buy, and data protection duties.",
+ "slug": "customer-portal-development-cost-india",
+ "section": "Web",
+ "tags": [
+  "customer portal",
+  "web development",
+  "cost",
+  "India",
+  "DPDP"
+ ],
+ "sections": [
+  {
+   "id": "why-ranges-differ",
+   "title": "Why customer portal development cost varies so much",
+   "navLabel": "Why prices differ",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you search for customer portal development cost, you will find numbers that run from a few lakh rupees to several crore. Most of them come from software vendors, and most are quoted in dollars or euros for a global buyer. We found no government or neutral source that publishes portal build costs, so treat every figure you see as marketing-influenced. Treat them as planning ranges, not quotes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A customer portal is a login area where your customers can do things themselves: see orders, download invoices, raise requests, update details or pay. A portal that only shows a dashboard and account details is a very different job from one that talks to your accounting system, your CRM and your document store. Most of the price difference sits in that gap."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In this post we give the ranges vendors publish, explain where they conflict, and show what we would ask for before you sign anything. The figures below come from vendor guides and blogs and we do not name or link each one, so use them only to get a feel for the spread, and check current numbers with vendors yourself."
+    }
+   ]
+  },
+  {
+   "id": "published-ranges",
+   "title": "What published ranges say",
+   "navLabel": "Published ranges",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Vendor guides, all dated 2026, give bands like these. One guide puts a basic portal with login, dashboard and account management at 30,000 to 75,000 US dollars. Another puts a basic self-service portal at 15,000 to 30,000 dollars and a mid-range one at 35,000 to 80,000 dollars. A European vendor says a portal showing orders and invoices from one system costs 10,000 to 25,000 euros, and one with several integrations and document management costs 25,000 to 60,000 euros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Notice that these do not agree with each other. The basic band in one guide overlaps the mid-range band in another. Some pages also give two different ranges for the same question, and one guide shows a total that does not clearly add up from its own line items. We would not rely on any single global figure."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For Indian buyers, two Indian vendor blogs from 2026 are more relevant, and they also conflict. One says custom web applications, including customer portals, cost between Rs 5 lakh and Rs 30 lakh. Another says a custom web application such as a customer portal or booking engine starts around Rs 2 lakh and can cross Rs 5 lakh. The low ends differ by a wide margin."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The likely reason is scope. A thin portal on top of one existing system is not the same product as a portal with roles, payments and several integrations. This is why we advise asking every bidder for an itemised quote against the same written scope. Without that, you are comparing different things."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hourly rates tell a similar story, and they are not specific to portals. Rates differ by country and by company, so check a directory such as Clutch for the current figures, and remember that an hourly rate says little without the number of hours."
+    }
+   ]
+  },
+  {
+   "id": "cost-drivers",
+   "title": "What actually drives the price",
+   "navLabel": "Cost drivers",
+   "blocks": [
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Number of integrations",
+       "text": "Each connection to accounting, ERP, CRM or a payment gateway adds design, build and testing work. Old systems without a proper interface cost more."
+      },
+      {
+       "title": "User roles and permissions",
+       "text": "A single customer type is simple. Parent accounts, branches, staff roles and approval steps multiply the screens and the testing."
+      },
+      {
+       "title": "Features beyond login",
+       "text": "Invoices and statements, ticketing, document upload, payments, notifications and reports each add scope. List which ones customers need on day one."
+      },
+      {
+       "title": "Design and mobile use",
+       "text": "Many customers will open the portal on a phone. A responsive, tested design takes more effort than a plain internal-style screen."
+      },
+      {
+       "title": "Data migration",
+       "text": "Loading existing customers and history into the portal can be quick or painful, depending on how clean your data is."
+      },
+      {
+       "title": "Security and data protection",
+       "text": "Access control, logging, backups and consent handling should be part of the build, not added later."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Of these, integrations and roles are the ones owners most often underestimate. Before asking for quotes, write down which system holds each piece of customer data today and who may see what."
+    }
+   ]
+  },
+  {
+   "id": "build-or-buy",
+   "title": "Build or buy: subscriptions versus custom",
+   "navLabel": "Build or buy",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Ready-made portal software is usually charged per user per month, though some vendors, Clinked for example, price flat-rate workspaces instead. Zendesk's lowest per-agent price is for a ticketing-only plan, and plans that include help-centre and portal features cost more. monday service is priced per seat and does not follow the pricing of monday's general work-management product. Prices depend on the number of users, the plan, annual or monthly billing and add-ons, so check each vendor's own pricing page for the current rate."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Note one thing about per-user pricing. In many of these tools the paying users are your staff or agents, and the tool is built around support work. If you want customers to see their own orders and invoices from your own systems, a subscription tool may need extra setup or may not fit."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A reasonable rule: buy when your need is mainly tickets, a knowledge base or document sharing, and the tool covers it without heavy workarounds. Build when the portal must show live data from your own systems, follow your business rules, or become part of how you serve customers. Many businesses start with a bought tool and move to a custom portal when the workarounds pile up."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you are weighing a custom build, our post on custom web application development for startups covers how to scope a first version."
+    }
+   ]
+  },
+  {
+   "id": "running-costs-and-law",
+   "title": "Running costs and data protection duties",
+   "navLabel": "Running costs and law",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Build cost is only part of the budget. A portal needs hosting, backups, monitoring, fixes, and updates when your other systems change. One vendor says yearly maintenance runs 15 to 20 percent of the build cost and security audits cost 8,000 to 25,000 dollars. That is a single vendor's view and we cannot verify it, so use it only as a prompt to ask each bidder what maintenance and audits will cost you."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Ask for a hosting estimate",
+       "text": "Get the monthly cloud or server cost separately from the build price, and find out who pays the provider."
+      },
+      {
+       "title": "Ask what support covers",
+       "text": "Find out whether bug fixes, small changes and urgent issues are included, and what response times apply."
+      },
+      {
+       "title": "Ask who owns the code",
+       "text": "You should own the source code and be able to move hosting if you change vendors."
+      },
+      {
+       "title": "Plan for change",
+       "text": "Budget for new features after launch. Customers always ask for something you did not list."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A portal holds personal data, so India's data protection law matters. The Digital Personal Data Protection Rules, 2025 were notified in November 2025, as per the Press Information Bureau release, with duties phased in over time. Secondary sources put the main duties around May 2027, but check the Gazette notification yourself for exact dates. This is not legal advice, so speak to a lawyer about your own obligations."
+    },
+    {
+     "kind": "paragraph",
+     "text": "What it means for the build: collect only the data you need, record consent properly, let customers see and correct their data, and have a plan for deleting it. These are far cheaper to design in at the start than to retrofit."
+    }
+   ]
+  },
+  {
+   "id": "getting-quotes",
+   "title": "How to get quotes you can compare",
+   "navLabel": "Getting quotes",
+   "blocks": [
+    {
+     "kind": "diagram",
+     "title": "From idea to comparable quotes",
+     "steps": [
+      "List what customers must do",
+      "Map the systems holding the data",
+      "Write a one-page scope",
+      "Request itemised quotes",
+      "Compare scope, not totals"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Start with customer tasks, not features. If customers mainly call to ask for invoice copies and order status, version one needs those two things and nothing else. A smaller first release costs less, gets feedback sooner and shows you what to add."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The quote is a single number with no breakdown",
+      "No mention of integrations, even though you use several systems",
+      "Maintenance and hosting are not discussed",
+      "Data protection and security are not part of the plan",
+      "The price is quoted before anyone has asked about your users"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you see these signs, ask for a clearer breakdown before moving ahead. A good vendor will welcome the questions."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "How much does a customer portal cost in India?",
+       "a": "Published Indian vendor ranges conflict. One says Rs 5 lakh to Rs 30 lakh for custom web applications including portals, another says from about Rs 2 lakh to over Rs 5 lakh. Your scope decides where you land, so get itemised quotes."
+      },
+      {
+       "q": "Is a ready-made portal tool cheaper than building?",
+       "a": "Often at the start, since pricing is per user per month. It can cost more over time as users grow, and it may not show live data from your own systems. Check each vendor's current pricing."
+      },
+      {
+       "q": "What does a portal cost after launch?",
+       "a": "Expect hosting, backups, monitoring, fixes and new features. One vendor suggests 15 to 20 percent of build cost a year for maintenance, but ask each bidder for their own figures."
+      },
+      {
+       "q": "Does the data protection law affect my portal?",
+       "a": "A portal holds customers' personal data, so the DPDP Rules, 2025 are relevant. Dates are phased, so check the official notification and take legal advice."
+      },
+      {
+       "q": "How can I keep the first version affordable?",
+       "a": "Pick the two or three tasks customers do most, launch those, and add the rest after real use shows what is needed."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Custom web app development for startups",
+       "to": "/blogs/custom-web-application-development-for-startups"
+      },
+      {
+       "text": "Best CRM for a growing service business",
+       "to": "/blogs/best-crm-for-a-growing-service-business"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you have a portal in mind, send us your list of customer tasks and the systems involved, and we will talk through scope and approach.",
+     "linkText": "Contact us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "28 November 2026",
+ "imageAlt": "Two people in a bright office discuss a printed project plan while one takes notes at a wooden table."
+}
