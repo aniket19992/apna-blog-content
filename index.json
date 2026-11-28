@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "digital-transformation-for-manufacturing-companies",
+   "name": "Manufacturing digital transformation",
+   "title": "Digital Transformation for Manufacturing: 7 Steps",
+   "excerpt": "A practical list for plant owners on where to start digital transformation for manufacturing companies, who should own it, and how to check schemes.",
+   "section": "Product",
+   "tags": [
+    "manufacturing",
+    "digital transformation",
+    "MSME",
+    "Industry 4.0",
+    "ERP",
+    "automation"
+   ],
+   "date": "28 November 2026",
+   "imageAlt": "A factory supervisor and a plant manager stand together on a busy Pune shop floor, looking at a row of machines while workers go about their tasks.",
+   "minutes": 9,
+   "publishedAt": "2026-11-28T08:17:11+05:30"
+  },
+  {
    "slug": "custom-web-application-development-for-startups",
    "name": "Custom web apps",
    "title": "Custom Web App Development for Startups",

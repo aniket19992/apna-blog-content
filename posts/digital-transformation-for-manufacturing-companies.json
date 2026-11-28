@@ -1,0 +1,258 @@
+{
+ "name": "Manufacturing digital transformation",
+ "title": "Digital Transformation for Manufacturing: 7 Steps",
+ "excerpt": "A practical list for plant owners on where to start digital transformation for manufacturing companies, who should own it, and how to check schemes.",
+ "slug": "digital-transformation-for-manufacturing-companies",
+ "section": "Product",
+ "tags": [
+  "manufacturing",
+  "digital transformation",
+  "MSME",
+  "Industry 4.0",
+  "ERP",
+  "automation"
+ ],
+ "sections": [
+  {
+   "id": "start-here",
+   "title": "Start with a choice, not a platform",
+   "navLabel": "Start here",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Digital transformation for manufacturing companies is often described as something every factory must do right now. We think that framing is unhelpful. It is a choice you assess for your own plant, your own customers and your own people. Some plants gain a great deal from a few small changes. Others are better off fixing basic discipline first."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This post is a list of seven steps for an owner or plant head who is deciding where to begin. It is written for people who run factories, not for engineers. We do not promise returns, because we have no honest figure to offer. We will tell you what to ask, what to decide, and what to check before you spend money."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One point before the list. Buying a platform is not the same as transforming a business. A 2023 peer-reviewed study of Indian automobile suppliers and OEMs rated the vision dimension lowest among the areas it looked at, and it pointed to the need for top management involvement. In plain words, tools alone are not the answer. Someone senior has to want the change and stay with it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Awareness is also uneven. One academic survey of 485 MSME units found that only 8.4% of owners or officers were aware of Industry 4.0 benefits. It was a convenience sample and probably from around 2024, so treat it as a dated snapshot and not today's rate. Still, it tells you that if you are unsure where to begin, you are not unusual."
+    }
+   ]
+  },
+  {
+   "id": "seven-steps",
+   "title": "Seven steps for a first year",
+   "navLabel": "Seven steps",
+   "blocks": [
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "1. Name one problem in money terms",
+       "text": "Pick a single pain, such as missed delivery dates, rework, stock mismatches or reports that take days to prepare. Write down roughly what it costs you each month. If you cannot name the problem, no software will pick it for you."
+      },
+      {
+       "title": "2. Put one senior person in charge",
+       "text": "The project needs an owner with authority over production, stores and accounts. If it sits only with an IT vendor or a junior clerk, it will stall at the first disagreement between departments."
+      },
+      {
+       "title": "3. Map how work really flows",
+       "text": "Walk the floor. Follow one order from enquiry to dispatch and note every register, WhatsApp message, Excel sheet and verbal instruction. Most plants find that the real process differs from the one people describe in meetings."
+      },
+      {
+       "title": "4. Fix the data you already have",
+       "text": "Item codes, customer names, bills of material and stock counts need to be consistent before any system is useful. Clean data is dull work, but a new system built on messy data only produces messy reports faster."
+      },
+      {
+       "title": "5. Choose software before sensors",
+       "text": "For many plants, the first useful step is a simple system for orders, stock, production status and dispatch. Machine sensors and connected devices can come later, once you know which numbers you actually act on."
+      },
+      {
+       "title": "6. Pilot in one area",
+       "text": "Run the new way on one line, one product family or one department for a few weeks. Keep the old method alongside it at first, then compare. Expand only when the supervisors trust the output."
+      },
+      {
+       "title": "7. Review and decide the next step",
+       "text": "After the pilot, ask what changed in the problem you named in step one. If nothing moved, change the approach before adding more tools."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Notice that none of these steps needs a large budget to begin. The first four are mostly your time and attention. That is deliberate. They reduce the chance of paying for a system that nobody uses."
+    }
+   ]
+  },
+  {
+   "id": "where-to-begin",
+   "title": "Where the first project usually fits",
+   "navLabel": "First project",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Once the problem is named, the question is which kind of project suits it. We would think about it in four broad areas. These are not a ranking. The right one depends on where your plant loses time or money."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Orders and dispatch tracking",
+       "text": "A shared system so sales, stores and production see the same order status. Useful when people spend the day asking each other where a job stands."
+      },
+      {
+       "title": "Stock and purchase control",
+       "text": "Live stock levels, reorder alerts and purchase records. Useful when production stops for want of a small item, or cash is locked in excess material."
+      },
+      {
+       "title": "Production and quality records",
+       "text": "Simple entry of output, rejections and downtime by shift, with supervisors entering data on a phone or tablet. Useful when you suspect losses but cannot see where."
+      },
+      {
+       "title": "Management reports",
+       "text": "Dashboards that pull from the systems above so you stop waiting for month-end Excel files. Reports only help if the data underneath is entered on time."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you already have an accounts package and some spreadsheets, a first project often connects and tidies what exists rather than replacing everything. Whether a custom build or a ready-made package suits you depends on how unusual your process is. If your process is fairly standard, a packaged system with careful setup may be enough. If your way of working is a real advantage and does not fit a template, custom work becomes worth discussing."
+    }
+   ]
+  },
+  {
+   "id": "people-and-leadership",
+   "title": "Bring the floor along",
+   "navLabel": "People",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Resistance is the barrier most often named. One reported 2025 survey, quoted by a consultancy blog without naming the original, says 36% of MSMEs cite resistance to new technology and 18% cite implementation cost. We cannot verify that survey, so use it only as an indication. It matches common sense, though: people resist what adds work or exposes mistakes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We recommend designing for the operator and supervisor first. If entering a rejection takes three screens and a login, it will be skipped or filled in at the end of the shift from memory. Fewer fields, local language labels where needed, and entry that works on a phone tend to get better compliance than a rich but heavy screen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tell people what the data will not be used for. If supervisors believe numbers will be used only to blame them, they will adjust the numbers. Say clearly that the first months are for learning where the process leaks, not for ranking individuals."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Supervisors keep a private notebook alongside the new system",
+      "Data is entered in bulk at the end of the day or week",
+      "The owner asks for reports but nobody reads them",
+      "Different departments still quote different stock numbers",
+      "The vendor is the only person who understands the setup",
+      "Nobody can say which problem the project was meant to solve"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you see several of these, pause expansion and go back to steps two and three. More features will not fix a people or ownership problem."
+    }
+   ]
+  },
+  {
+   "id": "schemes-and-support",
+   "title": "Government support: check before you plan around it",
+   "navLabel": "Schemes",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many owners ask first about subsidies. The honest answer is that scheme terms change and aggregator websites often repeat each other without linking to official text. Some figures that circulate, such as percentage reimbursements or a fixed subsidy for a set number of years, are not supported by the official guidelines we reviewed or appear to be outdated. We will not quote them, and we suggest you do not budget on them."
+    },
+    {
+     "kind": "paragraph",
+     "text": "What can be said at the level of direction: the Ministry of MSME has stated, in an official newsletter for January to March 2026, that it will support technology upgradation and shared facilities in traditional clusters, to cut costs and connect with supply chains. At a 2026 industry summit, the MSME Secretary was reported as saying that technology centres and common facility centres help small firms reach robotics, IoT and Industry 4.0 technologies. Those are signals of policy, not an application window."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The Digital MSME scheme is a good example of why checking matters. Official guidelines on the DC-MSME site are older, and sources disagree on whether applications are open today. Before planning around any scheme, check msme.gov.in and nsic.co.in, and ask your district industries centre or industry association what is currently open for your category."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Two housekeeping points. The classification of micro, small and medium units was revised from 1 April 2025, so verify the current investment and turnover limits on the official MSME site. And Udyam registration should be done only on the official government portal, not through paid middlemen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also keep market access separate from factory improvement. NSIC launched MSME Global Mart 2.0 on MSME Day 2026 for B2B and B2C listing and visibility. That can help you find buyers, but it does not change how your shop floor runs."
+    }
+   ]
+  },
+  {
+   "id": "working-with-a-partner",
+   "title": "Choosing a partner and keeping the project honest",
+   "navLabel": "Partner and FAQ",
+   "blocks": [
+    {
+     "kind": "diagram",
+     "title": "A safe path for a first project",
+     "steps": [
+      "Name the problem",
+      "Map the real flow",
+      "Clean the data",
+      "Pilot in one area",
+      "Review against the problem",
+      "Expand or stop"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "When you speak to any software partner, ask for a written scope of the first pilot only, with what you will be able to see at the end of it. Ask who on your side must give time, and how many hours a week. Ask what happens to your data if you stop working together. Be wary of anyone who quotes a payback figure before seeing your plant, because no honest number exists without your own data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We would approach a plant in the same order as the steps above: understand the flow first, then propose the smallest system that addresses the named problem. That is a method, not a claim about past factory projects."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Do all manufacturing companies need Industry 4.0?",
+       "a": "No. It is a choice to assess. Readiness varies widely, and many plants gain more from clean records and a simple order and stock system than from connected machines."
+      },
+      {
+       "q": "Should we buy sensors or software first?",
+       "a": "For most small and mid-sized plants we would start with software for orders, stock, production status and dispatch. Add sensors once you know which numbers you will act on."
+      },
+      {
+       "q": "Who should own the project?",
+       "a": "A senior person with authority across production, stores and accounts. Research on Indian auto suppliers points to top management involvement as a weak area, so ownership should not be left to a vendor alone."
+      },
+      {
+       "q": "Is the Digital MSME scheme open for applications?",
+       "a": "Sources conflict, and the official guidelines we reviewed are older. Check msme.gov.in and nsic.co.in for the current position before planning around it."
+      },
+      {
+       "q": "How long will a first project take?",
+       "a": "It depends on your data quality, the number of departments involved and how quickly your team can give time. Ask any partner for a written scope and schedule for a single pilot, and treat longer promises with caution."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Automating reports with Power BI",
+       "to": "/blogs/automating-reports-with-power-bi"
+      },
+      {
+       "text": "Custom web app development for startups",
+       "to": "/blogs/custom-web-application-development-for-startups"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you are weighing a first step for your plant, we can talk through the problem and suggest the smallest useful project.",
+     "linkText": "Contact us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "28 November 2026",
+ "imageAlt": "A factory supervisor and a plant manager stand together on a busy Pune shop floor, looking at a row of machines while workers go about their tasks."
+}
