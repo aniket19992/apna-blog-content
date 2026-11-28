@@ -1,0 +1,250 @@
+{
+ "name": "AI agent development",
+ "title": "AI Agent Development Services: A Buyer's Guide",
+ "excerpt": "What AI agent development services actually deliver, which first project makes sense, what to put in writing, and how to avoid paying for a rebranded chatbot.",
+ "slug": "ai-agent-development-services-buyers-guide",
+ "section": "Automation",
+ "tags": [
+  "AI agents",
+  "automation",
+  "vendor selection",
+  "DPDP Act",
+  "business process"
+ ],
+ "sections": [
+  {
+   "id": "what-an-agent-is",
+   "title": "What an AI agent is, in plain words",
+   "navLabel": "What it is",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are looking at AI agent development services, the first thing to settle is what you would be buying. An AI agent is software that is given a goal, looks at the information in front of it, decides on the next step, and then uses your other tools to carry that step out. It might read an incoming email, check an order in your system, draft a reply, and ask a person to approve it before sending."
+    },
+    {
+     "kind": "paragraph",
+     "text": "That is different from a chatbot, which mainly answers questions in a conversation. It is also different from the rule-based automation many businesses already run, where every step is written out in advance and the software cannot cope when something unexpected arrives. An agent sits between the two. It can handle messy input, but it needs limits, because it can also get things wrong."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most real deployments are not fully autonomous. Adoption surveys suggest that many Indian organisations are still at early or supervised stages, and only a small share run workflows without a person watching. We would treat that as normal and plan for a person in the loop, at least at the start."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One warning on vendors. Gartner observed in 2025 that many products sold as agents are chatbots or robotic process automation with a new label, sometimes called agent washing. You can check the original statement at gartner.com. The practical lesson is simple: ask any vendor to show the agent making a decision on your own sample data, not a slide."
+    }
+   ]
+  },
+  {
+   "id": "first-project",
+   "title": "Choosing a sensible first project",
+   "navLabel": "First project",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most advice we found points the same way, and we agree with it: start with a task that happens often, follows a recognisable pattern, and can be measured. Sorting incoming enquiries, preparing a first draft of a quotation, matching invoices to purchase orders, or summarising long documents for a team are typical candidates. The common thread is that a wrong answer can be caught and corrected cheaply."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Avoid starting with work where one error is costly or hard to undo, such as releasing payments, changing prices for customers, or giving advice that has legal or medical weight. Those can come later, once the agent has a record you trust and approvals are built in."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "High volume",
+       "text": "The task repeats many times a week, so even a small saving per item adds up and you get enough examples to test with."
+      },
+      {
+       "title": "Clear inputs and outputs",
+       "text": "You can say what the agent receives and what a good result looks like. Vague goals produce vague agents."
+      },
+      {
+       "title": "Measurable today",
+       "text": "You can count how long it takes now, how many errors occur and who does it. Without this baseline you cannot tell later whether the agent helped."
+      },
+      {
+       "title": "Easy to reverse",
+       "text": "If the agent makes a mistake, a person can fix it before it reaches a customer or your accounts."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Write down the baseline before any building starts. Record the current time per task, the error rate, and the cost of the people involved. It takes a day or two and it is the only way to judge the project honestly."
+    }
+   ]
+  },
+  {
+   "id": "what-you-pay-for",
+   "title": "What the service actually includes",
+   "navLabel": "What you get",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A credible provider does more than connect a model to a chat window. Vendor guides describe the work in similar terms: scoping the workflow, choosing the model, building the logic that links the steps and tools, testing, adding guardrails, deploying, and monitoring afterwards. We would expect to see each of these in a proposal."
+    },
+    {
+     "kind": "diagram",
+     "title": "Typical stages of an agent project",
+     "steps": [
+      "Scope one workflow and set a baseline",
+      "Choose model and connect your systems",
+      "Build logic, guardrails and approvals",
+      "Test on real samples",
+      "Deploy in stages and monitor"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cost is where vendor material is least useful. The price ranges published by agent vendors differ very widely, and none of them are for your workflow. We will not quote a figure. What moves the price is how many systems the agent must connect to, how clean your data is, how strict the security needs are, how complicated the workflow is, and how much ongoing monitoring you want. Ask each vendor to price these items separately and to state what the monthly running cost is, including model usage, which depends on the provider's current rates."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be wary of any promise of savings within a fixed number of days. Those claims usually come without evidence. A fair vendor will agree on target measures with you and report against them, rather than guarantee a result."
+    }
+   ]
+  },
+  {
+   "id": "choosing-and-contracting",
+   "title": "Choosing a vendor and what to get in writing",
+   "navLabel": "Choosing",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Once you have two or three candidates, compare them on what they will commit to on paper. One vendor guide suggests five items, and they are a good checklist for any proposal."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Discovery deliverables",
+       "text": "What documents you receive after the first phase: the mapped workflow, the data you need, risks, and a recommendation on whether to proceed."
+      },
+      {
+       "title": "Target metrics",
+       "text": "The baseline and the measures you will both track, such as handling time, error rate or share of cases that need a person."
+      },
+      {
+       "title": "Integration scope",
+       "text": "Exactly which systems the agent connects to, who owns access, and what is out of scope."
+      },
+      {
+       "title": "Deployment and rollback plan",
+       "text": "How the agent goes live in stages and how you switch it off and return to the old process if it misbehaves."
+      },
+      {
+       "title": "Year-one lifecycle plan",
+       "text": "Who monitors, who fixes, how model changes are handled, and what the support terms and costs are."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Then ask about the rollout itself. A sensible pattern is shadow mode first, where the agent works alongside people and its output is only compared. Next come supervised runs where a person approves each action, then a limited release to a small share of work, and finally full release with a rollback plan ready. A vendor who wants to go straight to full release on day one is asking you to carry the risk."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The demo uses invented data and not a sample of your own work.",
+      "The proposal has a fixed price but no list of integrations.",
+      "There is no named person who owns monitoring after launch.",
+      "No one can explain what the agent is not allowed to do.",
+      "The answer to every question is that the agent will learn over time."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risk-and-law",
+   "title": "Data, risk and Indian law",
+   "navLabel": "Risk and law",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A widely cited Gartner forecast, repeated in 2026 articles, says more than 40 percent of agentic AI projects will be cancelled by the end of 2027, with escalating costs, unclear business value and weak risk controls as the reasons. It is a forecast and not a measurement, so check it at gartner.com. We think the reasons are useful regardless: they are exactly what a baseline, a staged rollout and written guardrails are meant to prevent."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If the agent touches customer or employee personal data, the Digital Personal Data Protection Act matters. The DPDP Rules were notified on 13 November 2025. Reported timelines put the main duties, including notice, consent, security safeguards and a detailed breach report to the Board within 72 hours, from 13 May 2027. Dates for some provisions differ between secondary sources, so check the official text on meity.gov.in or in the e-Gazette and ask your own legal adviser what applies to you. This is not legal advice."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In practice, ask the vendor where data is stored, which model provider sees it, whether it is kept or used for training, who in their team can access it, and how an incident would be reported to you. Put the answers in the contract. Also decide in advance which actions an agent may take alone and which always need a person, and make sure every action is logged so that you can review it later."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you talk to us, what we would suggest is the approach in this article: one workflow, a measured baseline, a person approving at first, and a clear way to switch it off."
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "title": "Questions owners ask",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Is an AI agent the same as a chatbot?",
+       "a": "No. A chatbot mainly converses. An agent is given a goal and takes steps across your tools, such as reading a request, checking a record and drafting an action. Some products sold as agents are really chatbots, so ask to see one decision on your own data."
+      },
+      {
+       "q": "What should my first AI agent do?",
+       "a": "Pick a repeating task with clear inputs and outputs, where mistakes are cheap to catch. Enquiry sorting, document summaries and first-draft replies are typical. Avoid payments or customer pricing at the start."
+      },
+      {
+       "q": "How much do AI agent development services cost?",
+       "a": "It depends on the number of integrations, the state of your data, security needs, workflow complexity and ongoing monitoring. Published vendor ranges conflict, so ask for a written breakdown, including monthly running costs, and check current model rates."
+      },
+      {
+       "q": "Do I need to worry about the DPDP Act?",
+       "a": "If the agent handles personal data of customers or staff, yes. The Rules were notified in November 2025 and the main duties are reported to apply from May 2027. Check the official text and ask a legal adviser about your case."
+      },
+      {
+       "q": "Can an agent run without any human checking it?",
+       "a": "It can, but we would not start there. Begin with the agent working alongside people, then with approvals, and widen its freedom only when the results justify it and you can roll back."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "next-steps",
+   "title": "Where to go from here",
+   "navLabel": "Next steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Before you speak to any provider, write one page: the workflow, who does it today, how long it takes, how often it goes wrong, and what a good result looks like. That page makes every proposal easier to compare and shows quickly which vendors understand your business."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "AI Chatbot for Customer Support: A Plain Guide",
+       "to": "/blogs/ai-chatbot-for-customer-support-guide"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      },
+      {
+       "text": "Digital Transformation for Manufacturing: 7 Steps",
+       "to": "/blogs/digital-transformation-for-manufacturing-companies"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Thinking about an AI agent for one of your workflows? Tell us what the task is and we will talk through whether it is a sensible first project.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "28 November 2026",
+ "imageAlt": "Three people in a Pune office discuss printed notes across a table in front of a whiteboard covered with hand-drawn boxes and arrows."
+}
