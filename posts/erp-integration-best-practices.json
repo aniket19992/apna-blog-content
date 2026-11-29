@@ -1,0 +1,253 @@
+{
+ "name": "ERP integration",
+ "title": "ERP Integration Best Practices: 8 Rules for Owners",
+ "excerpt": "ERP integration best practices for business owners in India: clean data, pick the right method, name an owner, and handle GST e-invoicing sensibly.",
+ "slug": "erp-integration-best-practices",
+ "section": "Data",
+ "tags": [
+  "ERP integration",
+  "data migration",
+  "GST e-invoicing",
+  "business systems",
+  "middleware"
+ ],
+ "sections": [
+  {
+   "id": "before-you-connect",
+   "title": "Rules 1 to 3: Decide before you connect anything",
+   "navLabel": "Before you connect",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "An ERP is an integrated suite that collects and manages data from many business activities: accounts, stock, purchase, sales and more. Integration means connecting that suite to other systems you use, such as your website, CRM, billing tool, warehouse app or the GST portal. These erp integration best practices are written for the owner or operator who has to approve the work, not for the person writing the code."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most advice online comes from software vendors and is full of architecture terms. You do not need those terms to make good decisions. You need to answer a few plain questions in the right order. The first three rules below are about what happens before any connection is built."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Rule 1: start with the business problem, not the tool. Write down in one or two sentences what is going wrong today. For example: orders from the website are retyped into the ERP by hand, or the sales team cannot see stock. If you cannot state the problem, you are not ready to choose a connector or a developer."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Rule 2: connect only the flows that matter. A common mistake is to synchronise everything because it is technically possible. Every extra flow is something that can break, needs an owner and needs testing. List the flows that would hurt the business if they stopped for a day, such as orders, invoices, payments and stock levels. Build those first. Leave the nice-to-have ones for later."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Rule 3: clean your data before you connect. Integration spreads bad data faster than it fixes it. Duplicate customers, items with two codes, missing GST numbers and old units of measure will now appear in every connected system, not just one. This is advice repeated across vendor sources, and it matches common sense: fix the source first."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Different people give different answers about which system holds the correct customer list",
+      "The same product exists under two or three item codes",
+      "Stock in the ERP and stock on the shelf are rarely the same",
+      "Nobody can say who is allowed to edit master data such as prices and tax codes",
+      "You are hoping the integration will tidy up the mess for you"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If two or more of these sound familiar, spend time on data cleaning first. It is slower to enjoy than a new connection, but it decides whether the integration helps or hurts."
+    }
+   ]
+  },
+  {
+   "id": "choose-method",
+   "title": "Rules 4 and 5: Choose the method and plan for exceptions",
+   "navLabel": "Choose a method",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Rule 4: choose the connection method to fit your situation. There are broadly three ways to connect systems, and none is best for everyone."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Ready-made connector",
+       "text": "A pre-built link between two known products. It suits standard cases and is usually the fastest way to start. Check what it covers before you buy, and ask what happens when either product updates."
+      },
+      {
+       "title": "Middleware or integration platform",
+       "text": "A tool that sits between your systems and moves data according to rules you set. It helps when you have several systems to link, or when you expect to add more. Pricing varies by vendor and volume, so get current quotes."
+      },
+      {
+       "title": "Custom API work",
+       "text": "A developer writes the connection to your exact rules. It fits unusual processes, but you pay for the build and for keeping it working. It also needs clear documentation so you are not dependent on one person."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Rule 5: test the connector against your hardest case, not your easiest. Connectors cover standard situations well. Custom pricing, product bundles, multi-warehouse rules and special discount structures often need workarounds. Before you commit, hand the vendor three or four real, awkward orders from last month and ask them to show how each would flow through."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If the connector handles them cleanly, good. If the answer is a manual step or a spreadsheet on the side, you now know the real cost of that choice before you have paid for it."
+    },
+    {
+     "kind": "quote",
+     "text": "A connector that handles your easy orders and fails your hard ones will create a second manual process, just a less visible one."
+    }
+   ]
+  },
+  {
+   "id": "ownership-and-monitoring",
+   "title": "Rules 6 and 7: Name owners and watch for failures",
+   "navLabel": "Owners and monitoring",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Rule 6: name an owner for each integration and for its errors. Failed syncs that nobody reads are a known failure pattern. An order fails to reach the ERP, an error message goes to an inbox no one checks, and weeks later the stock numbers are wrong and nobody knows why."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Write down, for each connection, one person who is responsible, one backup, and where error alerts go. This does not need to be a technical person. It needs to be someone who will look, and who knows whom to call."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Rule 7: plan for change. Software products update their interfaces from time to time, and a connection that worked last year can stop working after an update. Ask your vendor or developer how they will find out about such changes, who will apply the fix, and whether that work is covered in your agreement or billed separately."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Write the owner list",
+       "text": "For each connection, record the owner, the backup and the vendor contact in one shared document."
+      },
+      {
+       "title": "Send alerts to a real place",
+       "text": "Route failed-sync alerts to a shared mailbox or chat group that more than one person reads."
+      },
+      {
+       "title": "Review weekly at first",
+       "text": "In the first month after launch, spend ten minutes a week checking failed records and fixing the cause, not just the record."
+      },
+      {
+       "title": "Agree who handles updates",
+       "text": "Settle in writing who is responsible when a connected product changes and the link breaks."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "migrating-data",
+   "title": "Rule 8: Migrate with a checklist, and keep it proportionate",
+   "navLabel": "Migrating data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Integration often comes together with moving data into a new or upgraded ERP. The same careful approach applies. Business owners own the data decisions, such as what to keep, what to drop and which version of a record is correct, even if someone else does the technical loading."
+    },
+    {
+     "kind": "diagram",
+     "title": "A sensible data migration sequence",
+     "steps": [
+      "Audit the data you have",
+      "Map old fields to new fields",
+      "Run trial loads and fix issues",
+      "Reconcile counts and balances",
+      "Define a rollback plan",
+      "Cut over and support the first close"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Two points deserve emphasis. First, migrate active records, not all history. Open invoices, open orders and stock on hand are the usual core. Old, closed transactions can often stay in an archive that you can still search."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Second, run at least two trial loads before the real one, and check the results properly. Validation means comparing record counts and reconciling financial totals between old and new systems. If you set targets, such as an accuracy level or an acceptable downtime window, treat them as figures you choose for your own business, not as industry norms."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Where possible, cut over at the start of an accounting period, and make sure your accounts team has support during the first month-end close. That is when hidden mapping errors usually show up."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Finally, keep effort proportionate. Some pages suggest ERP integration is only for large firms. A small business can benefit too, but the plan should be smaller: fewer flows, fewer systems, a shorter checklist. The discipline stays the same even when the scale does not."
+    }
+   ]
+  },
+  {
+   "id": "gst-and-next-steps",
+   "title": "India note: GST e-invoicing, and what to do next",
+   "navLabel": "GST and next steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If your business issues GST e-invoices, your ERP has to talk to the government's Invoice Registration Portal (IRP). Published information describes several ways to do this: a direct API connection for taxpayers who are eligible, a connection through a GST Suvidha Provider (GSP), a connection offered by your ERP provider, or manual upload through the portal. GSPs charge their own fees, which vary, so ask for current quotes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Whichever route you use, your ERP should store what the IRP returns for each invoice: the Invoice Reference Number (IRN), the signed QR code and the acknowledgement details. Ask your vendor to show you where these are stored and how they print on the invoice."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Rules, thresholds and eligibility change, so check the current position on the official GST e-invoice portal or with your tax adviser. We are not giving tax or legal advice here. The same applies to data protection law: if you are unsure how personal data rules affect your integration, speak to a qualified adviser."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Do small businesses need ERP integration?",
+       "a": "Not always. If you have one system and a few manual steps, connecting may not be worth it yet. Start with the flows that cost you the most time or cause the most errors, and keep the scope small."
+      },
+      {
+       "q": "Should we use a connector, middleware or custom development?",
+       "a": "It depends on how standard your processes are and how many systems you need to link. A connector suits standard cases, middleware suits several systems, and custom work suits unusual rules. Test any option against your hardest real orders first."
+      },
+      {
+       "q": "How much does ERP integration cost?",
+       "a": "It depends on the number of systems, the method, the data volume and who maintains it afterwards. Prices for middleware and GSP services vary by vendor, so ask for written quotes that include ongoing support."
+      },
+      {
+       "q": "Do we need to clean data first?",
+       "a": "Yes. Integration spreads bad data across every connected system. Fix duplicates, codes and missing tax details at the source before you connect."
+      },
+      {
+       "q": "Who should own the integration after launch?",
+       "a": "Name one responsible person and a backup for each connection, and decide where error alerts go. Without an owner, failed syncs tend to go unnoticed."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you want a second pair of eyes on your plan, we can help you list the flows, check the data and choose a method before any money is spent on building."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services",
+       "to": "/services"
+      },
+      {
+       "text": "Digital Transformation for Manufacturing: 7 Steps",
+       "to": "/blogs/digital-transformation-for-manufacturing-companies"
+      },
+      {
+       "text": "Automating Reports with Power BI: A Plain Guide",
+       "to": "/blogs/automating-reports-with-power-bi"
+      },
+      {
+       "text": "Best CRM for a Growing Service Business",
+       "to": "/blogs/best-crm-for-a-growing-service-business"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Planning to connect your ERP with other systems? Tell us what you are trying to fix and we will talk through the options.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "29 November 2026",
+ "imageAlt": "Two colleagues in a small Indian office go over a paper file together beside a desk with a cup of tea and a stack of invoices."
+}

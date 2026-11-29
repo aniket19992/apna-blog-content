@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "erp-integration-best-practices",
+   "name": "ERP integration",
+   "title": "ERP Integration Best Practices: 8 Rules for Owners",
+   "excerpt": "ERP integration best practices for business owners in India: clean data, pick the right method, name an owner, and handle GST e-invoicing sensibly.",
+   "section": "Data",
+   "tags": [
+    "ERP integration",
+    "data migration",
+    "GST e-invoicing",
+    "business systems",
+    "middleware"
+   ],
+   "date": "29 November 2026",
+   "imageAlt": "Two colleagues in a small Indian office go over a paper file together beside a desk with a cup of tea and a stack of invoices.",
+   "minutes": 8,
+   "publishedAt": "2026-11-29T08:20:27+05:30"
+  },
+  {
    "slug": "customer-portal-development-cost-india",
    "name": "Customer portal cost",
    "title": "Customer Portal Development Cost in India",
