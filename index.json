@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "best-ai-agents-for-small-business",
+   "name": "AI agents for business",
+   "title": "Best AI Agents for Small Business: A Buyer's List",
+   "excerpt": "A plain list of the types of AI agents a small business can try first, how they are priced, and what to check on data and control before you buy.",
+   "section": "Automation",
+   "tags": [
+    "AI agents",
+    "small business",
+    "automation",
+    "pricing",
+    "DPDP"
+   ],
+   "date": "29 November 2026",
+   "imageAlt": "A shop owner and a staff member review a printed task list together at a desk by a window in a small office.",
+   "minutes": 7,
+   "publishedAt": "2026-11-29T14:09:41+05:30"
+  },
+  {
    "slug": "erp-integration-best-practices",
    "name": "ERP integration",
    "title": "ERP Integration Best Practices: 8 Rules for Owners",

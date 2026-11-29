@@ -1,0 +1,231 @@
+{
+ "name": "AI agents for business",
+ "title": "Best AI Agents for Small Business: A Buyer's List",
+ "excerpt": "A plain list of the types of AI agents a small business can try first, how they are priced, and what to check on data and control before you buy.",
+ "slug": "best-ai-agents-for-small-business",
+ "section": "Automation",
+ "tags": [
+  "AI agents",
+  "small business",
+  "automation",
+  "pricing",
+  "DPDP"
+ ],
+ "sections": [
+  {
+   "id": "how-to-read-lists",
+   "title": "How to read a best AI agents list",
+   "navLabel": "Reading the lists",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you search for the best AI agents for small business, you will find many ranked lists. Most are written in English, priced in dollars and aimed at American companies. Some are published by a vendor that also appears in the list, and the vendor tends to rank its own product first. Scores such as 9.2 out of 10 usually come with no stated method. We suggest reading them as product catalogues, not as neutral reviews."
+    },
+    {
+     "kind": "paragraph",
+     "text": "So this post does not crown one winner. A ranking cannot know your business. Instead we list the kinds of agent a small business can sensibly try, name tools only where we can point you to a public price page, and show how to pick one job for a first pilot. An agent here means software that does a task for you, such as answering a query, sorting a lead or preparing a draft, rather than only replying to questions."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One more point on prices. Vendors change plans often, and third-party articles lag behind. Wherever we mention a price model, treat it as a pointer and check the vendor's current page, including whether GST is added in rupees."
+    }
+   ]
+  },
+  {
+   "id": "seven-types",
+   "title": "Six agents worth trying first",
+   "navLabel": "The list",
+   "blocks": [
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "1. Customer support agent",
+       "text": "Answers common questions on your website or messaging channel and passes difficult ones to a person. Tools such as Intercom Fin and the HubSpot customer agent are priced per resolution. Salesforce Agentforce lists a per-conversation price. Read how each vendor counts a resolution before comparing."
+      },
+      {
+       "title": "2. Workflow agent",
+       "text": "Connects your apps and acts on what arrives, for example reading an enquiry email and filling a sheet. Zapier Agents has a free tier with a monthly activity limit and a paid plan, and n8n has a community edition you can self-host. Check both pricing pages, because limits change."
+      },
+      {
+       "title": "3. Office assistant inside your productivity suite",
+       "text": "Microsoft 365 Copilot drafts documents, summarises meetings and searches your files. Sources we read disagree on its current price and offers, so confirm on microsoft.com and ask whether a small-business plan applies."
+      },
+      {
+       "title": "4. Lead follow-up agent",
+       "text": "Replies to new enquiries quickly, asks qualifying questions and books a call. This usually sits on top of your CRM, so choose the CRM first and the agent second."
+      },
+      {
+       "title": "5. Back-office agent",
+       "text": "Reads invoices, sorts documents and prepares reports for review. It suits businesses where staff retype the same data between files each week."
+      },
+      {
+       "title": "6. Custom agent built for one process",
+       "text": "When your process is unusual or tied to your own software, a bought tool may not fit. A tailored agent can be built around your data and your approval rules. This costs more upfront, so it makes sense only after a simpler tool has shown the job is worth automating."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Notice that the list is by job, not by brand. A small business gets more from one agent doing one dull task reliably than from a general assistant that does ten things loosely."
+    }
+   ]
+  },
+  {
+   "id": "pricing",
+   "title": "How agents are priced and what to check",
+   "navLabel": "Pricing",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Agent pricing generally follows one of three models: a fee per user per month, a fee per unit of usage or credit, or a fee per resolved task. Each behaves differently as you grow. Per-seat pricing is easy to predict. Usage pricing can surprise you in a busy month. Per-resolution pricing sounds fair, but the counting rules differ between vendors, and some exclude certain cases from the count."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The price page shows a free tier with a note that it is only available for now.",
+      "The vendor does not explain what counts as one resolution or one activity.",
+      "Prices are in dollars with no mention of GST or the exchange rate you will actually pay.",
+      "A yearly plan is the only way to get the headline monthly price.",
+      "There is no way to see usage before the bill arrives."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Before you sign, ask for the current rate in writing, ask what happens when you exceed the limit, and ask whether you can cancel monthly. A small test month costs far less than a wrong annual commitment."
+    }
+   ]
+  },
+  {
+   "id": "data-and-control",
+   "title": "Customer data and control",
+   "navLabel": "Data and control",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Agents touch customer names, phone numbers and sometimes payment details. India's Digital Personal Data Protection Rules were notified in November 2025 and come into force in phases, with dates in November 2025, November 2026 and May 2027. Published summaries disagree on which duty applies when, so check the official Gazette text on the MeitY website or ask your own adviser. We are not giving legal advice here."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Practical questions to put to any vendor: where is our data stored, is it used to train your models, can we delete it on request, and will you sign a data processing agreement? We could not confirm India-based hosting for any of the tools named above, so ask each vendor directly."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On control, SMEStreet's guidance for Indian MSMEs is a sensible baseline. Do not let an agent send payments, sign contracts, delete records or contact people outside the company without a human review. Every agent should have a named owner, an activity log and a way to switch it off. This is advice, not regulation, and we recommend following it."
+    }
+   ]
+  },
+  {
+   "id": "first-pilot",
+   "title": "Run a small first pilot",
+   "navLabel": "First pilot",
+   "blocks": [
+    {
+     "kind": "diagram",
+     "title": "A four-week pilot",
+     "steps": [
+      "Pick one repetitive job",
+      "Write down the current steps",
+      "Run the agent with review",
+      "Compare time and errors",
+      "Keep, change or stop"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Choose one job",
+       "text": "Pick a task that is frequent, rule-based and low-risk, such as answering the same ten customer questions or sorting enquiries."
+      },
+      {
+       "title": "Name an owner",
+       "text": "One person checks the agent's work daily and can switch it off."
+      },
+      {
+       "title": "Keep a human in the loop",
+       "text": "Let the agent draft, and have staff approve until the mistakes become rare and predictable."
+      },
+      {
+       "title": "Measure before and after",
+       "text": "Note how long the job took and how many errors occurred before the pilot, then compare after a month using your own numbers."
+      },
+      {
+       "title": "Decide",
+       "text": "If the saving is real, widen the scope slowly. If not, stop and you have lost little."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Our own products follow the same habit. In Commenti, our tool for LinkedIn comments, users approve each comment first or let it post within limits, and we learned that approval first builds trust and that safety limits are a feature. The same logic applies to any agent you adopt."
+    }
+   ]
+  },
+  {
+   "id": "faq-next",
+   "title": "Questions and next steps",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Which is the best AI agent for a very small business?",
+       "a": "There is no single best one. Start from the job you want done, such as support replies or lead follow-up, and trial one tool on that job with a human reviewing the output."
+      },
+      {
+       "q": "Are free AI agent plans enough?",
+       "a": "They can be enough for a test. Free tiers carry activity limits and may change, so do not build a business process on one without checking the current terms."
+      },
+      {
+       "q": "Can a non-technical owner run an agent?",
+       "a": "Many tools are set up through forms and templates, so yes for simple jobs. For anything connected to your accounts, billing or customer data, get technical help to set it up safely."
+      },
+      {
+       "q": "Do I need a custom agent?",
+       "a": "Not at first. Try a ready tool. Consider custom work when your process is unusual, your data sits in your own software, or tool fees and workarounds keep growing."
+      },
+      {
+       "q": "How do I keep customer data safe?",
+       "a": "Ask vendors where data is stored, whether it trains their models and how to delete it. Limit what the agent can see, and read the official DPDP text or ask an adviser about your duties."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you would like help choosing a first job or building an agent around your own process, we are happy to talk it through."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "AI Agent Development Services: A Buyer's Guide",
+       "to": "/blogs/ai-agent-development-services-buyers-guide"
+      },
+      {
+       "text": "AI Chatbot for Customer Support: A Plain Guide",
+       "to": "/blogs/ai-chatbot-for-customer-support-guide"
+      },
+      {
+       "text": "Best CRM for a Growing Service Business",
+       "to": "/blogs/best-crm-for-a-growing-service-business"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure which job to automate first? Tell us about your process and we will suggest a sensible pilot.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "29 November 2026",
+ "imageAlt": "A shop owner and a staff member review a printed task list together at a desk by a window in a small office."
+}
