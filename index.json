@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "healthcare-app-development-compliance-in-india",
+   "name": "Healthcare app compliance",
+   "title": "Healthcare App Compliance in India: What to Check",
+   "excerpt": "Healthcare app development compliance in India starts with three checks: medical device status, ABDM use and DPDP duties. Here is how to sort them.",
+   "section": "Product",
+   "tags": [
+    "healthcare app",
+    "compliance",
+    "DPDP",
+    "ABDM",
+    "CDSCO",
+    "CERT-In"
+   ],
+   "date": "30 November 2026",
+   "imageAlt": "A woman in a cotton kurta reviews a printed document at a desk in a bright office, with a colleague standing beside a window.",
+   "minutes": 7,
+   "publishedAt": "2026-11-30T11:21:44+05:30"
+  },
+  {
    "slug": "framer-vs-webflow-for-business-websites",
    "name": "Framer vs Webflow",
    "title": "Framer vs Webflow for Business Websites",

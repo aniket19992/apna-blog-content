@@ -1,0 +1,219 @@
+{
+ "name": "Healthcare app compliance",
+ "title": "Healthcare App Compliance in India: What to Check",
+ "excerpt": "Healthcare app development compliance in India starts with three checks: medical device status, ABDM use and DPDP duties. Here is how to sort them.",
+ "slug": "healthcare-app-development-compliance-in-india",
+ "section": "Product",
+ "tags": [
+  "healthcare app",
+  "compliance",
+  "DPDP",
+  "ABDM",
+  "CDSCO",
+  "CERT-In"
+ ],
+ "sections": [
+  {
+   "id": "why-compliance-confuses",
+   "title": "Why compliance feels confusing",
+   "navLabel": "The problem",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you plan a health app, you will quickly meet a long list of laws and acronyms. Most pages on healthcare app development compliance in India list every rule and leave you to guess which one applies to you. That is not useful for an owner who needs to decide a budget and pick a developer."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We find it easier to work from three questions. Is the app a medical device in the legal sense? Will it connect to the ABDM (Ayushman Bharat Digital Mission) system? And what duties does it carry for the personal data it holds? Answer these and most of the picture becomes clear."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A note before we start. Laws and guidance in this area are still moving, and we have not given legal advice here. Dates below come from secondary sources, so please check the official text, or ask a lawyer, before you commit money."
+    }
+   ]
+  },
+  {
+   "id": "medical-device-test",
+   "title": "Check 1: is your app a medical device?",
+   "navLabel": "Medical device",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The Central Drugs Standard Control Organisation (CDSCO) issued a draft guidance on medical device software on 21 October 2025. It separates software as a medical device, which is standalone, from software inside a medical device, which is embedded. The guidance applies only to software that meets the definition of a medical device under the Medical Devices Rules."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A final guidance document followed, issued on 21 July 2026 (circular F. No. MED-16028/2/2025-eoffice). Check the CDSCO site for the text and date. Some legal commentary also says the guidance clarifies the existing Medical Devices Rules, 2017, rather than creating new ones. Read it that way, and confirm against the final text."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In practice, ask what the software does. An app that books appointments, stores visit notes or sends a medicine reminder is a different thing from one that analyses data to support a diagnosis or treatment decision. The second kind is where the device question gets serious. If your app drifts toward interpreting results, get a regulatory opinion before you build, not after."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The app analyses readings or images and suggests a condition or treatment",
+      "Your marketing says the app diagnoses, detects or treats something",
+      "The app drives a clinical decision without a doctor reviewing it",
+      "You plan to connect the app to a measuring device or sensor",
+      "You are unsure and nobody has written down why the app is not a device"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abdm-and-data",
+   "title": "Check 2: will you connect to ABDM?",
+   "navLabel": "ABDM",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The ABDM Health Data Management Policy governs how health data is exchanged in that system. The ABHA privacy policy on the official ABDM site says data collection needs consent, and sharing needs free, clear, informed and specific consent. If your app links ABHA IDs or exchanges records, design your consent screens around that from the start."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Developers generally have to work through the ABDM sandbox before going live. Check the current steps on sandbox.abdm.gov.in, because older copies of the guidance circulate online. The final CDSCO guidance also says software that handles patient health information must align with ABDM. Read that line in the final text to see how it applies to your product."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be careful with a popular claim: that being ABDM compliant makes you compliant with the data protection law. At least one legal source treats the two as separate laws, and we would too. You may need to satisfy both."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Two more claims you will hear need checking before you rely on them. One is that government tenders exclude apps without ABDM certification. We found that only on a vendor page. The other is that health data must be stored in India. Secondary sources say so, but we could not tie it to an official text. Ask a lawyer, and make your hosting decision with that answer in hand."
+    }
+   ]
+  },
+  {
+   "id": "dpdp-and-incidents",
+   "title": "Check 3: data protection and breach duties",
+   "navLabel": "DPDP and breaches",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The Digital Personal Data Protection (DPDP) Rules 2025 were notified on 13 November 2025. Most duties apply from 13 May 2027, while the rules on Consent Managers have applied since 13 November 2026 (Rule 4, Consent Manager registration). That part mostly matters to Consent Managers, not ordinary app owners. So the claim that everything applies from November 2025 is wrong for most obligations. A proposal to shorten the timeline to 12 months was reported, but we could not confirm it had been notified. Check the Gazette text for the current position."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On breaches, secondary sources say the Rules require you to tell affected users without delay and to send a detailed report to the Data Protection Board within 72 hours. Confirm the wording in the Rules, Rule 7 in particular."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Separately, the CERT-In Directions of 28 April 2022 require specified cyber incidents to be reported within 6 hours of noticing them or being told about them. The clock starts from awareness, and the full report need not be complete in that time. The Directions point to logs staying within India, so ask your lawyer to confirm what that means for your hosting."
+    },
+    {
+     "kind": "diagram",
+     "title": "What a breach plan should cover",
+     "steps": [
+      "Notice or receive a report of an incident",
+      "Report to CERT-In within 6 hours, for listed incident types",
+      "Tell affected users without delay",
+      "Send a detailed report to the Board in 72 hours",
+      "Fix the cause and record what happened"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "who-is-responsible",
+   "title": "Who is responsible: the hospital or the builder?",
+   "navLabel": "Responsibility",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "When a clinic commissions an app and a developer builds and runs it, both may handle patient data. Who carries which duty is easy to leave vague, and that is where trouble starts. We recommend settling it in writing before development begins."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Penalty amounts under the DPDP law, and whether extra obligations apply to a small clinic app, are points we could not confirm. Ask your lawyer about them directly instead of relying on a vendor's summary."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Write down what data the app holds",
+       "text": "List every field: names, phone numbers, reports, prescriptions, images. Mark which are health data."
+      },
+      {
+       "title": "Name the owner of each duty",
+       "text": "Consent, storage, breach reporting and deletion each need a named person or company, not a shared hope."
+      },
+      {
+       "title": "Put it in the contract",
+       "text": "Ask for the incident procedure, the sandbox steps for ABDM and the data location in writing."
+      },
+      {
+       "title": "Review before launch",
+       "text": "Have a lawyer read the consent screens and the contract against the official texts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "questions-and-next-steps",
+   "title": "Questions owners ask, and next steps",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Does every health app need CDSCO approval?",
+       "a": "No. The guidance applies only to software that meets the legal definition of a medical device. Get a written opinion on where your app falls."
+      },
+      {
+       "q": "When do the DPDP duties start?",
+       "a": "Most apply from 13 May 2027. The Consent Manager rules have applied since 13 November 2026, per secondary sources, and mostly matter to Consent Managers. Verify in the Gazette text."
+      },
+      {
+       "q": "Is ABDM compliance enough for data protection?",
+       "a": "We would not assume so. Sources treat the DPDP law as separate, so plan for both."
+      },
+      {
+       "q": "What should a developer give me in writing?",
+       "a": "Their ABDM sandbox process, their incident procedure covering the CERT-In 6 hour report, and where data will be stored."
+      },
+      {
+       "q": "Can you quote a cost for compliance?",
+       "a": "No. Cost depends on what the app does, which systems it connects to and what audits you need. Any fixed number without that detail should be questioned."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you are weighing a health app and want a second view on scope before you sign with anyone, talk to us. We can help you turn these three checks into a clear brief."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "SVAAS case study",
+       "to": "/work/svaas"
+      },
+      {
+       "text": "Building SVAAS",
+       "to": "/blogs/building-svaas"
+      },
+      {
+       "text": "Custom Web App Development for Startups",
+       "to": "/blogs/custom-web-application-development-for-startups"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Planning a healthcare app and unsure what to ask a developer? Tell us what it does and we will help you scope it.",
+     "linkText": "Contact us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "30 November 2026",
+ "imageAlt": "A woman in a cotton kurta reviews a printed document at a desk in a bright office, with a colleague standing beside a window."
+}
