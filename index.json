@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "framer-vs-webflow-for-business-websites",
+   "name": "Framer vs Webflow",
+   "title": "Framer vs Webflow for Business Websites",
+   "excerpt": "Framer vs Webflow for business websites: how plans, editors, CMS and shops decide the real bill, and how to choose without trusting vendor claims.",
+   "section": "Web",
+   "tags": [
+    "Framer",
+    "Webflow",
+    "website builder",
+    "no-code",
+    "business website",
+    "CMS"
+   ],
+   "date": "30 November 2026",
+   "imageAlt": "Two people sit together at a table in a bright office, discussing notes over a laptop that faces away from the viewer.",
+   "minutes": 7,
+   "publishedAt": "2026-11-30T08:12:34+05:30"
+  },
+  {
    "slug": "best-ai-agents-for-small-business",
    "name": "AI agents for business",
    "title": "Best AI Agents for Small Business: A Buyer's List",

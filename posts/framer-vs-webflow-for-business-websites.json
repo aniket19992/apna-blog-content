@@ -1,0 +1,245 @@
+{
+ "name": "Framer vs Webflow",
+ "title": "Framer vs Webflow for Business Websites",
+ "excerpt": "Framer vs Webflow for business websites: how plans, editors, CMS and shops decide the real bill, and how to choose without trusting vendor claims.",
+ "slug": "framer-vs-webflow-for-business-websites",
+ "section": "Web",
+ "tags": [
+  "Framer",
+  "Webflow",
+  "website builder",
+  "no-code",
+  "business website",
+  "CMS"
+ ],
+ "sections": [
+  {
+   "id": "the-short-answer",
+   "title": "The short answer for business owners",
+   "navLabel": "Short answer",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are comparing Framer vs Webflow for business websites, the honest answer is that both can run a good company site, and the choice rarely comes down to which tool is better. It comes down to what your site needs to do, who will edit it after launch, and how many extras you will pay for each month."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most articles on this topic come from agencies and tool sellers, and many state opinions as facts. Claims such as one tool being faster, or one needing two to four times the build hours, are usually one company's view. We leave those out here and focus on what you can check yourself."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Our starting view is simple. Framer tends to suit a marketing site with a modest amount of content. Webflow tends to suit a site with a lot of structured content, many editors, or a built-in shop. Both views come from reviewer comparisons, so test them against your own needs before you decide."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Prices change often. The figures below were reported in late 2026 by third-party sources, so open framer.com/pricing and webflow.com/pricing, switch the monthly and yearly toggle, and confirm before you budget."
+    }
+   ]
+  },
+  {
+   "id": "what-plans-cost",
+   "title": "What the plans cost, and why the plan is the smallest line",
+   "navLabel": "Plans and cost",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Framer has Free, Basic, Pro and Enterprise plans. Reported prices are $10 (Basic) and $30 (Pro) a month on yearly billing, and $15 and $45 on monthly billing. Basic includes a custom domain, 2 CMS collections and 50 GB bandwidth. Pro adds more collections, more bandwidth, staging, redirects and branching."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Webflow splits its pricing differently. Site plans start with a free Starter plan that only gives a webflow.io address. Basic is reported at $15 a month on yearly billing with a custom domain but no CMS. Premium is reported at $25 a month yearly, and it includes the CMS. Webflow reportedly merged its older CMS and Business plans into Premium in May 2026, so articles older than that quote different prices."
+    },
+    {
+     "kind": "paragraph",
+     "text": "So is Framer always cheaper? Not necessarily. Framer Basic undercuts Webflow Basic, but if you need a CMS on Webflow you start at Premium at $25, against Framer Pro at $30 if you need its higher limits. The gap is small either way."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The bigger numbers come from the extras. On Framer, reported add-ons include editor seats at $20 a month, content editors at $10 and extra locales at $20 each. On Webflow, a workspace plan sits on top of the site plan, with Growth reported at $49 a month yearly, and store plans start from $29 a month yearly. Several people editing, or several languages, can change the total more than the plan does."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also check the monthly toggle. Sources disagree on how much extra monthly billing costs compared with yearly, so do not rely on a percentage someone quotes. Read the number on the page."
+    }
+   ]
+  },
+  {
+   "id": "side-by-side",
+   "title": "Where they differ in daily use",
+   "navLabel": "Differences",
+   "blocks": [
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "CMS and blog",
+       "text": "Reviewers describe Framer's CMS as simpler and Webflow's as more established for large structured content, bulk CSV imports and handing content to editors. For a blog with a few dozen posts, either may be enough."
+      },
+      {
+       "title": "Online shop",
+       "text": "Webflow has native store features on its ecommerce plans. Framer usually works through Shopify or a third-party cart. If selling online is central, this difference matters."
+      },
+      {
+       "title": "Editors and seats",
+       "text": "Both charge for extra people in some form. Count who will really edit: the owner, a marketing person, an outside writer. Then price those seats on both."
+      },
+      {
+       "title": "Languages",
+       "text": "Framer lists locales as paid add-ons. Webflow localisation costs are reported by only one source we saw, so get a current quote for your language count before you decide."
+      },
+      {
+       "title": "Staging and safety",
+       "text": "Framer Pro lists staging and branching. Check what each plan gives you for testing changes before they go live, and do not assume an uptime promise on self-serve plans."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "On speed, we will not pick a winner. Claims that one platform scores better on page speed come from vendors and agencies, with no benchmark shown. Test your own finished pages with a free speed tool before launch, and judge the result you actually get."
+    }
+   ]
+  },
+  {
+   "id": "india-specific",
+   "title": "Points Indian businesses should check first",
+   "navLabel": "India checks",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most comparisons ignore the practical side for a company in India. We could not find a reliable source on several of these, so treat the list below as questions to settle before you commit, not as answers."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Whether your company card can pay in US dollars, and what your bank charges on foreign currency payments.",
+      "How GST or other tax applies to the subscription and invoice. Ask your tax adviser, because we do not give tax advice.",
+      "Whether the invoice carries your company name, as your accountant will need it.",
+      "Rupee prices you may see from an Indian connection. They can differ from dollar prices, so confirm at checkout.",
+      "Data export and ownership terms on each platform. Read them before you build, not after.",
+      "Who holds the account login. It should be your company email, not a freelancer's personal one."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The last point matters more than it looks. If an agency or freelancer builds the site under their own account, you may struggle to take it over later. Create the account yourself, then invite the builder."
+    }
+   ]
+  },
+  {
+   "id": "how-to-choose",
+   "title": "How to choose in five steps",
+   "navLabel": "How to choose",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "We recommend a short, written process rather than a tool debate. It takes an afternoon and prevents most regrets."
+    },
+    {
+     "kind": "diagram",
+     "title": "A simple tool selection process",
+     "steps": [
+      "List pages and content types",
+      "Count editors and languages",
+      "Price both tools with extras",
+      "Build one real page on each",
+      "Decide and set up your own account"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "List what the site must do",
+       "text": "Write down the pages, the blog or case studies, forms, any shop, and any integrations such as your CRM or WhatsApp."
+      },
+      {
+       "title": "Count the people and languages",
+       "text": "Name each person who will edit and each language you need. These drive the monthly bill."
+      },
+      {
+       "title": "Price both with extras",
+       "text": "Use the current pricing pages with the yearly and monthly toggle. Add editor seats, locales and any store plan. Compare the total, not the plan."
+      },
+      {
+       "title": "Build one real page on each",
+       "text": "Take your most complex page, such as a service page with a form, and build it on both free plans. Ask the person who will edit later to try changing it."
+      },
+      {
+       "title": "Decide and own the account",
+       "text": "Pick the one your editor found easier and that fits the budget. Open the account under your company, and keep the login with you."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If the site is mostly a handful of pages that rarely change, either tool will do and the cheaper total wins. If the site will grow into hundreds of structured items or sell products, lean toward the one with the stronger content and store features, and confirm that on a test build."
+    }
+   ]
+  },
+  {
+   "id": "when-neither-fits",
+   "title": "When a builder is not enough, and common questions",
+   "navLabel": "FAQ and next step",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Site builders suit brochure sites, landing pages and content sites. If you need customer logins, deep integration with your accounting or ERP, or workflows that run behind the site, a builder may only cover the front end. In that case the website and the business system are two separate decisions, and it helps to plan both together."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Which is better for a small business website, Framer or Webflow?",
+       "a": "Neither wins for every business. Framer is often described as simpler for marketing sites, and Webflow as stronger for large content and shops. Build one real page on each and price your editors and languages before choosing."
+      },
+      {
+       "q": "Is Framer cheaper than Webflow?",
+       "a": "Not always. Framer Basic is reported at a lower yearly price than Webflow Basic, but Webflow includes a CMS from Premium. Editors, locales and add-ons usually decide the final bill, so check both pricing pages."
+      },
+      {
+       "q": "Can a non-developer edit these sites?",
+       "a": "Generally yes, for text and images, once a builder has set up the pages properly. Have your actual editor try a change during the test build, since ease is personal."
+      },
+      {
+       "q": "Can I run an online shop on either?",
+       "a": "Webflow has native store features on its ecommerce plans. Framer usually connects to Shopify or another cart. Check current plans for your product count and payment needs."
+      },
+      {
+       "q": "Should I check GST and payment details before buying?",
+       "a": "Yes. Confirm currency, card payment and invoice details with the platform at checkout, and ask your tax adviser how GST applies. We do not give tax advice."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services",
+       "to": "/services"
+      },
+      {
+       "text": "Custom Web App Development for Startups",
+       "to": "/blogs/custom-web-application-development-for-startups"
+      },
+      {
+       "text": "Customer Portal Development Cost in India",
+       "to": "/blogs/customer-portal-development-cost-india"
+      },
+      {
+       "text": "Best CRM for a Growing Service Business",
+       "to": "/blogs/best-crm-for-a-growing-service-business"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether a site builder or a custom build fits your business? Tell us what the site needs to do and we will talk it through.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "30 November 2026",
+ "imageAlt": "Two people sit together at a table in a bright office, discussing notes over a laptop that faces away from the viewer."
+}
