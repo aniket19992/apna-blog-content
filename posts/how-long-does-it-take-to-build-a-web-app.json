@@ -1,0 +1,241 @@
+{
+ "name": "Web app timeline",
+ "title": "How Long Does It Take to Build a Web App?",
+ "excerpt": "A plain guide to how long it takes to build a web app: typical ranges, what each stage takes, and what the owner can do to avoid delays.",
+ "slug": "how-long-does-it-take-to-build-a-web-app",
+ "section": "Web",
+ "tags": [
+  "web app development",
+  "project timeline",
+  "custom software",
+  "MVP",
+  "India"
+ ],
+ "sections": [
+  {
+   "id": "short-answer",
+   "title": "The short answer, and why it is a range",
+   "navLabel": "Short answer",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are asking how long it takes to build a web app, the honest answer is a range, not a number. Published estimates from agencies put a narrow tool with one main workflow at roughly 4 to 8 weeks, a standard business app with logins, payments, dashboards and integrations at roughly 3 to 6 months, and a complex or regulated platform at 6 to 12 months or more."
+    },
+    {
+     "kind": "paragraph",
+     "text": "These figures come from vendor and agency blogs, not from any official body, and the vendors have an interest in their own estimates. They also disagree with each other. One agency puts a simple web app at 3 to 5 months, while another says most custom apps take anywhere from 6 weeks to 6 months. Treat every figure as indicative and ask your own vendor to explain theirs."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The wide spread is itself useful. It tells you that the timeline depends less on the technology and more on what you are asking for, how clearly you can describe it, and how quickly your side responds. The rest of this post breaks down those factors so you can plan with a realistic range."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Narrow tool, one workflow",
+       "text": "Often quoted at about 4 to 8 weeks. One type of user, one core job, few integrations."
+      },
+      {
+       "title": "Standard business app",
+       "text": "Often quoted at about 3 to 6 months. Logins, roles, payments, dashboards, and connections to other software."
+      },
+      {
+       "title": "Complex or regulated platform",
+       "text": "Often quoted at 6 to 12 months or more. Many user types, heavy integrations, strict data or audit needs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "where-time-goes",
+   "title": "Where the time actually goes",
+   "navLabel": "Where time goes",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many owners assume the timeline is the coding time. It is not. Agency breakdowns suggest that discovery, design, testing and launch together take about as long as the build itself. One estimate puts discovery at 10 to 20 percent of the total, design at 15 to 20 percent, development at 45 to 55 percent, and testing and launch at 15 to 20 percent. That is one source's view, so use it as a rough shape only."
+    },
+    {
+     "kind": "diagram",
+     "title": "Typical stages of a web app project",
+     "steps": [
+      "Discovery and scope",
+      "Design and prototype",
+      "Core engineering",
+      "Testing and fixes",
+      "Launch and handover"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Another agency gives typical durations per stage: discovery 1 to 3 weeks, design 2 to 4 weeks, core engineering 6 to 14 weeks or more, testing 1 to 3 weeks, and launch 1 to 2 weeks. Added up, that already lands in the range of a few months for a standard app, which matches the broader estimates above."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Notice that the stages overlap in practice. Good teams start engineering the safe parts while design on the later screens is still being finished. But the stages cannot be skipped. Teams that jump straight to coding without a clear scope tend to pay for it later in rework, which costs more time than the discovery would have."
+    }
+   ]
+  },
+  {
+   "id": "what-slows-projects",
+   "title": "What slows a project down",
+   "navLabel": "What slows it",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Several agencies make the same point: waiting on people, not writing code, is the usual cause of delay. One says the build is rarely what slows a project, and that waiting on content and approvals is. Another calls an unclear scope that keeps changing the biggest timeline killer. A third notes that reviews and approvals sit on the critical path, because other work waits for them."
+    },
+    {
+     "kind": "paragraph",
+     "text": "That is good news for an owner, because most of these causes are within your control. Here are the warning signs that a timeline is about to stretch."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The scope is described as 'something like our current Excel process, but better' with no written list of screens or rules.",
+      "Nobody on your side has been named as the single person who approves designs and answers questions.",
+      "Content, logos, price lists, sample data or product photos are still to be collected after the project starts.",
+      "Every review round brings new features rather than corrections to what was agreed.",
+      "Two or three senior people each want to approve every screen, and they disagree.",
+      "Integrations with existing software, such as accounting or an ERP, are mentioned late and not scoped.",
+      "The quote gives one delivery date with no stages, so you cannot see where it might slip."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you recognise two or three of these, fix them before signing. A week spent writing down the main workflows and who approves what usually saves more than a week later."
+    }
+   ]
+  },
+  {
+   "id": "shorten-timeline",
+   "title": "How to shorten the timeline without cutting corners",
+   "navLabel": "Shorten it",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "You cannot make a good app arrive faster by asking for it faster. You can, however, remove the things that make it slow. This is the order we recommend."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Cut the first version to one core job",
+       "text": "Decide what single workflow the app must do on day one. Everything else goes on a list for version two. A narrow first release is the most reliable way to land at the short end of the ranges."
+      },
+      {
+       "title": "Name one decision maker",
+       "text": "Choose one person who can say yes or no to designs and questions within a day or two. Shared approvals are a common cause of waiting."
+      },
+      {
+       "title": "Prepare content and data early",
+       "text": "Gather logos, text, product lists, sample records and access to any systems the app must connect to before design is finished, not after."
+      },
+      {
+       "title": "List integrations up front",
+       "text": "Write down every system the app must talk to, such as payment gateways, accounting software or WhatsApp. Each one adds work, and surprises here are expensive."
+      },
+      {
+       "title": "Agree a review rhythm",
+       "text": "Fix a weekly demo and a deadline for feedback. Feedback that arrives in one batch per week is easier to act on than scattered messages."
+      },
+      {
+       "title": "Keep change requests separate",
+       "text": "New ideas that appear mid-project should be noted, priced and scheduled, not quietly absorbed. This protects both the date and the budget."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "On the question of speed, be careful with claims that any web app can be built in a day or a week. AI builder vendors do claim days for focused tools, but they are selling that route. One agency's view is that anything with multiple user roles or integrations realistically needs more than four weeks to do well. A quick prototype can be useful for testing an idea, but it is not the same as a system your staff and customers rely on."
+    }
+   ]
+  },
+  {
+   "id": "india-checks",
+   "title": "Things to check in India before you fix a date",
+   "navLabel": "India checks",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If your app stores personal data of customers or staff, check how India's data protection rules affect your plan. The Digital Personal Data Protection Rules were notified on 14 November 2025 with an eighteen-month phased compliance period, according to the official PIB release. Core obligations are expected to start in May 2027, but secondary sources give 13 May and 14 May, so confirm the exact date in the official gazette or with your legal adviser. This is not legal advice, and what applies to your business is a question for a qualified professional."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The practical point for your timeline is that consent, data storage and deletion features are easier to design in from the start than to add later. Mention this to your vendor during discovery so it is scoped, not discovered at testing."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also check what your quote includes. Ask who pays for discovery, whether hosting is in the price or separate, how long post-launch fixes are covered, and what happens to the source code at the end. Government hosting requirements you may read about online apply to government procurement, so do not assume they apply to a private business app. Ask your vendor and your own advisers what applies to you."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Finally, ask for the timeline in stages with dates for each, and for a written list of what you need to supply and by when. A vendor who can show both is thinking about the real project rather than quoting a number to win the work."
+    }
+   ]
+  },
+  {
+   "id": "faq-and-next-steps",
+   "title": "Questions owners ask, and where to go next",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "How long does it take to build a simple web app?",
+       "a": "Published agency estimates range from about 4 to 8 weeks for a narrow tool with one main workflow to 3 to 5 months for a simple app with more features. The difference comes mostly from scope. Ask your vendor what is included in their figure."
+      },
+      {
+       "q": "Why do quotes from different agencies show such different timelines?",
+       "a": "Sources disagree because they assume different scope, team size and review speed. Compare quotes by asking each vendor to list the screens, roles and integrations they have assumed, and to show the stages with dates."
+      },
+      {
+       "q": "Can an MVP be built in a few weeks?",
+       "a": "For a narrow tool with one core flow, recent agency pages suggest 4 to 8 weeks. Older pages say 2 to 4 months for any MVP, so do not rely on a single number. The scope of the first version matters more than the label."
+      },
+      {
+       "q": "Does the timeline include design and testing?",
+       "a": "It should. Discovery, design, testing and launch often take as long as the build itself. If a quote only mentions development time, ask what happens to the other stages."
+      },
+      {
+       "q": "What can I do to avoid delays?",
+       "a": "Write down the core workflow, name one decision maker, prepare content and data early, list integrations up front, and keep new ideas separate from the agreed scope."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Custom Web App Development for Startups",
+       "to": "/blogs/custom-web-application-development-for-startups"
+      },
+      {
+       "text": "Customer Portal Development Cost in India",
+       "to": "/blogs/customer-portal-development-cost-india"
+      },
+      {
+       "text": "CI/CD Pipeline Setup for Small Teams",
+       "to": "/blogs/ci-cd-pipeline-setup-for-small-teams"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you have a web app in mind and want to talk through scope and a realistic timeline in stages, we are happy to look at it with you.",
+     "linkText": "Talk to us about your project",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "1 December 2026",
+ "imageAlt": "A small team of three people in a bright office in Pune discusses a project plan over a table, with sticky notes on a whiteboard behind them."
+}

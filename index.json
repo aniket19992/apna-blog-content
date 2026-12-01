@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-long-does-it-take-to-build-a-web-app",
+   "name": "Web app timeline",
+   "title": "How Long Does It Take to Build a Web App?",
+   "excerpt": "A plain guide to how long it takes to build a web app: typical ranges, what each stage takes, and what the owner can do to avoid delays.",
+   "section": "Web",
+   "tags": [
+    "web app development",
+    "project timeline",
+    "custom software",
+    "MVP",
+    "India"
+   ],
+   "date": "1 December 2026",
+   "imageAlt": "A small team of three people in a bright office in Pune discusses a project plan over a table, with sticky notes on a whiteboard behind them.",
+   "minutes": 8,
+   "publishedAt": "2026-12-01T14:16:34+05:30"
+  },
+  {
    "slug": "how-much-does-business-automation-cost",
    "name": "Automation cost",
    "title": "How Much Does Business Automation Cost?",
