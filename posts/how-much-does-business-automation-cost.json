@@ -1,0 +1,245 @@
+{
+ "name": "Automation cost",
+ "title": "How Much Does Business Automation Cost?",
+ "excerpt": "A plain look at how much business automation costs in India: tool fees, one-time build costs, upkeep, and what pushes a quote up or down.",
+ "slug": "how-much-does-business-automation-cost",
+ "section": "Automation",
+ "tags": [
+  "automation cost",
+  "business automation",
+  "Zapier",
+  "Power Automate",
+  "n8n",
+  "India"
+ ],
+ "sections": [
+  {
+   "id": "three-bills",
+   "title": "Automation has three bills, not one",
+   "navLabel": "Three bills",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are asking how much business automation costs, the honest first answer is that it depends on which bill you mean. Most projects carry three separate costs: the monthly fee for the automation tool, the one-time cost of building the workflow, and the ongoing cost of keeping it working. Articles that quote a single number usually blur these together, which is why the ranges you find online disagree so widely."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Some owners only need the first bill. If your process is simple and someone on your team has the patience to set it up, a subscription tool may be all you pay for. Others need a custom build because the process touches several systems, or because the rules are specific to your business. In that case the build fee usually dominates in the first year, and tool fees are the smaller part."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This post separates the three bills, gives the tool prices we could confirm, and explains what makes a quote go up. We have kept the build-cost ranges broad on purpose, because they come from vendors rather than from any independent survey."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "The tool fee",
+       "text": "A monthly or yearly subscription to a platform such as Zapier, Power Automate or n8n. It usually grows with how much work the tool does."
+      },
+      {
+       "title": "The build fee",
+       "text": "A one-time cost for designing, connecting and testing the workflow, whether you pay an agency, a freelancer or your own staff's time."
+      },
+      {
+       "title": "The upkeep",
+       "text": "Fixing breakages, updating connections when other software changes, and adjusting the workflow as your process changes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tool-fees",
+   "title": "What the common tools charge",
+   "navLabel": "Tool fees",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Three platforms come up most often for small and mid-sized businesses. The figures below come from third-party reports dated late 2026, so treat them as a guide and check each vendor's own pricing page before you decide. Two of the three price in US dollars, so your rupee cost moves with the exchange rate. Check today's rate, and ask your CA whether the quoted price includes GST or whether tax is added on top."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Zapier",
+       "text": "Reported plans: a free plan with 100 tasks a month and two-step Zaps only; Professional from $19.99 a month billed yearly, or $29.99 billed monthly, for 750 tasks; Team from $69 a month billed yearly, or $103.50 monthly, for 2,000 tasks and up to 25 users; and custom Enterprise pricing. Note that the monthly price is about half as much again as the yearly one."
+      },
+      {
+       "title": "Microsoft Power Automate",
+       "text": "Reported pricing: Premium at $15 per user a month billed yearly, and bot-based Process plans at $150 per bot a month, with Hosted Process at $215 per bot a month. Many Microsoft 365 plans already include flows that use standard connectors, while premium connectors need the paid licence. Check Microsoft's licensing page for your plan."
+      },
+      {
+       "title": "n8n",
+       "text": "The self-hosted Community edition is free to use, but you pay for the server and for someone to look after it. Paid cloud plans were quoted from about 20 euros a month billed annually. Check n8n's own site for the current plans."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The detail that surprises people is how Zapier counts usage. It bills per task, and a task is each action step that runs, while triggers and filters are not counted. A workflow with five action steps that runs 200 times a month uses far more tasks than a workflow with one step. Prices climb as volume climbs, and one list we saw shows the Professional plan at roughly $89 a month billed yearly for 5,000 tasks. Only one source gave that figure, so verify it before relying on it."
+    },
+    {
+     "kind": "stat",
+     "value": "100 tasks",
+     "text": "The monthly allowance on Zapier's free plan, per late 2026 reports. A single busy workflow can use this up quickly."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Our advice is to count the action steps in your process before you compare plans. Multiply the steps by how often the process runs in a month. That one calculation tells you whether a free or entry plan can cope, or whether you are really looking at a mid-tier plan."
+    }
+   ]
+  },
+  {
+   "id": "build-costs",
+   "title": "What the build costs in India",
+   "navLabel": "Build costs",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "For the one-time build, the ranges we found come from agencies and consultants who sell this work, and none of them explains how it reached its numbers. Read them as a broad picture, not a price list. Vendors reported roughly the following for 2026."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "A single workflow",
+       "text": "Around ₹15,000 to ₹75,000. Think of a form that creates a record, sends a message and notifies a person."
+      },
+      {
+       "title": "A departmental or multi-workflow project",
+       "text": "Around ₹60,000 to ₹2.5 lakh. Several linked workflows for one team, such as sales or accounts."
+      },
+      {
+       "title": "AI or agent projects",
+       "text": "Around ₹2 lakh to ₹10 lakh and more. These involve language models, custom logic and more testing."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The spread inside each band is wide because the work behind two similar-sounding projects can be very different. Connecting two cloud tools that already have ready-made connectors is quick. Connecting an old accounting package with no proper interface is not. The label on the project tells you very little. The systems it touches tell you a lot."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hourly rates tell a similar story. A secondhand guide put freelancers on marketplaces at about $5 to $26 an hour, automation agencies at $32 to $63, and large consultancies at $63 to $160. Treat those as indicative only. The cheapest rate is not automatically the cheapest project, because a workflow that breaks every month costs you time even if it was cheap to build."
+    },
+    {
+     "kind": "diagram",
+     "title": "How a first automation project usually runs",
+     "steps": [
+      "Pick one process that repeats often",
+      "Write down every step and exception",
+      "Build and test with real sample data",
+      "Run it with a person checking results",
+      "Review the monthly bill and fix gaps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "what-drives-the-quote",
+   "title": "What pushes a quote up",
+   "navLabel": "Cost drivers",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "When two quotes for the same job differ by a large margin, the difference is almost always in scope, not in skill. These are the things that change the number most. If a quote does not mention them, ask about them."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Many exceptions: the process has special cases, approvals or manual overrides that must be coded in.",
+      "Old or closed systems: software with no connector or interface, so data has to be moved by workaround.",
+      "High volume: thousands of runs a month push you into higher tool plans, especially on task-based pricing.",
+      "Many users: per-user licences, as with Power Automate Premium, add up as more people need access.",
+      "Messy data: names, phone numbers or product codes entered in inconsistent ways need cleaning first.",
+      "No named owner: nobody on your side can answer questions during the build, so the work stalls and the cost stretches.",
+      "Vague success measure: without a clear definition of done, scope keeps growing."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A useful habit is to ask any supplier, including us, to split the quote into the three bills described earlier. If a proposal gives a single figure with no split, you cannot tell how much is one-time and how much recurs. That makes it hard to compare offers and harder to plan next year's budget."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be wary of savings claims attached to a quote. Statements such as a fixed percentage return in the first year, or that a certain amount replaces two or three employees, rest on assumed savings rather than measured ones. Work out your own saving from the hours your team actually spends, and be conservative."
+    }
+   ]
+  },
+  {
+   "id": "upkeep-and-budget",
+   "title": "Upkeep, and how to set a budget",
+   "navLabel": "Upkeep and budget",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Automations are not finished when they go live. Other software changes its connections, a form gets a new field, a staff member leaves and an account lapses. Two 2026 guides give different pictures of upkeep: one suggests budgeting 10 to 20 percent of the build cost a year, and another puts a monthly retainer at ₹10,000 to ₹50,000. They disagree, so use them only to remind yourself that upkeep is a real line in the budget."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For a small first project, we would start with the cheapest approach that can work. Choose one process that repeats often and annoys your team. Test it on a free or entry plan if the volume allows. If the tool handles it, you may not need a custom build at all. If it does not, you will at least know exactly what the gap is, and any supplier can quote against that gap instead of against a guess."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Set aside a modest amount for the first three months, review the actual tool bill and the hours saved, and only then decide whether to extend to a second process. This keeps the commitment small while you learn what the work really costs in your own setting."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "What is a realistic budget for a first automation?",
+       "a": "Vendors report about ₹15,000 to ₹75,000 for a single workflow in India, plus the tool subscription. These are vendor estimates, not a survey, so get at least two written quotes that split build, tool and upkeep."
+      },
+      {
+       "q": "Is self-hosted n8n really free?",
+       "a": "Only the software is free. You still pay for a server and for someone to install, secure and maintain it. Check n8n's own site for current plan details."
+      },
+      {
+       "q": "Why is Zapier's bill higher than I expected?",
+       "a": "Zapier counts each action step that runs as a task, so a multi-step workflow that runs often uses many tasks. Also, the monthly price is noticeably higher than the yearly price. Check the current plans on Zapier's pricing page."
+      },
+      {
+       "q": "Should I use a subscription tool or hire someone to build it?",
+       "a": "If the process is simple and uses apps with ready-made connectors, a subscription tool set up by your own team may be enough. If it involves old systems, many exceptions or sensitive data, paying for a build is usually safer."
+      },
+      {
+       "q": "Do the quoted prices include GST?",
+       "a": "We could not confirm how tax is treated on every subscription, so ask the vendor and check with your CA. Dollar prices also change with the exchange rate."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Best CRM for a Growing Service Business",
+       "to": "/blogs/best-crm-for-a-growing-service-business"
+      },
+      {
+       "text": "How to automate WhatsApp messages for business",
+       "to": "/blogs/how-to-automate-whatsapp-messages-for-business"
+      },
+      {
+       "text": "Best AI Agents for Small Business",
+       "to": "/blogs/best-ai-agents-for-small-business"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you have one process in mind and want it priced in three clear parts, tell us what it involves and we will respond with how we would approach it.",
+     "linkText": "Talk to us about your process",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "1 December 2026",
+ "imageAlt": "Two people in a small Pune office sit at a desk going over a printed sheet of costs together in the afternoon light."
+}

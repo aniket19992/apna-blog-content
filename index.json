@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-much-does-business-automation-cost",
+   "name": "Automation cost",
+   "title": "How Much Does Business Automation Cost?",
+   "excerpt": "A plain look at how much business automation costs in India: tool fees, one-time build costs, upkeep, and what pushes a quote up or down.",
+   "section": "Automation",
+   "tags": [
+    "automation cost",
+    "business automation",
+    "Zapier",
+    "Power Automate",
+    "n8n",
+    "India"
+   ],
+   "date": "1 December 2026",
+   "imageAlt": "Two people in a small Pune office sit at a desk going over a printed sheet of costs together in the afternoon light.",
+   "minutes": 9,
+   "publishedAt": "2026-12-01T08:21:04+05:30"
+  },
+  {
    "slug": "healthcare-app-development-compliance-in-india",
    "name": "Healthcare app compliance",
    "title": "Healthcare App Compliance in India: What to Check",
