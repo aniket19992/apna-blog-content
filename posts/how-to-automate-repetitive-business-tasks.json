@@ -1,0 +1,251 @@
+{
+ "name": "Task automation",
+ "title": "How to Automate Repetitive Business Tasks",
+ "excerpt": "A plain five-stage method for Indian business owners: audit your tasks, fix the process, pilot one workflow, keep a person in the loop, then review.",
+ "slug": "how-to-automate-repetitive-business-tasks",
+ "section": "Automation",
+ "tags": [
+  "automation",
+  "business process",
+  "workflow",
+  "small business",
+  "DPDP"
+ ],
+ "sections": [
+  {
+   "id": "start-here",
+   "title": "Start with the work, not the tool",
+   "navLabel": "Start here",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most owners who ask how to automate repetitive business tasks begin by shopping for software. We recommend the opposite order. Look at the work first, decide what deserves automating, and only then choose a tool. Tools are easy to change later. A badly chosen task or a messy process is much harder to undo once it is running."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This guide gives you a plain method you can follow with a spreadsheet and a few conversations with your team. It does not depend on any one product. The method is our own advice, drawn from guidance that is fairly consistent across the automation vendors and consultancies that write about this, so treat it as a sensible starting point and not as a law."
+    },
+    {
+     "kind": "diagram",
+     "title": "The five stages",
+     "steps": [
+      "Audit your repetitive tasks",
+      "Fix the process first",
+      "Pilot one workflow",
+      "Keep a person in the loop",
+      "Assign an owner and review"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The sections below take each stage in turn. If you only have an afternoon, do the first one. Even without building anything, a written list of where your team's time goes is useful."
+    }
+   ]
+  },
+  {
+   "id": "audit-tasks",
+   "title": "Stage 1: Audit what your team repeats",
+   "navLabel": "Audit",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Ask each person to note, for about a week, every task they do more than once. Write down what the task is, how long one run takes, how often it happens, and who is involved. Do not trust memory. People forget the small five-minute jobs that add up, such as copying a lead from an email into a sheet or sending the same payment reminder again."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Then rank the list by two things: time per run multiplied by frequency, and how rule-based the task is. A task that follows the same steps every time is a good candidate. A task that needs judgement, negotiation or a sense of the customer's mood usually is not."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Lead capture and follow-up",
+       "text": "Enquiries arriving from forms, email or messages and being copied by hand into a sheet or CRM."
+      },
+      {
+       "title": "Reminders and status updates",
+       "text": "Payment reminders, appointment confirmations and order status messages that follow a fixed pattern."
+      },
+      {
+       "title": "Reports and data entry",
+       "text": "Weekly numbers pulled from several places and pasted into one file for the owner."
+      },
+      {
+       "title": "Approvals and handovers",
+       "text": "Requests that move from one person to the next by chat, where nobody can see the current status."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Do not automate everything on the list. Pick one task that is frequent, low risk and easy to describe. A first win in a boring corner of the business teaches you more than an ambitious project that touches customers and money on day one."
+    }
+   ]
+  },
+  {
+   "id": "fix-process",
+   "title": "Stage 2: Fix the process before you automate it",
+   "navLabel": "Fix process",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Several sources name this as the most common mistake, and we agree: automating a bad process only makes the bad process run faster. If your team handles the same request three different ways, a tool will not decide which way is right. You have to decide, and write it down."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Draw the task as a short list of steps. Who starts it, what information is needed, what happens at each step, and what counts as done. Remove steps that exist only out of habit. Agree on one way to name things, one place where data lives and one rule for exceptions."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Data matters here too. Software will not fix messy records for you, and AI will not clean them automatically. If customer names, phone numbers or product codes are entered inconsistently, tidy them first. Otherwise your automation will copy the mess into more places."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Two people on the team describe the same task differently",
+      "The task depends on one person who keeps the steps in their head",
+      "Data for the task sits in several files with different formats",
+      "Exceptions are common and nobody knows how to handle them",
+      "Nobody can say what a finished task looks like"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If several of these are true, spend your time on the process, not the tool. That work pays off even if you never automate anything."
+    }
+   ]
+  },
+  {
+   "id": "pilot-and-tools",
+   "title": "Stage 3: Pilot one workflow and pick a tool",
+   "navLabel": "Pilot",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Once the process is clear, choose a tool that fits it. For simple connections between apps you already use, general automation platforms such as Zapier or Power Automate are common options. One source notes that Power Automate is often included in an existing Microsoft plan, so check what you already pay for before buying anything new."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Pricing and free-tier limits change. They usually depend on how many times your workflow runs, which plan you choose and what subscriptions you already have. Check the vendor's current pricing page rather than relying on an old article. For a wider view of what automation costs, see our post on business automation cost."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Write the pilot scope",
+       "text": "One workflow, one team, a clear start and end. State what success looks like in plain words."
+      },
+      {
+       "title": "Build the smallest version",
+       "text": "Automate only the steps you already agreed on. Leave exceptions to a person for now."
+      },
+      {
+       "title": "Run it alongside the manual way",
+       "text": "One vendor suggests about two weeks of parallel running. That is a suggestion, not a standard, so judge the length by how often the task happens."
+      },
+      {
+       "title": "Compare results",
+       "text": "Check that the automated output matches what your team would have done. Note every difference and find the cause."
+      },
+      {
+       "title": "Switch over, then expand",
+       "text": "Turn off the manual version only when you trust the new one. Then pick the next task from your list."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If the task is something specialised, such as scheduling and tracking comments on LinkedIn, a purpose-built product can suit better than a general platform. We built Commenti for that job. Users approve each comment or let it post within limits, and daily limits and pacing are part of the product. The lesson we took from it applies broadly: let people approve first, because it builds trust."
+    }
+   ]
+  },
+  {
+   "id": "people-and-review",
+   "title": "Stages 4 and 5: People in the loop, owners and review",
+   "navLabel": "Control and review",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Keep a person in the loop for risky steps. As a rule, we recommend human approval before anything is sent to a customer, before a financial record changes, and before anything that affects someone's employment. Automate the preparation and let a person press the final button. As trust grows, you can loosen the rule for the steps that have proved safe."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The idea that automation runs by itself and can be forgotten is disputed by most sources, and we agree. Forms change, apps update, staff leave and rules shift. Give each automation a named owner who knows what it does, how to tell if it has stopped, and who to call. Add a simple alert for failures so you hear about a problem from the system and not from an unhappy customer."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Review on a schedule. Sources suggest quarterly or twice a year. At each review, ask whether the task still exists, whether the steps have changed and whether the output is still correct."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If your automation touches customer personal data, such as lead forms, a CRM or messages, keep India's Digital Personal Data Protection Act, 2023 in mind. Its Rules were notified in November 2025, and obligations phase in over about 18 months. Whether the Act applies to you depends on how you process digital personal data, so please check with a qualified lawyer and the official text on the MeitY website. This is not legal advice."
+    }
+   ]
+  },
+  {
+   "id": "questions-and-next",
+   "title": "Questions owners ask, and where to go next",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Which task should I automate first?",
+       "a": "Choose one that is frequent, rule-based and low risk, such as copying enquiries into a sheet or sending routine reminders. Avoid anything that needs judgement or changes financial records for your first pilot."
+      },
+      {
+       "q": "Do I need a developer?",
+       "a": "Not always. Simple connections between tools you already use can often be set up by a careful team member using a general automation platform. Custom systems, unusual data or many connected tools are where outside help is more likely to pay off."
+      },
+      {
+       "q": "How much will it cost?",
+       "a": "It depends on the tool, the plan, how many times the workflow runs and what you already subscribe to. Check the current pricing on the vendor's site, and count the time your team spends setting up and checking it."
+      },
+      {
+       "q": "Can I let automation send messages to customers on its own?",
+       "a": "We recommend starting with approval by a person, then relaxing it for messages that have proved safe over time. Anything unusual should always go to a human."
+      },
+      {
+       "q": "How do I know the automation is still working?",
+       "a": "Name an owner, add failure alerts and review on a schedule, quarterly or twice a year. Spot-check outputs against what your team would have done by hand."
+      },
+      {
+       "q": "Does the data protection law affect my automation?",
+       "a": "It may, if you process digital personal data in India. Ask a qualified lawyer and read the official text, since we cannot give legal advice."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How much does business automation cost?",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      },
+      {
+       "text": "Automating reports with Power BI",
+       "to": "/blogs/automating-reports-with-power-bi"
+      },
+      {
+       "text": "Automate WhatsApp messages for business",
+       "to": "/blogs/how-to-automate-whatsapp-messages-for-business"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Have a list of repetitive tasks and not sure which to automate first? Tell us about them and we will talk it through.",
+     "linkText": "Contact us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "2 December 2026",
+ "imageAlt": "A small team in a Pune office gathers around a whiteboard sketch of a process while the owner explains the steps."
+}

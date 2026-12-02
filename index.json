@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-to-automate-repetitive-business-tasks",
+   "name": "Task automation",
+   "title": "How to Automate Repetitive Business Tasks",
+   "excerpt": "A plain five-stage method for Indian business owners: audit your tasks, fix the process, pilot one workflow, keep a person in the loop, then review.",
+   "section": "Automation",
+   "tags": [
+    "automation",
+    "business process",
+    "workflow",
+    "small business",
+    "DPDP"
+   ],
+   "date": "2 December 2026",
+   "imageAlt": "A small team in a Pune office gathers around a whiteboard sketch of a process while the owner explains the steps.",
+   "minutes": 8,
+   "publishedAt": "2026-12-02T11:18:30+05:30"
+  },
+  {
    "slug": "how-to-build-a-power-bi-dashboard-for-sales",
    "name": "Power BI sales dashboard",
    "title": "How to Build a Power BI Dashboard for Sales",
