@@ -1,0 +1,273 @@
+{
+ "name": "Power BI sales dashboard",
+ "title": "How to Build a Power BI Dashboard for Sales",
+ "excerpt": "A plain guide for owners on how to build a Power BI dashboard for sales: what to prepare, the build steps, who needs a licence and who maintains it.",
+ "slug": "how-to-build-a-power-bi-dashboard-for-sales",
+ "section": "Data",
+ "tags": [
+  "Power BI",
+  "sales dashboard",
+  "reporting",
+  "business intelligence",
+  "data"
+ ],
+ "sections": [
+  {
+   "id": "before-you-start",
+   "title": "Before you open Power BI",
+   "navLabel": "Before you start",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you want to know how to build a Power BI dashboard for sales, the tool is the easy part. Most of the effort goes into deciding what the dashboard should answer and getting your sales data into a clean shape. A dashboard built on unclear questions and messy sheets will look good for a week and then nobody will trust it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Start with a page of paper, not software. Write down the five or six questions you ask about sales every week. Typical ones: how much did we sell this month compared with last month, which products or services bring the most revenue, which salesperson or branch is ahead, which customers have gone quiet, and how much is still in the pipeline. If a number does not help you decide something, leave it off."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Then decide who will look at it. This matters more than most owners expect, because it decides your licence cost. A dashboard only you read is a very different budget from one that twenty people open every morning. We cover that in a later section."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "You cannot name the three decisions the dashboard should help with",
+      "Sales numbers live in several Excel files that nobody has reconciled",
+      "Each salesperson records customer names in their own way",
+      "Nobody is named as the owner of the dashboard after launch",
+      "You expect one dashboard to serve the owner, the sales team and the accounts team equally"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If two or more of these apply, fix them first. They are cheaper to solve on paper than inside a finished report."
+    }
+   ]
+  },
+  {
+   "id": "prepare-data",
+   "title": "Get your sales data ready",
+   "navLabel": "Prepare data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Power BI connects to many sources. Microsoft documents Excel files, databases and web sources among them, and you reach them through Get Data on the Home ribbon. For most small and mid-sized businesses the source is an Excel sheet, a CRM export or a file exported from billing software."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Whatever the source, aim for one simple table of sales lines. Each row should be one invoice line or one order, with columns such as date, invoice number, customer, product or service, quantity, amount, salesperson and branch. Keep one meaning per column. Do not mix amounts with and without GST in the same column, and do not leave totals or merged cells in the middle of the data."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "One date format",
+       "text": "Pick a single date format and check that every row follows it. Mixed formats are a common reason monthly totals look wrong."
+      },
+      {
+       "title": "Consistent names",
+       "text": "Make sure a customer or product is spelled the same way everywhere. Otherwise one customer appears as three in your charts."
+      },
+      {
+       "title": "Clear amount basis",
+       "text": "Decide whether the dashboard shows amounts before or after tax, and say so on the page."
+      },
+      {
+       "title": "A separate customer and product list",
+       "text": "If you can, keep short lists of customers and products with their categories, so you can group sales by region, segment or product type."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A licence does not remove the need for this preparation. Cleaning data is real work, and it is usually where the time goes. If your billing software exports are awkward, ask whoever maintains it what the cleanest export option is before you build anything on top."
+    }
+   ]
+  },
+  {
+   "id": "build-steps",
+   "title": "Build the dashboard step by step",
+   "navLabel": "Build steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Power BI Desktop is a free Windows application from Microsoft for connecting to data and building reports. Microsoft recommends installing it from the Microsoft Store so it updates automatically, and only the latest version is supported. If your team uses Macs, Desktop will not run on them, so plan for a Windows machine for whoever builds it."
+    },
+    {
+     "kind": "diagram",
+     "title": "From sales sheet to shared dashboard",
+     "steps": [
+      "Write the questions",
+      "Clean the sales data",
+      "Load data in Desktop",
+      "Build report pages",
+      "Publish and pin visuals",
+      "Share and review"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Load the data",
+       "text": "Open Desktop, choose Get Data on the Home ribbon, select your Excel file or other source and load the sales table. Check the column types so dates are dates and amounts are numbers."
+      },
+      {
+       "title": "Start with a few headline numbers",
+       "text": "Add cards for total sales, number of invoices and average invoice value. Add a comparison with the previous month or the same month last year."
+      },
+      {
+       "title": "Add a trend",
+       "text": "A line or column chart of sales by month shows direction at a glance. Put a date filter next to it so people can pick a period."
+      },
+      {
+       "title": "Break sales down",
+       "text": "Add a chart for sales by product, one by salesperson or branch, and a table of the top customers. Keep each chart to one question."
+      },
+      {
+       "title": "Add slicers to the report",
+       "text": "Slicers for period, branch and product let viewers explore without asking you for another report. Slicers belong to the report. A pinned dashboard cannot be filtered or sliced, so viewers who need to filter must open the report or a live pinned report page."
+      },
+      {
+       "title": "Publish and pin",
+       "text": "Publish the report to the Power BI service. Microsoft describes a dashboard as a single page of visuals, and you make one by pinning visuals from a report. Pin only the handful of numbers you check daily, and remember that the pinned dashboard will not have the slicers."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "One point of terms is worth knowing. A report is built on one semantic model and can have a single page or many pages, and a dashboard is the one-page summary you pin in the service. Many people use the words interchangeably, and for a first version that is fine. Just know which one you are editing."
+    }
+   ]
+  },
+  {
+   "id": "design-and-licence",
+   "title": "Keep the design plain and plan the licences",
+   "navLabel": "Design and licences",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Put the most important number at the top left, since that is where people look first. Use few colours, and use the same colour for the same thing on every page. Avoid decorative charts. A sales dashboard succeeds when the owner opens it at nine in the morning and knows within a minute whether the month is on track."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Microsoft also provides free sample sales reports, such as Sales and Marketing, Store Sales and Retail Analysis. Copy one and study how it is laid out before you design your own."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Now the cost question. Desktop is free, so building costs nothing in software. Sharing is where licences matter. Below Fabric F64 capacity, every person who views shared content needs a Pro or Premium Per User licence. At F64 or larger, free-licence users can view the content. Confirm the current rules on Microsoft's own licensing page before you promise access to your whole team."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We have deliberately left out rupee and dollar figures. The price depends on the exchange rate, whether you pay monthly or yearly, and GST, and published figures differ from site to site. Check the live price on Microsoft's India pricing page, multiply by the number of viewers, and then decide whether everyone really needs their own seat. Some owners find that a weekly PDF or a shared screen for the owner and two managers is enough at first."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Features that depend on extra capacity, such as the Copilot assistant, may cost more again. Treat them as a later decision, not part of the first version."
+    }
+   ]
+  },
+  {
+   "id": "maintain-and-hire",
+   "title": "Who keeps it running, and when to get help",
+   "navLabel": "Maintenance and help",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A dashboard is only as good as the data behind it. Decide at the start who refreshes it, who fixes it when a column changes, and who answers when someone asks why a number differs from the invoice register. If the answer is nobody, the dashboard will quietly go stale."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Name an owner",
+       "text": "One person is responsible for the numbers, even if someone else built the report."
+      },
+      {
+       "title": "Agree a refresh routine",
+       "text": "Decide whether data is refreshed by hand or on a schedule, and how the source file is updated before that."
+      },
+      {
+       "title": "Reconcile monthly",
+       "text": "Compare dashboard totals with your accounts at month end. Differences point to data problems early."
+      },
+      {
+       "title": "Review the questions",
+       "text": "Every quarter, remove charts nobody uses and add the question people keep asking."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "You can often build a first version in-house if you have someone comfortable with Excel and a few spare hours. Help makes sense when data comes from several systems, when numbers must match accounts exactly, or when you need the refresh to run without anyone touching it. In that case we would start by agreeing the questions and checking the sources, then build a small first dashboard and grow it from there."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you want to see how reporting can run without manual effort, our plain guide on automating reports with Power BI is a good next read."
+    }
+   ]
+  },
+  {
+   "id": "questions-and-next-steps",
+   "title": "Common questions and next steps",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Is Power BI free for building a sales dashboard?",
+       "a": "Power BI Desktop, the Windows application for building reports, is free according to Microsoft. Sharing with other people is where paid licences usually come in, so check Microsoft's current licensing page."
+      },
+      {
+       "q": "Can I build a Power BI dashboard from Excel?",
+       "a": "Yes. Excel is one of the data sources Power BI can connect to through Get Data. Keep the sheet as one clean table with a row per sale for the best results."
+      },
+      {
+       "q": "Does Power BI Desktop work on a Mac?",
+       "a": "Microsoft describes Desktop as a Windows application. Mac users can generally work in the browser service, but building is easier on a Windows machine."
+      },
+      {
+       "q": "What is the difference between a report and a dashboard?",
+       "a": "A report is built on one semantic model and can have one page or many. A dashboard is a single page of visuals pinned from one or more reports in the Power BI service. Slicers work in the report, not on a pinned dashboard."
+      },
+      {
+       "q": "How much will it cost in rupees?",
+       "a": "It depends on the exchange rate, the billing term, GST and how many people need to view. Prices vary between sources, so check Microsoft's India pricing page for the live figure."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Automating Reports with Power BI: A Plain Guide",
+       "to": "/blogs/automating-reports-with-power-bi"
+      },
+      {
+       "text": "How Much Does Business Automation Cost?",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      },
+      {
+       "text": "Best CRM for a Growing Service Business",
+       "to": "/blogs/best-crm-for-a-growing-service-business"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Want a sales dashboard your team will actually use? Tell us what you track today and we will suggest a sensible first version.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "2 December 2026",
+ "imageAlt": "Two colleagues in a small office look at a printed sales chart on the wall while one takes notes in a notebook."
+}

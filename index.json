@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-to-build-a-power-bi-dashboard-for-sales",
+   "name": "Power BI sales dashboard",
+   "title": "How to Build a Power BI Dashboard for Sales",
+   "excerpt": "A plain guide for owners on how to build a Power BI dashboard for sales: what to prepare, the build steps, who needs a licence and who maintains it.",
+   "section": "Data",
+   "tags": [
+    "Power BI",
+    "sales dashboard",
+    "reporting",
+    "business intelligence",
+    "data"
+   ],
+   "date": "2 December 2026",
+   "imageAlt": "Two colleagues in a small office look at a printed sales chart on the wall while one takes notes in a notebook.",
+   "minutes": 8,
+   "publishedAt": "2026-12-02T08:16:54+05:30"
+  },
+  {
    "slug": "how-long-does-it-take-to-build-a-web-app",
    "name": "Web app timeline",
    "title": "How Long Does It Take to Build a Web App?",
