@@ -1,0 +1,232 @@
+{
+ "name": "Payment gateway integration",
+ "title": "How to Integrate a Payment Gateway in a Web App",
+ "excerpt": "A plain guide for business owners on how to integrate a payment gateway in a web app: what to decide, how to confirm payments, and what you inherit.",
+ "slug": "how-to-integrate-a-payment-gateway-in-a-web-app",
+ "section": "Fintech",
+ "tags": [
+  "payment gateway",
+  "web app",
+  "Razorpay",
+  "PCI DSS",
+  "RBI",
+  "checkout"
+ ],
+ "sections": [
+  {
+   "id": "before-you-code",
+   "title": "Decide these things before anyone writes code",
+   "navLabel": "Before you code",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are wondering how to integrate a payment gateway in a web app, the code is the smaller part of the job. Most of the risk sits in decisions the owner makes: who holds the money, what documents the gateway needs from you, how an order becomes 'paid', and what security duties you still carry after the gateway takes the card details."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most guides online are written for developers and are full of code. This one is for the person who will pay for the work and live with the result. You do not need to read code to follow it, but you should be able to ask your developer the right questions."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Start with the basic shape. Your customer pays on a checkout, the gateway processes the payment through the card networks, banks or UPI, and the money is settled to your bank account. In India, the company running this for you is usually a payment aggregator, and the Reserve Bank of India regulates aggregators through a Master Direction, RBI/DPSS/2025-26/141, dated 15 September 2025, which consolidated earlier instruments. You do not have to read all of it, but it explains why the gateway will ask you questions."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Who you are contracting with",
+       "text": "RBI's Master Direction says aggregators must work only with merchants they have a contract with. So expect an onboarding process and a signed agreement, not just an account you create in five minutes."
+      },
+      {
+       "title": "What the gateway will ask of you",
+       "text": "Merchants must complete customer due diligence with officially valid documents and PAN, according to secondary summaries of the rules. Confirm the exact wording on the RBI page and with your chosen provider, and keep your business documents ready."
+      },
+      {
+       "title": "Where the money sits",
+       "text": "Non-bank aggregators must hold merchant funds in an escrow account with a scheduled commercial bank, as secondary sources describe it. Check the RBI text if this matters to your finance team."
+      },
+      {
+       "title": "What it costs",
+       "text": "Fees, GST on fees and payout charges differ by provider and by your business type. Read each provider's current pricing page and ask for the terms in writing. We do not quote rates because they change."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hosted-or-custom",
+   "title": "Choose between a hosted checkout and a custom one",
+   "navLabel": "Hosted vs custom",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The main technical choice is how much of the payment screen you build yourself. With a hosted or embedded checkout, the gateway shows the card or UPI fields and handles the sensitive details. With a fully custom form, your own page handles more of that data, and your security burden grows quickly. For most small and mid-sized businesses, we recommend the hosted or embedded option, because it keeps card details away from your own servers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be careful with one common belief: that a hosted payment page means PCI DSS does not apply to you. It does apply. PCI DSS v4.0.1 is the active version, and merchants who use a hosted or embedded checkout usually fall under the shortest self-assessment questionnaire, SAQ A. That is lighter, but it is not zero."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The script requirements 6.4.3 and 11.6.1 were removed from SAQ A and replaced by an eligibility criterion. In plain terms, if you embed the provider's payment form in your own page, for example in an iframe, you must confirm that your site is not open to script attacks. A full redirect to the provider's own payment page is different, because this criterion is aimed at merchants who embed the form. Under PCI SSC FAQ 1588, as summarised by secondary sources, the merchant can rely on the provider's confirmation that its embedded solution has that protection. Ask your gateway for that confirmation in writing, and read the FAQ itself on pcisecuritystandards.org, since we only point you to it and cannot judge your exact case."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Your developer proposes collecting card numbers in your own form and does not mention PCI at all.",
+      "Nobody can tell you which self-assessment questionnaire applies to your setup.",
+      "Your checkout page loads many third-party scripts and nobody keeps a list of them.",
+      "You are told that using a hosted page removes all compliance duties."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "integration-steps",
+   "title": "The steps of a sensible integration",
+   "navLabel": "Integration steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The order below is the one we would follow for a typical web app. Gateways differ in detail, so treat their own documentation as the final word. We use Razorpay's published docs as the example here because they are clear on the points that matter most."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Create the account and start in test mode",
+       "text": "Razorpay allows test mode without completing KYC, using test keys. This lets your developer build and test the whole flow while your business verification runs in parallel."
+      },
+      {
+       "title": "Create the order on your server",
+       "text": "Your server records the order and the amount first, then asks the gateway to create a matching payment order. Never trust an amount sent from the customer's browser."
+      },
+      {
+       "title": "Open the checkout in the browser",
+       "text": "The customer sees the gateway's payment screen, pays, and the browser receives a result. Treat this result as a hint, not as proof."
+      },
+      {
+       "title": "Verify the payment signature on your server",
+       "text": "Razorpay says payment signatures should be verified. Your server checks that the response really came from the gateway before it changes anything."
+      },
+      {
+       "title": "Confirm through webhooks",
+       "text": "The gateway sends a server to server message when the payment succeeds or fails. This is the source of truth for marking an order paid."
+      },
+      {
+       "title": "Go live and test with real small payments",
+       "text": "Switch to live keys once verification is complete, and run a few low value real payments, including a refund, before announcing the checkout."
+      }
+     ]
+    },
+    {
+     "kind": "diagram",
+     "title": "How a payment should flow",
+     "steps": [
+      "Customer places order",
+      "Server creates payment order",
+      "Customer pays on checkout",
+      "Gateway sends webhook",
+      "Server marks order paid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "confirm-payment",
+   "title": "Confirm payment on the server, not in the browser",
+   "navLabel": "Confirming payment",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "This is the point most business owners never hear about, and it causes real money problems. A customer can pay and then close the tab, lose signal or press back before your site learns the result. If your system only marks an order paid when the browser reports success, some paid orders will look unpaid, and a determined person may try to fake success."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Razorpay's own documentation says webhooks are the primary method for event notifications, and that API verification should supplement them where a user needs instant confirmation. It also warns that using a callback URL in a standard web integration bypasses the handler function, so the payment status is not confirmed on the client side straight after payment. In short, design for the server to hear from the gateway directly."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Webhooks need care of their own. Razorpay says the webhook secret validates that a webhook came from Razorpay. Your developer should check it on every message. Messages can also arrive twice or late, so the system should handle the same event more than once without, for example, shipping an order twice."
+    },
+    {
+     "kind": "quote",
+     "text": "A paid order should be decided by a message from the gateway to your server, never by a page in the customer's browser."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also ask what happens when a webhook fails to arrive. A good setup has a way to look up the payment status through the gateway's API, and a simple daily check that compares your orders with the gateway's records. This is also useful for your accountant."
+    }
+   ]
+  },
+  {
+   "id": "questions-and-next",
+   "title": "Questions owners ask, and where to go next",
+   "navLabel": "Questions and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Can I test the integration before my business is verified?",
+       "a": "With Razorpay, yes. Its documentation says test mode works without completing KYC, using test keys. Other gateways have their own rules, so check the one you choose."
+      },
+      {
+       "q": "Does a hosted checkout mean I have no PCI DSS duties?",
+       "a": "No. SAQ A still applies. If you embed the provider's payment form, for example in an iframe, you must also meet the criterion about protecting your page from script attacks. A full redirect to the provider's page is different. Ask your gateway for written confirmation about its embedded solution and read the PCI Security Standards Council material."
+      },
+      {
+       "q": "Will a gateway refuse my business because of RBI rules?",
+       "a": "One source we reviewed says no RBI rule lists businesses a gateway must refuse. Gateways still apply their own policies, so ask them directly before you build around one."
+      },
+      {
+       "q": "How quickly will I receive the money?",
+       "a": "Settlement timelines depend on the provider, your account type and your agreement. Sources conflict, so we do not state one. Get it from the provider in writing."
+      },
+      {
+       "q": "What should I check about refunds and disputes?",
+       "a": "Ask each gateway for its current refund and chargeback process and charges before signing. Test a refund in your live trial so you know how it appears in your system."
+      },
+      {
+       "q": "Do I need a developer for this?",
+       "a": "If your web app is custom, someone must write the server side order creation, signature check and webhook handling. That is where mistakes cost money, so we recommend an experienced developer for it."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Before you hire anyone, write down your answers to four questions: which gateway and why, hosted or custom checkout, how an order becomes paid, and who watches failed or duplicate payments. If a developer or agency can answer all four clearly, you are in a good position. If you want a second opinion on a plan or a quote, we are happy to talk it through."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How Long Does It Take to Build a Web App?",
+       "to": "/blogs/how-long-does-it-take-to-build-a-web-app"
+      },
+      {
+       "text": "Custom Web App Development for Startups",
+       "to": "/blogs/custom-web-application-development-for-startups"
+      },
+      {
+       "text": "Customer Portal Development Cost in India",
+       "to": "/blogs/customer-portal-development-cost-india"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Planning online payments for your web app and want a clear scope before you commit? Tell us what you are building.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "3 December 2026",
+ "imageAlt": "Two colleagues in a bright Pune office sit at a table going over a printed checklist together, with a closed laptop beside them."
+}

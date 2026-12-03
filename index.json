@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-to-integrate-a-payment-gateway-in-a-web-app",
+   "name": "Payment gateway integration",
+   "title": "How to Integrate a Payment Gateway in a Web App",
+   "excerpt": "A plain guide for business owners on how to integrate a payment gateway in a web app: what to decide, how to confirm payments, and what you inherit.",
+   "section": "Fintech",
+   "tags": [
+    "payment gateway",
+    "web app",
+    "Razorpay",
+    "PCI DSS",
+    "RBI",
+    "checkout"
+   ],
+   "date": "3 December 2026",
+   "imageAlt": "Two colleagues in a bright Pune office sit at a table going over a printed checklist together, with a closed laptop beside them.",
+   "minutes": 8,
+   "publishedAt": "2026-12-03T14:05:32+05:30"
+  },
+  {
    "slug": "how-to-build-an-internal-tool-for-your-team",
    "name": "Internal tool building",
    "title": "How to Build an Internal Tool for Your Team",
