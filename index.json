@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-to-build-an-internal-tool-for-your-team",
+   "name": "Internal tool building",
+   "title": "How to Build an Internal Tool for Your Team",
+   "excerpt": "A plain guide to building an internal tool for your team: pick the problem, decide build or buy, set an owner, protect data and pilot it.",
+   "section": "Product",
+   "tags": [
+    "internal tools",
+    "build vs buy",
+    "business automation",
+    "product planning",
+    "data protection"
+   ],
+   "date": "3 December 2026",
+   "imageAlt": "Two colleagues sit together at a desk in an office, discussing a printed sheet while one takes notes beside a whiteboard covered in hand-drawn diagrams.",
+   "minutes": 8,
+   "publishedAt": "2026-12-03T08:20:31+05:30"
+  },
+  {
    "slug": "how-to-automate-repetitive-business-tasks",
    "name": "Task automation",
    "title": "How to Automate Repetitive Business Tasks",

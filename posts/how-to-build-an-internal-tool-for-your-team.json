@@ -1,0 +1,261 @@
+{
+ "name": "Internal tool building",
+ "title": "How to Build an Internal Tool for Your Team",
+ "excerpt": "A plain guide to building an internal tool for your team: pick the problem, decide build or buy, set an owner, protect data and pilot it.",
+ "slug": "how-to-build-an-internal-tool-for-your-team",
+ "section": "Product",
+ "tags": [
+  "internal tools",
+  "build vs buy",
+  "business automation",
+  "product planning",
+  "data protection"
+ ],
+ "sections": [
+  {
+   "id": "start-with-one-problem",
+   "title": "Start with one problem, not a platform",
+   "navLabel": "Start with the problem",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you want to build an internal tool for your team, the first decision is not about software. It is about one workflow that costs your people time or causes errors. Approvals sent on WhatsApp, stock counts in a spreadsheet that three people edit, leads that never get followed up: these are the usual starting points."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most guides written by tool vendors begin with screens and platforms. We think that is the wrong end. A tool built on a vague idea such as 'we need a dashboard' tends to be used for a month and then abandoned. A tool built to remove one specific pain has a better chance of being used, because someone is already waiting for it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sit with the people who actually do the work and watch the current process from start to finish. Write down each step, who touches it, where it waits, and where mistakes happen. Ask what they do when the process breaks. These workarounds are often the real requirements, and they never appear in a manager's description of the job."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "People copy the same data from one place to another by hand",
+      "Work stalls because one person has to approve or forward it",
+      "Nobody is sure which version of a spreadsheet is correct",
+      "Answers to simple questions need someone to go and check",
+      "New staff need a long verbal explanation to use your current process"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If two or three of these describe one process in your business, that process is a good candidate. Pick only one for the first version."
+    }
+   ]
+  },
+  {
+   "id": "build-or-buy",
+   "title": "Decide whether to build, extend or buy",
+   "navLabel": "Build or buy",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Before writing any specification, check whether you need to build at all. A simple framework is widely used and we find it sensible, though it is a rule of thumb and not measured data."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Buy",
+       "text": "For common workflows such as accounting, HR leave or basic CRM, a ready product is usually the better choice. Someone else maintains it and improves it."
+      },
+      {
+       "title": "Extend",
+       "text": "If most of your process already fits software you own, add to it with forms, automations or small integrations instead of starting again."
+      },
+      {
+       "title": "Build",
+       "text": "Build when the workflow is central to how you work and existing tools force your team into manual fixes every day."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "You will also see fixed rules online, such as a user count or monthly spend below which you should buy. We would ignore these. They come without data, and your situation depends on how special your process is, how many people use it and who will look after it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is a third path between buying and coding from scratch: low-code builders. These let you assemble screens on top of your data. Their pricing is usually based on the number of builders and users, so the monthly cost depends on the plan and the seats. Check the vendor's current pricing page before you compare it with a custom build."
+    }
+   ]
+  },
+  {
+   "id": "plan-the-build",
+   "title": "Plan the first version",
+   "navLabel": "Plan version one",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A first version should do one job well. Decide who uses it, what they enter, what they see and what happens next. Draw it on paper before anyone opens a tool. If you cannot explain the screen flow in five minutes, the scope is too big."
+    },
+    {
+     "kind": "diagram",
+     "title": "From problem to working tool",
+     "steps": [
+      "Map the current process",
+      "Choose build, extend or buy",
+      "Name an owner",
+      "Build a small first version",
+      "Pilot with one team",
+      "Widen to the department"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Write the problem in two sentences",
+       "text": "State what goes wrong today and how you will know it is better. Choose something the team can observe, such as fewer follow-up calls or fewer corrections."
+      },
+      {
+       "title": "List the data it touches",
+       "text": "Note where the data lives now, who may see it and whether it includes customer or staff details. This affects both design and legal duties."
+      },
+      {
+       "title": "Cut the feature list",
+       "text": "Keep only what the pilot team needs in their first week. Reports, exports and fancy settings can wait until people actually use the basics."
+      },
+      {
+       "title": "Agree what the tool replaces",
+       "text": "If the old spreadsheet and the new tool both stay alive, people will keep using the old one. Decide the switch-over date."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "On timing, we would not promise a fixed number of days. Some vendors say a first version can be live in a day, but that is a claim about their own platform, not a rule. Time depends on how clear the process is, how messy your data is and how quickly your team gives feedback."
+    }
+   ]
+  },
+  {
+   "id": "ownership-and-access",
+   "title": "Name an owner and lock down access",
+   "navLabel": "Owner and access",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The most common reason internal tools decay is that nobody owns them. Every tool needs one named person who answers for it: who decides on changes, who gets the call when it breaks and who checks that it still matches how the team works. Name this person before launch, not after the first problem."
+    },
+    {
+     "kind": "paragraph",
+     "text": "It is also true that AI now makes the first build faster. That does not make the tool cheap. Code still needs review, data still needs fixing and users still ask for changes. The cost tends to sit in keeping the tool healthy month after month, so budget for that from the start."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Sign-in",
+       "text": "Use proper accounts for every user. Shared passwords make it impossible to know who did what."
+      },
+      {
+       "title": "Role-based permissions",
+       "text": "Give each role only the screens and actions it needs. A sales executive rarely needs to edit payroll data."
+      },
+      {
+       "title": "Audit logs",
+       "text": "Keep a record of who changed what and when. It settles disputes quickly and helps you trace mistakes."
+      },
+      {
+       "title": "Backups and exit",
+       "text": "Know where the data is stored, how it is backed up and how you would take it out if you change platforms."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Check all of these before launch. They are cheap to set up at the start and awkward to add once people have formed habits."
+    }
+   ]
+  },
+  {
+   "id": "personal-data",
+   "title": "Handle personal data with care",
+   "navLabel": "Personal data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If your tool holds personal data about customers or staff, India's Digital Personal Data Protection Act and its Rules, notified in November 2025, may apply to you. The Rules come into force in phases, with the main obligations arriving later than the first provisions. Dates have been reported differently across sources, so check the Gazette or the MeitY website for the exact dates before you plan around them."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Whether your business is covered, and what you must do, is a question for a lawyer. We cannot give legal advice. What we can say as a design matter is that you should collect only the data the tool needs, limit who can see it and know where it is stored. Older articles may mention the earlier IT Act rules on sensitive data. Those rules are due to be replaced when the main DPDP obligations commence, so check the current position before relying on anything you read."
+    },
+    {
+     "kind": "quote",
+     "text": "A tool that holds less personal data is easier to protect, easier to explain and easier to audit."
+    }
+   ]
+  },
+  {
+   "id": "pilot-and-faq",
+   "title": "Pilot, improve and widen",
+   "navLabel": "Pilot and rollout",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Start with one team. Let them use the tool for real work, not a demo, and meet them after the first week. Note what they skip, where they get stuck and what they still do outside the tool. Fix those things before showing it to anyone else. Then move to the department, and only later to the whole business."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Where we have built our own products, such as SVAAS, our family health app, one lesson was to design for the caregiver. The same is true here: design for the person who will use the tool forty times a day."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Do we need a developer to build an internal tool?",
+       "a": "Not always. Simple forms and approval flows can be made with low-code builders. A developer helps when the process is central to your business, data is complex or the tool must connect with other systems."
+      },
+      {
+       "q": "How much does it cost?",
+       "a": "It depends on the scope, the platform, the number of users and who maintains it. Low-code tools usually charge by builder and user, so check the vendor's current pricing. Always include ongoing maintenance in your budget."
+      },
+      {
+       "q": "How long does a first version take?",
+       "a": "It depends on how clear the process is and how fast your team gives feedback. Be cautious about any fixed promise. A small pilot version is quicker than a full rollout."
+      },
+      {
+       "q": "Who should own the tool after launch?",
+       "a": "One named person in the team that uses it most, with a clear route to technical help. A tool without an owner is likely to drift and fall out of use."
+      },
+      {
+       "q": "Is it better to buy ready software?",
+       "a": "For common needs such as accounting or leave tracking, usually yes. Build only when the workflow is central to your work and ready products force daily manual fixes."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How to automate repetitive business tasks",
+       "to": "/blogs/how-to-automate-repetitive-business-tasks"
+      },
+      {
+       "text": "How much business automation costs",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      },
+      {
+       "text": "How long a web app takes to build",
+       "to": "/blogs/how-long-does-it-take-to-build-a-web-app"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether to build, extend or buy? Tell us about the process that slows your team down and we will talk through the options.",
+     "linkText": "Contact us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "3 December 2026",
+ "imageAlt": "Two colleagues sit together at a desk in an office, discussing a printed sheet while one takes notes beside a whiteboard covered in hand-drawn diagrams."
+}
