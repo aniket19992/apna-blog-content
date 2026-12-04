@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-to-take-down-a-fake-website-impersonating-your-brand",
+   "name": "Fake website takedown",
+   "title": "How to Take Down a Fake Website Impersonating You",
+   "excerpt": "A practical guide to taking down a fake website that impersonates your brand: collect evidence, report to the host and registrar, and know when to escalate.",
+   "section": "Security",
+   "tags": [
+    "brand protection",
+    "fake websites",
+    "domain disputes",
+    "takedown",
+    "UDRP",
+    "INDRP"
+   ],
+   "date": "4 December 2026",
+   "imageAlt": "A woman sits at a desk in a small office, reviewing printed papers and taking notes beside a closed laptop.",
+   "minutes": 9,
+   "publishedAt": "2026-12-04T17:13:32+05:30"
+  },
+  {
    "slug": "how-to-reduce-web-app-loading-time",
    "name": "Web app speed",
    "title": "How to Reduce Web App Loading Time",

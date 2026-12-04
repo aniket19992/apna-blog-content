@@ -1,0 +1,236 @@
+{
+ "name": "Fake website takedown",
+ "title": "How to Take Down a Fake Website Impersonating You",
+ "excerpt": "A practical guide to taking down a fake website that impersonates your brand: collect evidence, report to the host and registrar, and know when to escalate.",
+ "slug": "how-to-take-down-a-fake-website-impersonating-your-brand",
+ "section": "Security",
+ "tags": [
+  "brand protection",
+  "fake websites",
+  "domain disputes",
+  "takedown",
+  "UDRP",
+  "INDRP"
+ ],
+ "sections": [
+  {
+   "id": "why-order-matters",
+   "title": "Why the order of steps matters",
+   "navLabel": "Why order matters",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are working out how to take down a fake website impersonating your brand, the first thing to know is that nobody has one button that deletes a site. Several parties each control one piece: the host that stores the site, the registrar that sold the domain name, the registry that runs the domain ending, and search engines that list it. Each answers to different rules. Writing to the wrong one wastes days while the fake keeps collecting customers or payments."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A common mistake is to report to Google first and stop there. Google can remove or restrict specific URLs from its search results, but it usually cannot remove the website itself from the internet. Google's own help pages say it can only remove things from its search results. Reporting to Google is still useful, because it cuts the traffic that finds the fake, but it is one step and not the whole job."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The second common mistake is filing complaints before collecting evidence. Fake sites change quickly. Pages are edited, payment details are swapped, and sometimes the whole site vanishes and reappears on a new domain. If you have not saved what it looked like, your complaint is only your word against a blank page."
+    },
+    {
+     "kind": "diagram",
+     "title": "The order we recommend",
+     "steps": [
+      "Collect evidence",
+      "Report to host and registrar",
+      "Report to search engines",
+      "Escalate by domain type",
+      "Re-check and monitor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collect-evidence",
+   "title": "Step one: collect evidence before you complain",
+   "navLabel": "Collect evidence",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Spend the first hour on evidence. Whoever reads your complaint at a registrar, host or dispute provider has never heard of you and receives many reports. A clear, organised file makes their decision easy."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Capture the pages",
+       "text": "Take full-page screenshots of the home page, any page that shows your logo or name, and every page that asks for money, a login or personal details. Note the date and time on each."
+      },
+      {
+       "title": "Record the address exactly",
+       "text": "Copy the full web address of each page. Write down the domain name, and any other domains it redirects to or links to."
+      },
+      {
+       "title": "Look up who is behind it",
+       "text": "Use a public domain lookup to find the registrar, the registration date and the name servers. Many owners hide their details behind privacy services, so do not expect a name. The registrar and host are what you need."
+      },
+      {
+       "title": "Save proof of your own rights",
+       "text": "Gather your trademark registration if you have one, your company registration, your own domain and proof of how long you have used your brand name. This shows why the fake is confusing."
+      },
+      {
+       "title": "Save proof of harm",
+       "text": "Keep customer messages, payment complaints, copied phone numbers, fake ads and anything else showing real people were misled. Do not pay or submit details to the fake site yourself to test it."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Keep all of this in one shared folder with a simple log of what you found and when. You will reuse the same material for every complaint that follows."
+    }
+   ]
+  },
+  {
+   "id": "host-registrar-search",
+   "title": "Step two: report to the host, the registrar and search engines",
+   "navLabel": "Host, registrar, search",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Start with the parties who can act fastest. Most hosting providers and registrars have an abuse contact, usually listed on their website or in the domain lookup result. Send a short, factual complaint: what the site is, which of your marks it copies, why it is likely to deceive people, and the evidence attached. Ask for the site to be suspended. Keep the tone calm and do not make legal threats you cannot back up."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be realistic about the outcome. Registrars and hosts decide for themselves, and some respond quickly while others ask for a court order or go quiet. Under the Indian IT Rules 2021, an intermediary's duty to remove content within a fixed time is tied to a court order or a reasoned written intimation from an authorised government officer, not to a private email. The time limits in these rules have been shortened by recent amendments, so check the current text on MeitY's website rather than relying on any figure you read in a blog. There is also a route for private complaints: Rule 3(2)(b) sets a removal duty for a complaint about content that is in the nature of impersonation in electronic form. That rule is aimed at impersonation of individuals, so whether it reaches a fake website copying a brand is uncertain. These rules have been amended and interpreted over time, so ask a lawyer what applies to your case today."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Intermediaries in India are also expected to have a grievance officer. Under Rule 3(2), a complaint should be acknowledged and then resolved within set time limits, and those limits have also been amended. Check the current consolidated text on MeitY's website for the exact periods. Use the grievance route in addition to the abuse contact, not instead of it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For search engines, use Google's reporting options for the fake pages. If your claim rests on trademark, use the legal removal request through Google's Legal Help Center. A policy-based report does not substitute for a legal notice. Form categories change, so read the live page before filing. Removing listings makes the fake harder to find, but the site can stay online and still be reached through ads, messages and social media links."
+    }
+   ]
+  },
+  {
+   "id": "escalate-by-domain",
+   "title": "Step three: escalate by domain type",
+   "navLabel": "Escalate by domain",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If the host and registrar do not act, the next route depends on the domain ending. This is where many guides go wrong, because .in and .com disputes follow different policies."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "For .in and .bharat domains: INDRP",
+       "text": "NIXI, which runs the .IN Registry, administers the .IN Domain Name Dispute Resolution Policy. Anyone who believes a registered domain conflicts with their legitimate rights can file. The remedies are cancellation or transfer of the domain, and one complaint covers one domain. Check registry.in for the current policy text, the filing method, the fee schedule and the timeline, as sources disagree and these details change."
+      },
+      {
+       "title": "For .com, .net, .org and similar: UDRP",
+       "text": "The Uniform Domain Name Dispute Resolution Policy is filed with an ICANN-approved provider such as WIPO, not with ICANN itself. You must show that the domain is confusingly similar to your mark, that the owner has no legitimate interest in it, and that it was registered and used in bad faith. Remedies are again cancellation or transfer only, not damages."
+      },
+      {
+       "title": "Costs and timing",
+       "text": "UDRP is not free. Fees depend on the provider and on how many domains you include, so read the provider's published fee schedule. The same applies to INDRP fees and how long a decision takes. We would not budget from figures quoted in blogs."
+      },
+      {
+       "title": "Court and lawyers",
+       "text": "Civil suits, injunctions, defamation claims and trademark remedies are legal territory. If the fake is causing real financial harm, or the owner is clearly a fraudster who keeps moving domains, speak to a lawyer who handles trademark and IT matters."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Both dispute policies deal with the domain name. If the fake copies your brand but sits on a domain that looks nothing like yours, such as a social media page or a marketplace listing, the platform's own impersonation reporting is usually the better route."
+    }
+   ]
+  },
+  {
+   "id": "keep-watching",
+   "title": "Step four: keep watching after the takedown",
+   "navLabel": "Keep watching",
+   "blocks": [
+    {
+     "kind": "signs",
+     "items": [
+      "The site is gone but a near-identical domain appears days later.",
+      "The same logo or text shows up on a new web address.",
+      "Customers still mention being contacted by phone or messages from your brand name.",
+      "Search results or ads still point to a copy of your pages.",
+      "The domain is suspended but the registrar has not confirmed it is cancelled, so it could return."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Taking down one site rarely ends the problem. Set a regular check: search your brand name and common misspellings, look at the ads that appear, and review new domains that resemble yours. Keep your evidence log updated so a repeat complaint is quick."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We do this kind of work for hotels in Nainital. We find and report fake hotel booking websites, check each suspicious site before reporting it, send formal complaints with evidence to the registrar and the hosting provider, then follow up and re-check. As of October 2026, 80 fake sites have been found and 75 taken down, and the rest are still being chased. Not every similar site is fake, and not every fake can be removed, because registrars and hosts decide."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also tell your own customers. A short notice on your real website and social pages, with your genuine address, phone number and payment details, helps people spot the copy. Ask your team to point customers to one official channel."
+    }
+   ]
+  },
+  {
+   "id": "faq-next-steps",
+   "title": "Common questions and where to go next",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Can Google take down a fake website?",
+       "a": "Usually not. Google can remove or restrict URLs from its search results, but the site itself stays online unless the host or registrar acts. Use Google to reduce visibility, and go to the host and registrar to take the site offline."
+      },
+      {
+       "q": "Who should I contact first?",
+       "a": "Collect evidence first, then write to the hosting provider and the domain registrar, using their abuse contacts. Report the pages to search engines at the same time."
+      },
+      {
+       "q": "Is there a fixed time in which a host must remove the site?",
+       "a": "There can be, but it depends on the route. Under the IT Rules 2021, the duty to remove content within a fixed time is linked to a court order or a reasoned written intimation from an authorised government officer. Rule 3(2)(b) covers a complaint about impersonation, but it is aimed at impersonation of individuals, so its reach for a brand's fake website is uncertain. The time limits have been amended, so check the current text on MeitY's website and ask a lawyer."
+      },
+      {
+       "q": "How do I dispute a .in domain?",
+       "a": "Through the INDRP, run by NIXI. It can cancel or transfer the domain and covers one domain per complaint. Check registry.in for the current filing method and fees."
+      },
+      {
+       "q": "What does UDRP cost?",
+       "a": "It is not free. Fees depend on the provider and the number of domains, so check the provider's published schedule, for example WIPO's, before you decide."
+      },
+      {
+       "q": "Do I need a lawyer?",
+       "a": "Not for every step, since you can report to hosts and registrars yourself. For disputes, court action or defamation questions, a lawyer is the safer choice."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Fake hotel booking sites",
+       "to": "/blogs/fake-hotel-booking-sites"
+      },
+      {
+       "text": "Hotel brand protection",
+       "to": "/hospitality"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If a fake site is using your brand and you want help finding it, documenting it and reporting it, talk to us.",
+     "linkText": "Contact Apna Project",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "4 December 2026",
+ "imageAlt": "A woman sits at a desk in a small office, reviewing printed papers and taking notes beside a closed laptop."
+}
