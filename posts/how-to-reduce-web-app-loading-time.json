@@ -1,0 +1,239 @@
+{
+ "name": "Web app speed",
+ "title": "How to Reduce Web App Loading Time",
+ "excerpt": "A plain sequence for business owners: measure real visitor data, find the slow part, fix in order of impact, then check again.",
+ "slug": "how-to-reduce-web-app-loading-time",
+ "section": "Web",
+ "tags": [
+  "web performance",
+  "Core Web Vitals",
+  "page speed",
+  "web app",
+  "website speed"
+ ],
+ "sections": [
+  {
+   "id": "start-with-real-data",
+   "title": "Start with real visitor data, not a single score",
+   "navLabel": "Measure first",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you want to know how to reduce web app loading time, the first step is not a plugin or a code change. It is finding out what your real visitors experience. Many speed guides jump straight to a list of tricks. That wastes money, because you may fix something that was never the problem."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There are two kinds of numbers. Lab results come from a test run in a controlled setup. Field results come from real people using your app on their own phones and networks. Both are useful, but field data is what Google's thresholds refer to, so it is the one to trust when the two disagree."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Two free tools help here. Google Search Console has a Core Web Vitals report built on real-user data. PageSpeed Insights, at pagespeed.web.dev, shows both field and lab results for a page you enter. Ask your developer to share screenshots of both before any work begins, so you have a starting point to compare against."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A common mistake is to chase the single PageSpeed score as if it were a ranking number. That score is a lab figure. It is a useful guide to what to fix, but it is not the same thing as the field data Google's thresholds are based on."
+    }
+   ]
+  },
+  {
+   "id": "three-numbers",
+   "title": "The three numbers that matter",
+   "navLabel": "Core Web Vitals",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Google groups its page experience measurements into three Core Web Vitals. You do not need to understand the engineering. You need to know what each one tells you, so you can ask your developer the right question."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "LCP: how fast the main content appears",
+       "text": "Largest Contentful Paint measures loading. It is the time until the biggest visible item, often a hero image or a main heading, is on screen. A good result is 2.5 seconds or less. Above 4 seconds is poor."
+      },
+      {
+       "title": "INP: how fast the app reacts to taps",
+       "text": "Interaction to Next Paint measures responsiveness. When someone taps a button or opens a menu, how long before the screen responds? A good result is 200 milliseconds or less. Above 500 milliseconds is poor."
+      },
+      {
+       "title": "CLS: how stable the layout is",
+       "text": "Cumulative Layout Shift measures visual stability. It captures the annoying moment when a button moves just as you tap it. A good result is 0.1 or less. Above 0.25 is poor."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "These are judged at the 75th percentile of page loads, separately for mobile and desktop. In plain words, three out of four visits should meet the target. Prices and rules change, and so do metrics, so check the current definitions and thresholds on web.dev before you set targets with your developer."
+    },
+    {
+     "kind": "paragraph",
+     "text": "You may still see older advice that mentions First Input Delay. That metric was replaced by INP in March 2024, so if a report or a vendor still talks about FID, the advice may be dated."
+    }
+   ]
+  },
+  {
+   "id": "find-the-slow-part",
+   "title": "Find out which part is slow and why",
+   "navLabel": "Find the cause",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Each metric tends to point at a different kind of problem. This is general guidance, not a fixed rule, but it saves time when you read a report."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Slow LCP: a very large hero image or background video is the usual suspect.",
+      "High CLS: banners, web fonts or images that load without a fixed size push the page around.",
+      "Slow INP: heavy scripts from embedded services, chat widgets, trackers or extensions keep the browser busy.",
+      "Fast on your office computer but slow for customers: you may be testing on a strong device and fast broadband, while visitors use mid-range phones.",
+      "Slow only on some pages: one template, such as a product page or dashboard, is likely carrying the problem."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ask your developer to name the single biggest cause for each failing page, in one line. If the answer is vague, ask them to show the evidence from PageSpeed Insights or the browser's own developer tools. A good explanation can be read by a non-technical person."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also make a list of every third-party script on your app: analytics, chat, ad pixels, booking widgets. Each one adds weight and some add delay in responding to taps. Decide with your team which ones still earn their place."
+    }
+   ]
+  },
+  {
+   "id": "fix-in-order",
+   "title": "Fix things in order of impact",
+   "navLabel": "Fix in order",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Do not fix everything at once. Work from the largest likely gain to the smallest, and change one thing at a time so you can see what helped."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Deal with the main image or video",
+       "text": "If LCP is slow, look at the biggest item first. Make sure it is sized for the screen it appears on and not a huge original file. Do not lazy load this image. Load it eagerly so it appears early."
+      },
+      {
+       "title": "Lazy load images below the first screen",
+       "text": "For images that are not visible on arrival, the browser's loading=lazy setting delays them until needed. Use it only for images outside the first screen. Lazy loading every image, including the main one, can make LCP worse."
+      },
+      {
+       "title": "Reserve space for images, banners and fonts",
+       "text": "Set width and height on images so the browser holds the space before they load. Do the same for banners and embeds. This is the usual remedy for layout jumping and a high CLS."
+      },
+      {
+       "title": "Reduce and delay heavy scripts",
+       "text": "Remove scripts you no longer use. For the rest, ask whether they can load later or only on pages that need them. This tends to help slow responses to taps."
+      },
+      {
+       "title": "Review the server and hosting last",
+       "text": "If pages are still slow after the front end is tidy, look at how quickly the server responds and whether a content delivery network suits your visitors. Costs and gains depend on your stack and provider, so get quotes and check current rates."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Some guides quote exact limits, such as a maximum number of page elements or a fixed server response time. Those figures often come from hosting companies and are opinions, not official rules. Use them as hints, not as pass or fail tests."
+    }
+   ]
+  },
+  {
+   "id": "check-and-keep",
+   "title": "Check the fix and keep it fixed",
+   "navLabel": "Re-measure",
+   "blocks": [
+    {
+     "kind": "diagram",
+     "title": "A simple speed improvement cycle",
+     "steps": [
+      "Measure real visitor data",
+      "Find the slowest part",
+      "Fix the biggest cause",
+      "Re-measure on real visitors",
+      "Set a regular check"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "After a fix goes live, run the lab test again straight away to confirm nothing broke. Then wait. Field data in Search Console builds up over days and weeks as real visitors use the changed pages, so you will not see the final picture on day one."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Speed also slips back. A new campaign banner, an extra chat widget or a heavier image can undo good work. We recommend adding a short speed check to your release routine, so every significant change is tested before it reaches customers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On ranking and sales, be careful with claims. Core Web Vitals are one signal among many that Google's ranking systems use, and there is no single page experience score. We cannot promise a ranking gain or a sales lift from faster pages. The safer reasoning is simple: people leave things that feel slow or jumpy, and a smoother app is easier to use. For Google's current position, read its page experience guidance on Search Central."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Finally, decide who owns speed. If nobody does, it will not be checked. Name one person on your side, and agree with your developer what gets reported each month, for example the three Core Web Vitals for your busiest pages, split by mobile and desktop."
+    }
+   ]
+  },
+  {
+   "id": "questions-and-next-steps",
+   "title": "Common questions and where to go next",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "What is a good loading time for a web app?",
+       "a": "Google's guide for the loading metric, LCP, is 2.5 seconds or less for good and above 4 seconds for poor, measured on real visits. Confirm the current thresholds on web.dev before you set targets."
+      },
+      {
+       "q": "Does a slow web app hurt my Google ranking?",
+       "a": "Core Web Vitals are one of the signals Google's ranking systems use, among many others. We cannot promise any ranking change from speed work. Slow pages can still frustrate visitors, which is reason enough to fix them."
+      },
+      {
+       "q": "Should I lazy load all my images?",
+       "a": "No. Lazy load images that sit below the first screen. Load the main image at the top eagerly, because delaying it can make the page feel slower."
+      },
+      {
+       "q": "Is the PageSpeed Insights score the number to chase?",
+       "a": "Treat it as a guide. The score comes from a lab test. The field data shown beside it, based on real visitors, is closer to what Google's thresholds refer to."
+      },
+      {
+       "q": "How much will speed work cost and how long will it take?",
+       "a": "It depends on your stack, how many pages are affected and the hosting provider. Ask your developer for a plan that starts with measurement, and get a quote after the main causes are identified."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you would like a second pair of eyes on a slow app, we can start from your real visitor data and walk you through what to fix first."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How Long Does It Take to Build a Web App?",
+       "to": "/blogs/how-long-does-it-take-to-build-a-web-app"
+      },
+      {
+       "text": "CI/CD Pipeline Setup for Small Teams",
+       "to": "/blogs/ci-cd-pipeline-setup-for-small-teams"
+      },
+      {
+       "text": "Custom Web App Development for Startups",
+       "to": "/blogs/custom-web-application-development-for-startups"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Want help finding out why your web app is slow?",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "4 December 2026",
+ "imageAlt": "Three people in a bright office in India gather around a desk, looking at a paper chart while one of them takes notes."
+}

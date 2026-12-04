@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-to-reduce-web-app-loading-time",
+   "name": "Web app speed",
+   "title": "How to Reduce Web App Loading Time",
+   "excerpt": "A plain sequence for business owners: measure real visitor data, find the slow part, fix in order of impact, then check again.",
+   "section": "Web",
+   "tags": [
+    "web performance",
+    "Core Web Vitals",
+    "page speed",
+    "web app",
+    "website speed"
+   ],
+   "date": "4 December 2026",
+   "imageAlt": "Three people in a bright office in India gather around a desk, looking at a paper chart while one of them takes notes.",
+   "minutes": 8,
+   "publishedAt": "2026-12-04T11:20:24+05:30"
+  },
+  {
    "slug": "how-to-integrate-a-payment-gateway-in-a-web-app",
    "name": "Payment gateway integration",
    "title": "How to Integrate a Payment Gateway in a Web App",
