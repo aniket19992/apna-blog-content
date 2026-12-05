@@ -1,0 +1,247 @@
+{
+ "name": "n8n vs Zapier",
+ "title": "n8n vs Zapier for Business Automation",
+ "excerpt": "n8n vs Zapier for business automation: how pricing, hosting, upkeep and skills differ, and how an Indian business owner can choose.",
+ "slug": "n8n-vs-zapier-for-business-automation",
+ "section": "Automation",
+ "tags": [
+  "n8n",
+  "Zapier",
+  "workflow automation",
+  "business automation",
+  "no-code"
+ ],
+ "sections": [
+  {
+   "id": "the-short-answer",
+   "title": "The short answer",
+   "navLabel": "Short answer",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are comparing n8n vs Zapier for business automation, the honest answer is that they suit different kinds of teams. Zapier is a hosted tool that a non-technical person can set up in an afternoon. n8n gives you more control and can be run on your own server, but someone has to look after it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most comparison pages online are written by tool vendors or resellers, so they lean toward their own product. This post sticks to the questions an owner actually asks: what will it cost each month, who will build and maintain it, where will customer data sit, and what can go wrong."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Prices and limits for both tools change often. We describe how each one charges rather than quoting rupee or dollar amounts. Please check the current rate on the official pricing pages before you decide."
+    }
+   ]
+  },
+  {
+   "id": "how-they-differ",
+   "title": "How the two tools differ in practice",
+   "navLabel": "Key differences",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Both tools connect your apps and run a chain of steps when something happens, for example when a form is filled, a payment arrives or a row is added to a sheet. The difference is in who they are built for and where they run."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Zapier: hosted and simple",
+       "text": "Zapier runs only in the cloud. You sign up, pick apps and build. There is no server to manage, which is the main reason non-technical teams like it."
+      },
+      {
+       "title": "n8n: flexible and self-hostable",
+       "text": "n8n can be self-hosted, or you can use n8n Cloud, where your data sits on n8n's servers. It suits people who are comfortable with a more technical, visual builder."
+      },
+      {
+       "title": "Licence",
+       "text": "n8n describes itself as fair-code under the Sustainable Use License and says it is not open source. Many articles call it open source, which n8n's own documentation contradicts."
+      },
+      {
+       "title": "Learning curve",
+       "text": "The common view is that n8n is harder and Zapier is easier. That is opinion rather than measurement, so we treat it as advice: if nobody on your team likes technical tools, expect n8n to be a struggle."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "One outdated claim is that Zapier cannot loop. Looping Zaps exist, with limits, and each looped step counts toward your usage. So do not rule Zapier out for a job that repeats over a list of items."
+    }
+   ]
+  },
+  {
+   "id": "how-pricing-works",
+   "title": "How pricing really works",
+   "navLabel": "Pricing",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The headline plan price tells you little. What matters is how each tool counts usage, because that decides your bill once you have real workflows running."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Zapier counts a task for each successful action step. Triggers and filters are generally not counted, but please check Zapier's task-usage page for the current rules. So a Zap with several action steps uses several tasks every time it runs, and a loop uses one task per action per item, because the looping step itself does not count but each successful action inside the loop does. Zapier has a free plan with a small monthly task limit and simple two-step Zaps, and paid plans rise with task volume. A Team plan covers a group under one subscription rather than charging per person."
+    },
+    {
+     "kind": "paragraph",
+     "text": "n8n is generally described as counting one execution per workflow run, whatever the number of steps. Please confirm that on n8n's documentation, since we have not treated it as settled. The Community edition is free to self-host, and n8n Cloud has paid tiers based on executions. There is also a higher self-hosted business plan, and published figures for it conflict, so check n8n's own page."
+    },
+    {
+     "kind": "quote",
+     "text": "Free software is not a free system. With self-hosting you still pay for the server, updates, backups and the time of the person who looks after it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Is n8n always cheaper? No. A workflow that runs often with many steps will usually cost less under run-based counting. A small team with a few light automations may pay almost nothing on Zapier and avoid any server cost or developer time. Work it out for your own volume: count the runs per month, the steps per run, and who will maintain it."
+    },
+    {
+     "kind": "diagram",
+     "title": "A simple way to estimate your monthly cost",
+     "steps": [
+      "List each workflow you want",
+      "Count runs per month for each",
+      "Count action steps per run",
+      "Price it on both tools' current plans",
+      "Add server and upkeep time for n8n"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hosting-data-and-licence",
+   "title": "Hosting, customer data and the licence",
+   "navLabel": "Data and licence",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If customer data passes through your automations, where it sits matters. Zapier is cloud only. n8n lets you choose between its own cloud and your own server. Self-hosting gives you control over where data is stored, but it does not make anything secure by itself. Security depends on how the server is set up, patched and backed up."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We have not covered data residency in India or your duties under India's data protection law here. If you handle sensitive customer information, take advice from a qualified professional before choosing where it flows."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The licence is the other point many owners miss. As described in n8n's documentation and by secondary sources, the Sustainable Use License limits use to internal business, non-commercial or personal purposes and restricts reselling or hosting it for customers. Using n8n for your own company's workflows is the clearest case. If an agency plans to build and run n8n for you, or you plan to offer it to your own customers, get a legal opinion and read the licence text on GitHub. We are not giving legal advice on this."
+    }
+   ]
+  },
+  {
+   "id": "how-to-choose",
+   "title": "How to choose for your business",
+   "navLabel": "How to choose",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Start from your needs rather than the tool. A few checks settle most cases."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "List the apps you need",
+       "text": "Integration counts quoted online vary widely between sources for both tools. Ignore them. Search each tool's own app directory for the exact apps you use, including any Indian tools."
+      },
+      {
+       "title": "Decide who will own it",
+       "text": "If an operations person will build and fix workflows, Zapier is usually the easier fit. If you have a developer or a partner who will maintain it, n8n becomes realistic."
+      },
+      {
+       "title": "Estimate volume",
+       "text": "Use the method above. Low volume favours Zapier's simplicity. High volume with many steps is where n8n may save money."
+      },
+      {
+       "title": "Check the data sensitivity",
+       "text": "If personal or financial data is involved, decide where it should live and who can see the logs before building anything."
+      },
+      {
+       "title": "Start with one workflow",
+       "text": "Pick a single painful task, run it for a month on the tool you prefer, and review the real cost and effort before moving more across."
+      }
+     ]
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Nobody on your team can maintain a self-hosted server, yet n8n is being chosen only because it is free",
+      "One person built every workflow and nobody else knows how they work",
+      "Workflows fail silently and you only find out when a customer complains",
+      "You plan to resell n8n-based automations without having read the licence",
+      "The tool was picked from a vendor's comparison page without checking your own apps in the directory"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "We recommend documenting each workflow, adding alerts for failures, and keeping a named owner on your side. That advice applies whichever tool you choose."
+    }
+   ]
+  },
+  {
+   "id": "questions-and-next-steps",
+   "title": "Questions owners ask",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Is n8n open source?",
+       "a": "n8n says it is not. It uses a fair-code Sustainable Use License, which places limits on commercial use such as reselling or hosting it for customers."
+      },
+      {
+       "q": "Is self-hosted n8n really free?",
+       "a": "Only the software is free. You still need a server, updates, backups and someone to look after it. Check current server prices from your provider."
+      },
+      {
+       "q": "Is Zapier or n8n cheaper?",
+       "a": "It depends on how many times your workflows run, how many steps each has, and who maintains them. Count both and check each tool's current pricing page."
+      },
+      {
+       "q": "Do I need a developer for n8n?",
+       "a": "Not always for simple flows on n8n Cloud, but self-hosting and more complex logic usually need someone technical. Zapier is generally easier for non-technical staff."
+      },
+      {
+       "q": "Is n8n more secure than Zapier?",
+       "a": "Not automatically. Self-hosting gives you control over where data sits, but security depends on how the setup is built and maintained."
+      },
+      {
+       "q": "Can an agency build n8n workflows for my company?",
+       "a": "The licence terms around building for clients are a legal question. Read the licence on GitHub and take legal advice before relying on any arrangement."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you want a second opinion on which tool fits your workflows, or whether a custom build would be better, we are happy to talk it through."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How to Automate Repetitive Business Tasks",
+       "to": "/blogs/how-to-automate-repetitive-business-tasks"
+      },
+      {
+       "text": "How Much Does Business Automation Cost?",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      },
+      {
+       "text": "How to Build an Internal Tool for Your Team",
+       "to": "/blogs/how-to-build-an-internal-tool-for-your-team"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether n8n, Zapier or a custom build suits your business? Tell us what you want to automate.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "5 December 2026",
+ "imageAlt": "Two colleagues at a small office table in Pune discuss a printed process chart, with a closed laptop and tea cups beside them."
+}

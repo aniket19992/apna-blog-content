@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "n8n-vs-zapier-for-business-automation",
+   "name": "n8n vs Zapier",
+   "title": "n8n vs Zapier for Business Automation",
+   "excerpt": "n8n vs Zapier for business automation: how pricing, hosting, upkeep and skills differ, and how an Indian business owner can choose.",
+   "section": "Automation",
+   "tags": [
+    "n8n",
+    "Zapier",
+    "workflow automation",
+    "business automation",
+    "no-code"
+   ],
+   "date": "5 December 2026",
+   "imageAlt": "Two colleagues at a small office table in Pune discuss a printed process chart, with a closed laptop and tea cups beside them.",
+   "minutes": 7,
+   "publishedAt": "2026-12-05T08:13:26+05:30"
+  },
+  {
    "slug": "how-to-take-down-a-fake-website-impersonating-your-brand",
    "name": "Fake website takedown",
    "title": "How to Take Down a Fake Website Impersonating You",
