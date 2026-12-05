@@ -1,0 +1,249 @@
+{
+ "name": "MVP development",
+ "title": "MVP Development for Early Stage Startups",
+ "excerpt": "A plain guide to MVP development for early stage startups in India: what to build, what to skip, how to choose a builder, and how to check funding support.",
+ "slug": "mvp-development-for-early-stage-startups",
+ "section": "Web",
+ "tags": [
+  "MVP",
+  "startups",
+  "web app development",
+  "product planning",
+  "Startup India"
+ ],
+ "sections": [
+  {
+   "id": "what-an-mvp-is",
+   "title": "What an MVP actually is",
+   "navLabel": "What an MVP is",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are planning MVP development for early stage startups, the first thing to settle is what the word means, because two different definitions are in circulation and they lead to different decisions."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The learning definition comes from the Lean Startup approach associated with Eric Ries. An MVP is the version of a product that lets a team collect the most validated learning about customers with the least effort. Under this view, the MVP is an experiment. It may not even be software. If you plan to quote the definition, check Ries's book directly."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The business definition, used for example on Microsoft's startup pages, is more practical. The MVP is the earliest version that delivers real value, supports real users and generates real data. It should be usable and something you can sell, not a rough demo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "You will often hear that an MVP is just a stripped-down product. That is too simple. The better question is which of the two goals you need right now. If you do not yet know whether anyone wants what you are building, treat it as an experiment. If you already have buyers waiting and need something they can use, treat it as a small but real product."
+    },
+    {
+     "kind": "quote",
+     "text": "An MVP is not the cheapest version of your idea. It is the smallest thing that answers your biggest open question."
+    }
+   ]
+  },
+  {
+   "id": "do-you-need-software",
+   "title": "Do you need software at all yet?",
+   "navLabel": "Software or not",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many founders assume an MVP means an app. It does not have to. Non-software versions count, and for a first test they are often the better choice. This is general advice, and some of it comes from vendor glossaries, so treat it as a way of thinking and not a rule."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Landing page with a waitlist",
+       "text": "Describe the offer, show a price or a plan, and collect sign-ups or enquiries. This tells you whether people care before you write any code."
+      },
+      {
+       "title": "Concierge service",
+       "text": "Deliver the service by hand to a few customers, using phone, WhatsApp, spreadsheets and forms. You learn what customers really ask for."
+      },
+      {
+       "title": "Single-feature app",
+       "text": "Build only the one action your customer pays for and leave everything around it for later."
+      },
+      {
+       "title": "Clickable prototype",
+       "text": "Screens linked together that a customer can tap through. Useful to test the flow, though it does not prove people will pay."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A simple rule we recommend: if you can test your main assumption without software, do that first. Write software when the manual version starts to break, for example when you cannot serve more customers by hand."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Lack of market need is often cited as a major reason startups fail. We will not quote a percentage because we have not verified the original study, but the point is sensible. Building before checking demand is the most expensive mistake available to you."
+    }
+   ]
+  },
+  {
+   "id": "deciding-scope",
+   "title": "Deciding what goes into the first version",
+   "navLabel": "Deciding scope",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Scope is where most MVPs go wrong. Founders list thirty features, then try to cut a few. A better method is to start from one customer and one job, and add only what that job needs."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Name one customer",
+       "text": "Pick a specific type of buyer, such as a clinic owner or a small exporter, not everyone who might use the product."
+      },
+      {
+       "title": "Write the one problem",
+       "text": "State it in a sentence the customer would agree with. If it takes a paragraph, it is probably two problems."
+      },
+      {
+       "title": "Write the learning goal",
+       "text": "For example: will ten customers pay for this within a month? A goal with a number and a deadline keeps the build honest."
+      },
+      {
+       "title": "List the steps the customer takes",
+       "text": "Sign up, do the main thing, get the result, pay. Keep only the steps needed to reach the result."
+      },
+      {
+       "title": "Move everything else to a later list",
+       "text": "Admin dashboards, reports, multiple roles and integrations can usually wait. Do not delete them, just park them."
+      },
+      {
+       "title": "Decide what you will measure",
+       "text": "Choose two or three numbers before launch, so the data you collect actually answers your question."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Some things should not be parked. If your product takes payments, handles personal data or stores health information, basic safety and correctness are part of the minimum. A small product can be incomplete but it should not be careless."
+    }
+   ]
+  },
+  {
+   "id": "cost-time-and-builder",
+   "title": "Cost, time and choosing a builder",
+   "navLabel": "Cost and builder",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "There is no official source for MVP costs or timelines in India. What you find online are vendor estimates, and they vary a lot. One agency page puts a lean MVP at a few lakh rupees, another puts a standard one higher, and timelines range from a few weeks to several months. Do not treat any single range as a fact. Cost depends on how many user types you have, whether there are payments or integrations, how much design is needed, and how much you change your mind during the build."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Claims that freelancers are a fixed percentage cheaper, or that one technology stack is always the cheapest, are vendor opinions. Flutter, React, Node and Firebase are all reasonable options. The right choice depends on who will maintain the product and what you need next."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Some vendors describe milestone-based payments, with the amount split across stages, and mention GST on top. We have not checked the GST rate for development invoices, so ask your CA what applies to you."
+    },
+    {
+     "kind": "diagram",
+     "title": "A sensible MVP build path",
+     "steps": [
+      "Question and scope agreed in writing",
+      "Clickable design reviewed by you",
+      "First working version to test",
+      "Real users try it, you gather data",
+      "Decide: change, extend or stop"
+     ]
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The quote is one number with no written scope or feature list.",
+      "The builder agrees to everything and never suggests removing a feature.",
+      "You cannot say who owns the code and the accounts after delivery.",
+      "There is no plan for what happens after launch, such as fixes and hosting.",
+      "Payment is almost entirely upfront with no milestones tied to working software.",
+      "The builder has no questions about your customers."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ask for a written scope, a milestone plan you can review, and ownership of your code, domain and cloud accounts from day one. Compare at least two quotes against the same scope, not against each other's guesses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For context on our own work, we build and run our own products. SVAAS is our family health app, and Commenti helps users write, schedule and track LinkedIn comments in their own voice. From building them we learned that fewer, better reminders work better than many, and that safety limits are a feature of the product."
+    }
+   ]
+  },
+  {
+   "id": "funding-and-faq",
+   "title": "Government support, questions and next steps",
+   "navLabel": "Funding and FAQ",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The Startup India Seed Fund Scheme (SISFS) is the support many founders ask about, but new startup applications appear to have closed on 31 May 2026, so do not plan your funding around it without checking. Per the sources we read, it offered up to Rs 20 lakh as a milestone-based grant for proof of concept, prototype or product trials, and up to Rs 50 lakh through debt or convertible instruments for market entry."
+    },
+    {
+     "kind": "paragraph",
+     "text": "It was not open to any startup. Eligibility included DPIIT recognition, incorporation no more than two years before applying, a technology-based core product or model, a business idea with market fit and scope to scale, and no more than Rs 10 lakh received under other central or state schemes. Most sources also list at least 51% Indian promoter shareholding, and this list may not be complete. Applications went through approved incubators, not directly. Please confirm on the official portal, seedfund.startupindia.gov.in, whether a new round exists, and look at other schemes that are still open before you plan around any one of them."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Law-firm and tax sources cite Gazette Notification G.S.R. 108(E) of 4 February 2026, which set the DPIIT turnover cap at Rs 200 crore, and Rs 300 crore for deep tech. It also set a recognition period of 10 years, or 20 years for deep tech. Older pages may still show Rs 100 crore, so verify on startupindia.gov.in. Tax exemption needs a Certificate of Eligibility, so speak to a CA about your case."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "How much does MVP development cost in India?",
+       "a": "It depends on scope, user types, integrations and design. Published figures are vendor estimates and differ widely. Ask for a written scope and compare quotes against it."
+      },
+      {
+       "q": "How long does it take to build an MVP?",
+       "a": "Vendor estimates range from a few weeks for a basic build to a few months. A narrow scope is the biggest factor you control. We cannot promise a timeline without seeing the scope."
+      },
+      {
+       "q": "Should my MVP be an app or a website?",
+       "a": "Choose where your customers already are. For many business products, a web app is quicker to ship and update. A landing page or manual service may be enough for the first test."
+      },
+      {
+       "q": "Can I get government money for my MVP?",
+       "a": "SISFS offered it through approved incubators, but new startup applications appear to have closed on 31 May 2026. Check the official portal to see whether a new round exists, and look at other schemes that are still open."
+      },
+      {
+       "q": "What should I own after the build?",
+       "a": "Your source code, domain, hosting and app store accounts should be in your name, with the handover in writing."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Custom Web App Development for Startups",
+       "to": "/blogs/custom-web-application-development-for-startups"
+      },
+      {
+       "text": "How Long Does It Take to Build a Web App?",
+       "to": "/blogs/how-long-does-it-take-to-build-a-web-app"
+      },
+      {
+       "text": "Customer Portal Development Cost in India",
+       "to": "/blogs/customer-portal-development-cost-india"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Have an idea and want help deciding what the first version should include? Tell us what you are testing and we will talk it through.",
+     "linkText": "Contact us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "5 December 2026",
+ "imageAlt": "Two young founders sit at a table in a Pune co-working space, sketching a simple plan on paper while a whiteboard with rough diagrams stands behind them."
+}

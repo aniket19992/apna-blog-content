@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "mvp-development-for-early-stage-startups",
+   "name": "MVP development",
+   "title": "MVP Development for Early Stage Startups",
+   "excerpt": "A plain guide to MVP development for early stage startups in India: what to build, what to skip, how to choose a builder, and how to check funding support.",
+   "section": "Web",
+   "tags": [
+    "MVP",
+    "startups",
+    "web app development",
+    "product planning",
+    "Startup India"
+   ],
+   "date": "5 December 2026",
+   "imageAlt": "Two young founders sit at a table in a Pune co-working space, sketching a simple plan on paper while a whiteboard with rough diagrams stands behind them.",
+   "minutes": 8,
+   "publishedAt": "2026-12-05T14:21:14+05:30"
+  },
+  {
    "slug": "n8n-vs-zapier-for-business-automation",
    "name": "n8n vs Zapier",
    "title": "n8n vs Zapier for Business Automation",
