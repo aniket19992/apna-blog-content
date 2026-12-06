@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-to-protect-your-hotel-from-fake-booking-websites",
+   "name": "Fake booking sites",
+   "title": "Protect Your Hotel From Fake Booking Websites",
+   "excerpt": "A plain guide for hotel owners: how to spot fake booking websites, collect evidence, report to the right bodies and warn guests, with honest limits.",
+   "section": "Security",
+   "tags": [
+    "hotel brand protection",
+    "fake websites",
+    "phishing",
+    "domain takedown",
+    "hospitality",
+    "cyber fraud"
+   ],
+   "date": "6 December 2026",
+   "imageAlt": "A hotel owner and a receptionist review printed papers together at a wooden front desk in a hill-station hotel, with morning light coming through the window.",
+   "minutes": 9,
+   "publishedAt": "2026-12-06T08:15:19+05:30"
+  },
+  {
    "slug": "mvp-development-for-early-stage-startups",
    "name": "MVP development",
    "title": "MVP Development for Early Stage Startups",

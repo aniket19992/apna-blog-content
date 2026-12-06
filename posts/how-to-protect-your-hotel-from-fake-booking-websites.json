@@ -1,0 +1,259 @@
+{
+ "name": "Fake booking sites",
+ "title": "Protect Your Hotel From Fake Booking Websites",
+ "excerpt": "A plain guide for hotel owners: how to spot fake booking websites, collect evidence, report to the right bodies and warn guests, with honest limits.",
+ "slug": "how-to-protect-your-hotel-from-fake-booking-websites",
+ "section": "Security",
+ "tags": [
+  "hotel brand protection",
+  "fake websites",
+  "phishing",
+  "domain takedown",
+  "hospitality",
+  "cyber fraud"
+ ],
+ "sections": [
+  {
+   "id": "why-it-matters",
+   "title": "Why fake booking sites are your problem too",
+   "navLabel": "Why it matters",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you run a hotel, you may think a fake booking site is the guest's problem. The guest pays, loses money, and then arrives at your front desk with a receipt for a room you never sold. The anger lands on you. Learning how to protect your hotel from fake booking websites is therefore part of running the business, not an optional extra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fake hotel and travel booking sites are a named target of the Indian Cyber Crime Coordination Centre (I4C) under the Ministry of Home Affairs. Its alert asks people to report such sites on the National Cybercrime Reporting Portal or by calling 1930. News reports of police cases describe clone sites that use real hotel photos, fake reviews and counterfeit payment pages, with money going to accounts the accused controlled. Those are police statements as reported in the press, but they show how a copy is usually built."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most articles on this topic are written for travellers. This one is written for the hotel. It covers how to notice a copy, what evidence to keep, who to report to, and how to warn guests. We also say plainly where the limits are, because no step here can promise that a fake site will disappear."
+    }
+   ]
+  },
+  {
+   "id": "spot-fakes",
+   "title": "How to spot a fake copy of your hotel",
+   "navLabel": "Spotting fakes",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Not every site that mentions your hotel is fake. Travel agents, listing platforms and genuine resellers will show your name and photos. The question is whether the site pretends to be you, or takes payments in your name without your knowledge. Check before you accuse."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "A domain name that is close to yours, with a small typo, an extra word, or a different ending.",
+      "Your real photos, room descriptions and logo, but a phone number or email you do not recognise.",
+      "A payment page that asks for a UPI transfer or bank transfer to a personal or unfamiliar account instead of a normal payment gateway.",
+      "Reviews that look pasted, with no dates or with names that do not match any guest.",
+      "Ads on search results that use your hotel name but send people to a site you do not own.",
+      "Guests telling you they booked and paid, but your booking records show nothing."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A useful habit is to search for your own hotel name every week, the way a guest would. Look at the ads, the first two pages of results and the map listing. Also search for the name with words like booking, offers and official. Many guests find fakes this way, so you should see what they see."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Two quick checks help when a site looks suspicious. A domain registration lookup (WHOIS) can show when the domain was registered and who the registrar is. A domain created recently, with hidden owner details, is worth noting as evidence, though it is not proof on its own. For .in domains, check with the registry whether the same details are available."
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Collect evidence before you report",
+   "navLabel": "Evidence",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Fake sites can change or vanish within hours, and a report without proof is easy to ignore. Spend your first hour on evidence, not on angry phone calls. A clear, organised file also makes every later step faster."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Capture the page",
+       "text": "Take full-page screenshots with the web address and date visible. Save the page itself if you can. Capture the payment page and any account details shown on it."
+      },
+      {
+       "title": "Record the domain details",
+       "text": "Note the exact domain name, the registrar and hosting details from a WHOIS lookup, and the registration date."
+      },
+      {
+       "title": "Show what is copied",
+       "text": "Put your real page next to the fake one and mark the photos, text and logo taken from you. Note anything that proves you own them, such as original files or your own dated posts."
+      },
+      {
+       "title": "Log guest contact",
+       "text": "Keep messages, receipts and screenshots from any guest who paid. With their permission, note the amount, the date and the payment method."
+      },
+      {
+       "title": "Check it is truly fake",
+       "text": "Confirm that you have no agreement with the site and that it is not an authorised reseller. Reporting a genuine partner damages trust and wastes your time."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Keep one shared folder, with one sub-folder per fake site. If you ever escalate, or if a guest files a complaint, you will have everything in one place."
+    }
+   ]
+  },
+  {
+   "id": "report",
+   "title": "Who to report to, and in what order",
+   "navLabel": "Reporting",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A fake site usually depends on two companies: the domain registrar, which sold the name, and the hosting provider, which keeps the site online. Those two are the ones who can actually act on it. Other bodies add pressure or protect guests, but they do not control the site."
+    },
+    {
+     "kind": "diagram",
+     "title": "The reporting route",
+     "steps": [
+      "Evidence file ready",
+      "Registrar abuse report",
+      "Hosting provider report",
+      "Google Safe Browsing report",
+      "Cybercrime portal complaint",
+      "Follow up and re-check"
+     ]
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Registrar and host",
+       "text": "Send each a formal complaint with your evidence. The registrar's abuse contact can be found through a WHOIS lookup. For gTLD domains, ICANN amendments effective 5 April 2024 require accredited registrars to act on actionable evidence of DNS abuse, which includes phishing. Confirm the exact wording on icann.org."
+      },
+      {
+       "title": "Google Safe Browsing",
+       "text": "Google has a form to report pages built to look like another page to steal personal information. A report feeds browser warnings. It does not remove the site, and Google decides whether to list the page. Check the live form before you use it."
+      },
+      {
+       "title": "National Cybercrime Reporting Portal",
+       "text": "File a complaint at cybercrime.gov.in or call 1930, as the I4C alert advises. Reporting to an authority does not by itself guarantee that the site comes down."
+      },
+      {
+       "title": "Suspicious phone numbers",
+       "text": "If a number has contacted you or a guest by call, SMS or WhatsApp, it can be reported through Chakshu on the Sanchar Saathi portal, subject to the portal's eligibility rules. Check the portal for the current process."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "For a domain that copies your brand name closely, there is also a formal dispute route, the UDRP. It tests for confusing similarity, no legitimate interest and bad faith. It is slower and has fees, so it suits a domain you want to take over, not a quick fix for a scam site. A lawyer should advise you on trademark and copyright options in India."
+    }
+   ]
+  },
+  {
+   "id": "limits-and-guests",
+   "title": "Be honest about limits, and protect your guests",
+   "navLabel": "Limits and guests",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Reporting does not guarantee removal. Registrars and hosts make their own decisions, and timelines vary. Be wary of anyone who promises removal in a fixed number of hours. Takedowns can also be temporary, because a site that has been deactivated may come back or reappear under another name. That is why re-checking matters."
+    },
+    {
+     "kind": "paragraph",
+     "text": "While reports work their way through, protect guests directly. These steps cost little and work whatever happens to the fake site."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Say where bookings happen",
+       "text": "Put a clear line on your real website, Google profile and social pages about your official booking channels and phone number."
+      },
+      {
+       "title": "Confirm by phone",
+       "text": "Ask front-desk staff to call or message every advance booking on the number you hold, and to name the account that payments should go to."
+      },
+      {
+       "title": "Make your details checkable",
+       "text": "Keep your address and number identical on your website and map listing. Odisha police advised travellers to check a hotel's number and address on Google Maps and to confirm bookings by calling directly."
+      },
+      {
+       "title": "Brief your team",
+       "text": "Tell reception and reservations staff what the fake site looks like, so they recognise a guest who has been cheated and can help them file a complaint."
+      },
+      {
+       "title": "Point guests to their bank",
+       "text": "If a guest paid a fake site, advise them to contact their bank quickly and report on the cybercrime portal. Whether money comes back depends on the payment method and the bank, so never promise it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ongoing",
+   "title": "Make it a routine, or get help",
+   "navLabel": "Ongoing help",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "One cleanup is not enough, because the same people or others may register a new lookalike domain next week. Protection works best as a routine: a weekly search, an evidence folder, a list of open reports and a date to re-check each one. Someone in the hotel should own it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you do not have the time, this is work we do. We find and report fake hotel booking websites for hotels in Nainital, with three hotels so far: Alka, The Lakeside Inn and Himalayan Hotel. As of October 2026 we had found 80 fake sites and 75 had been taken down, with the rest still being chased. We monitor search results, ads and imitating domain names, check each suspicious site before reporting it, send formal complaints with evidence to the registrar and the hosting provider, follow up and re-check, and send each hotel a monthly report. Not every similar site is fake, and not every fake can be removed, because registrars and hosts decide."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Will Google remove a fake site if I report it?",
+       "a": "No. Google's reporting form feeds browser warnings. It does not remove the site from the internet, and Google decides whether to list the page."
+      },
+      {
+       "q": "Does a police or cybercrime portal complaint take the site down?",
+       "a": "Not by itself. It puts the fraud on record and can lead to action, as in some police cases, but removal is not guaranteed. Still file it, because it supports your other reports."
+      },
+      {
+       "q": "How long does a takedown take?",
+       "a": "It varies by registrar and hosting provider. Treat any fixed promise of hours or days with caution, and plan to follow up and re-check."
+      },
+      {
+       "q": "Should I report every site that uses my hotel name?",
+       "a": "No. Check first. Travel agents and listing platforms may show your name legitimately. Report sites that pretend to be you or collect payment in your name."
+      },
+      {
+       "q": "Can I get a guest's money back?",
+       "a": "We cannot promise that. It depends on the payment method and the bank. Ask the guest to contact their bank promptly and to report on the cybercrime portal."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Fake hotel booking sites",
+       "to": "/blogs/fake-hotel-booking-sites"
+      },
+      {
+       "text": "How to Take Down a Fake Website Impersonating You",
+       "to": "/blogs/how-to-take-down-a-fake-website-impersonating-your-brand"
+      },
+      {
+       "text": "Hotel brand protection",
+       "to": "/hospitality"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If fake booking sites are costing your hotel guests and goodwill, tell us what you are seeing and we will tell you what we would do first.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "6 December 2026",
+ "imageAlt": "A hotel owner and a receptionist review printed papers together at a wooden front desk in a hill-station hotel, with morning light coming through the window."
+}
