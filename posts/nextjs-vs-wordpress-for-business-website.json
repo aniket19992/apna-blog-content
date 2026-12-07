@@ -1,0 +1,247 @@
+{
+ "name": "Next.js vs WordPress",
+ "title": "Next.js vs WordPress for a Business Website",
+ "excerpt": "Next.js or WordPress for your business website? A plain comparison of editing, security, SEO, running costs and who holds the keys after launch.",
+ "slug": "nextjs-vs-wordpress-for-business-website",
+ "section": "Web",
+ "tags": [
+  "Next.js",
+  "WordPress",
+  "business website",
+  "CMS",
+  "web development"
+ ],
+ "sections": [
+  {
+   "id": "the-short-answer",
+   "title": "The short answer for a business owner",
+   "navLabel": "Short answer",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are weighing Next.js vs WordPress for a business website, the honest answer is that neither is better in general. They suit different situations. WordPress is a ready-made content system that your team can edit from day one. Next.js is a framework that developers use to build a site exactly the way you want, and it needs a separate tool if non-developers are to edit content."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most comparisons online are written by agencies that sell one of the two. Some say plainly that they build only in Next.js, so their verdict leans that way. We build websites too, so treat this post as a checklist of questions, not a ruling. The decision usually depends less on the technology and more on who will maintain the site after launch."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Here is the rough split. If your site is mainly pages, a blog and a contact form, and your own staff will update it, WordPress is often the simpler fit. If your site behaves more like a product, with logins, dashboards, custom calculators or heavy integrations, Next.js deserves a serious look."
+    }
+   ]
+  },
+  {
+   "id": "what-each-one-is",
+   "title": "What each one actually is",
+   "navLabel": "What they are",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "WordPress is a content management system. You log in to an admin panel, write pages, upload images and publish. Themes control the look and plugins add features such as forms, SEO settings and shop functions. It is the most widely used CMS: W3Techs reported it on about 40 percent of all websites and about 58 percent of sites with a known CMS in October 2026. Figures vary by source and date, so check w3techs.com for the current number."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Next.js is a framework for building websites and web applications. It is maintained by Vercel, which also sells managed hosting, but it is not tied to it. According to the official documentation, it can run on any provider that supports Node.js, and also on Docker. There is no admin panel built in. A developer writes the pages in code."
+    },
+    {
+     "kind": "paragraph",
+     "text": "That last point matters. A Next.js site needs a separate content tool, usually called a headless CMS, for non-developers to edit text and images. Sanity, Contentful and Strapi are examples. So the real comparison is often WordPress on one side and Next.js plus a headless CMS on the other."
+    }
+   ]
+  },
+  {
+   "id": "side-by-side",
+   "title": "Side by side: what changes for you",
+   "navLabel": "Comparison",
+   "blocks": [
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Editing content",
+       "text": "WordPress gives your team an editor out of the box. With Next.js, editing depends on the headless CMS chosen and how well a developer set it up. Ask to see the editing screen before you sign."
+      },
+      {
+       "title": "Design freedom",
+       "text": "WordPress themes are quick to start with but can limit unusual layouts. Next.js lets a developer build any layout, at the cost of more development time."
+      },
+      {
+       "title": "Features and integrations",
+       "text": "WordPress adds features through plugins. Next.js adds them through code and services. Plugins are faster to install, but each one is something you must keep updated."
+      },
+      {
+       "title": "SEO",
+       "text": "WordPress usually handles technical SEO through plugins such as Yoast or Rank Math. Next.js gives a developer direct control over page structure and speed. Both can rank well. Neither guarantees rankings."
+      },
+      {
+       "title": "Hosting",
+       "text": "WordPress needs a host that meets its current requirements. Next.js needs a host that can run it, and the features you use decide whether a simple static export is enough."
+      },
+      {
+       "title": "Who can maintain it",
+       "text": "Many web agencies and freelancers can maintain WordPress. Next.js needs a developer who knows React and the framework."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Notice that no row in this list declares a winner. That is deliberate. Claims such as Next.js being cheaper over three years or giving better SEO are repeated by many vendors, but we could not find a verifiable basis for them, so we do not repeat them."
+    }
+   ]
+  },
+  {
+   "id": "security-seo-speed",
+   "title": "Security, SEO and speed without the myths",
+   "navLabel": "Myths",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "On security, the usual line is that WordPress is insecure. The fairer view is that most risk comes from outdated versions and unpatched plugins, not from the core alone. WordPress itself warns that older PHP or database versions may expose your site to security vulnerabilities. A well-maintained WordPress site and a neglected one are very different things."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On the other side, some articles say Next.js has no attack surface. That is too strong. A static site has fewer exposed parts, which helps, but even vendors who sell Next.js say it does not make a site immune. If your Next.js site has a login, forms or an API, those need care like anything else. Nobody can promise a site is secure, whichever platform it runs on."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On SEO and speed, a developer-built Next.js site can be fast and well structured, and a WordPress site on poor hosting with many heavy plugins can be slow. The reverse also happens. If speed matters to you, ask any vendor to show the actual site loading on a normal mobile connection, rather than quoting scores. Be careful with any claim about how much speed affects Google ranking. Check Google Search Central for what it says today."
+    }
+   ]
+  },
+  {
+   "id": "running-costs",
+   "title": "Running costs and who holds the keys",
+   "navLabel": "Costs and control",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The build price is only the first bill. The ongoing cost is mostly the person who looks after the site. For WordPress that means updating the core, themes and plugins, taking backups and watching for problems. For Next.js it means a developer handling dependencies, deployments and any headless CMS subscription."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We are not quoting rupee figures because they depend on the host, the number of pages, the plugins or services you use and the agency. Check current hosting plans and the tax treatment of agency and subscription fees directly with the providers and your accountant. Vercel and other hosts change their pricing and limits, so check the current rate for the plan you would actually need."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A point many comparisons skip is ownership. Before launch, make sure that the following are in your name or that you hold the credentials."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The domain is registered in your business name, not the agency's account.",
+      "You have an admin login to the content system, not just a developer login.",
+      "Hosting is billed to you, or you have written access to the hosting account.",
+      "The source code or theme files are handed over, with notes on how to deploy them.",
+      "The agency has told you in writing what happens if you stop working together."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you plan to use cheap shared hosting for WordPress, ask the host which PHP and database versions it runs. WordPress currently asks for PHP 8.3 or greater, and MariaDB 10.11 or MySQL 8.4 or greater, plus HTTPS. Confirm these on wordpress.org/about/requirements, as the figures get updated. Many older articles still quote PHP 7.4 or MySQL 5.7, which are outdated."
+    }
+   ]
+  },
+  {
+   "id": "how-to-decide",
+   "title": "How to decide and what to ask a vendor",
+   "navLabel": "How to decide",
+   "blocks": [
+    {
+     "kind": "diagram",
+     "title": "A simple way to choose",
+     "steps": [
+      "List what the site must do",
+      "Decide who will edit content",
+      "Decide who will maintain it",
+      "Compare two quotes in writing",
+      "Check ownership before launch"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "List what the site must do",
+       "text": "Separate pages and a blog from real application features such as customer logins, quotes or dashboards. The more custom behaviour you need, the more Next.js makes sense."
+      },
+      {
+       "title": "Decide who edits content",
+       "text": "If your own team will update the site weekly, WordPress is the lower-friction choice. If you choose Next.js, insist on a headless CMS and a demo of the editing screen."
+      },
+      {
+       "title": "Decide who maintains it",
+       "text": "Name a person or firm responsible for updates and backups, and get the monthly cost in writing."
+      },
+      {
+       "title": "Compare quotes on the same basis",
+       "text": "Ask both options to list build cost, hosting, plugin or CMS subscriptions and yearly maintenance separately."
+      },
+      {
+       "title": "Check ownership",
+       "text": "Go through the list above before you pay the final invoice."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you run a regional business and need content in more than one language, ask each vendor to show a working example in the languages you need before committing."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Is Next.js better than WordPress for SEO?",
+       "a": "Not automatically. Next.js gives developers more control over speed and page structure, while WordPress usually handles technical SEO through plugins such as Yoast or Rank Math. Both can rank well, and neither guarantees it."
+      },
+      {
+       "q": "Can I edit a Next.js website myself?",
+       "a": "Only if it is connected to a headless CMS such as Sanity, Contentful or Strapi. Without one, changes need a developer. Ask to see the editing screen before you agree."
+      },
+      {
+       "q": "Is WordPress insecure?",
+       "a": "Most problems come from outdated versions and unpatched plugins. A maintained WordPress site can be run responsibly, and an unmaintained site on any platform is a risk."
+      },
+      {
+       "q": "Where can I host a Next.js site?",
+       "a": "The official documentation says it can run on any provider that supports Node.js, and on Docker. A static export does not support features that need a server, so check which features you need first."
+      },
+      {
+       "q": "Which one costs less?",
+       "a": "It depends on the build, hosting, plugins or subscriptions and who maintains it. Ask vendors for itemised quotes and check current hosting rates yourself."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Framer vs Webflow for Business Websites",
+       "to": "/blogs/framer-vs-webflow-for-business-websites"
+      },
+      {
+       "text": "How to Reduce Web App Loading Time",
+       "to": "/blogs/how-to-reduce-web-app-loading-time"
+      },
+      {
+       "text": "How Long Does It Take to Build a Web App?",
+       "to": "/blogs/how-long-does-it-take-to-build-a-web-app"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure which option fits your business? Tell us what your site needs to do and we will talk it through with you.",
+     "linkText": "Contact us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "7 December 2026",
+ "imageAlt": "Two people sit side by side at a desk in a bright office, looking together at a laptop with a notebook and lunch box beside them."
+}

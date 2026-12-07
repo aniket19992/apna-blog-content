@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "nextjs-vs-wordpress-for-business-website",
+   "name": "Next.js vs WordPress",
+   "title": "Next.js vs WordPress for a Business Website",
+   "excerpt": "Next.js or WordPress for your business website? A plain comparison of editing, security, SEO, running costs and who holds the keys after launch.",
+   "section": "Web",
+   "tags": [
+    "Next.js",
+    "WordPress",
+    "business website",
+    "CMS",
+    "web development"
+   ],
+   "date": "7 December 2026",
+   "imageAlt": "Two people sit side by side at a desk in a bright office, looking together at a laptop with a notebook and lunch box beside them.",
+   "minutes": 8,
+   "publishedAt": "2026-12-07T11:13:57+05:30"
+  },
+  {
    "slug": "whatsapp-automation-for-lead-generation",
    "name": "WhatsApp lead automation",
    "title": "WhatsApp Automation for Lead Generation",
