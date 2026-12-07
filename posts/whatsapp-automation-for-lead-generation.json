@@ -1,0 +1,263 @@
+{
+ "name": "WhatsApp lead automation",
+ "title": "WhatsApp Automation for Lead Generation",
+ "excerpt": "A plain guide to WhatsApp automation for lead generation: a sample flow, consent, how costs work, and when a person should take over the chat.",
+ "slug": "whatsapp-automation-for-lead-generation",
+ "section": "Automation",
+ "tags": [
+  "WhatsApp",
+  "lead generation",
+  "automation",
+  "WhatsApp Business API",
+  "CRM"
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What WhatsApp automation for lead generation means",
+   "navLabel": "What it means",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "WhatsApp automation for lead generation means using software to answer new enquiries, ask a few qualifying questions, record the answers and follow up, so that your team spends its time only on people who are likely to buy. It does not mean blasting messages to a bought list. That approach gets numbers blocked and can get your account restricted."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For most Indian businesses, WhatsApp is where the customer already is. A person sees your ad, your Google listing or a QR code at your shop, taps a button and writes to you. The lead is warm at that moment. The problem is what happens next. If the message sits unread for three hours because the owner is in a meeting, the lead has usually moved on to the next shop."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Automation fixes the gap between the first message and the first useful reply. It also fixes the quieter problem of leads that were never followed up because nobody remembered. This guide explains how a sensible setup works, what it costs in broad terms, what the rules say, and where a human should stay in the loop."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We have kept this practical. Where prices and rules are involved, we tell you what they depend on and where to check the current figure, because Meta changes them and many articles online quote old numbers."
+    }
+   ]
+  },
+  {
+   "id": "sample-flow",
+   "title": "A plain flow for a small business",
+   "navLabel": "Sample flow",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A good flow is short. Most businesses over-build it with ten menus and then wonder why people drop off. Here is a simple sequence that suits a shop, a clinic, a coaching centre or a service business. Adjust the questions to what you actually need before you can quote."
+    },
+    {
+     "kind": "diagram",
+     "title": "Enquiry to handover",
+     "steps": [
+      "Customer sends first message",
+      "Bot greets and asks two or three questions",
+      "Answers saved as a lead record",
+      "Follow up if no reply",
+      "Person takes over a ready lead"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Enquiry",
+       "text": "Reply within seconds with a greeting that names your business and says what you can help with. Ask one question at a time, not a form."
+      },
+      {
+       "title": "Qualify",
+       "text": "Ask only what decides whether and how you can serve them: what they need, their city or area, their budget range, and when they want it. Offer buttons or short options where possible, so people tap rather than type."
+      },
+      {
+       "title": "Record",
+       "text": "Write the answers, the phone number and the time into a sheet or CRM automatically. A lead that lives only inside a chat window is easy to lose."
+      },
+      {
+       "title": "Follow up",
+       "text": "If the person goes quiet, send one or two reminders at sensible gaps. Stop after that. Honour anyone who says no."
+      },
+      {
+       "title": "Hand over",
+       "text": "When the lead answers all questions, or asks for a price, a call or a visit, notify a named person. They continue the chat as themselves."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Notice that the bot never tries to close the sale. Its job is to collect the facts and to be quick. The closing conversation is better done by someone who can use judgement."
+    }
+   ]
+  },
+  {
+   "id": "rules-and-consent",
+   "title": "Consent, opt-in and the rules to follow",
+   "navLabel": "Consent and rules",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The most important rule is simple. Contact people only if they gave you their number and agreed to hear from you on WhatsApp, and honour any request to stop. Meta's policy works this way, and opt-outs must be respected whether they arrive on WhatsApp or elsewhere. Read Meta's own messaging policy page before you launch, and do not rely only on summaries written by others."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is some disagreement online about whether your opt-in wording must name WhatsApp. Our advice is to avoid the argument. Name WhatsApp and your business on the form or button where the number is collected, and say what kind of messages the person will get. It costs nothing and removes doubt."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Keep a record of consent: the number, the date and time, the page or form where it was given, and the wording shown. If a customer later asks how you got their number, you can answer in a minute."
+    },
+    {
+     "kind": "paragraph",
+     "text": "India's data protection law also matters. The DPDP Rules were notified in November 2025, and the main consent and notice duties are expected to start around May 2027. They are not yet in force, but it is cheaper to build good habits now than to rework a system later. A notice should say which personal data you collect, why, and how a person can withdraw consent. Keep marketing consent separate from the consent for the service the person asked for. This is general guidance, not legal advice, so ask a lawyer to review your wording."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "You message numbers from a purchased or scraped list",
+      "Your opt-in text does not say the person will get WhatsApp messages",
+      "Nobody can say where a given number came from",
+      "Customers who reply STOP still receive messages",
+      "Promotional offers are tucked inside what you call service updates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cost-and-windows",
+   "title": "How the costs and the 24-hour window work",
+   "navLabel": "Costs and windows",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you use the WhatsApp Business API, Meta charges for template messages by category (marketing, utility, authentication) and by the country of the recipient. Marketing messages cost the most. Mixed content that blends promotion and a service update is treated as marketing, so keep your utility messages purely about the order, booking or request."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is a 24-hour customer service window. When a customer writes to you, the window opens and you can send non-template replies for the next 24 hours. Those replies, called service messages, may now be charged. Outside that window you can send only pre-approved templates. This is why a follow-up the next day must use a template, and why template wording matters."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Two changes are missing from many older articles. Since 1 October 2026, Meta also charges for free-form service messages sent inside the 24-hour window. The first 1,000 service messages per business number each month are free, and charges start from the 1,001st. Also, utility templates sent inside an open service window were free until 30 September 2026 and are charged from 1 October 2026. A lead-qualifying bot sends mostly free-form replies, so this matters for your bill. If a guide tells you replies inside the window are free, check its date."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Meta's charge",
+       "text": "Template messages are charged by category and country. Service messages inside the 24-hour window are charged too, after the first 1,000 per business number each month, which are free. Check Meta's live pricing page for the current India rates."
+      },
+      {
+       "title": "Provider fee",
+       "text": "Most businesses reach the API through a business solution provider. Its fee comes on top of Meta's rates, and some add a per-message markup. Ask for the markup in writing and compare at least two quotes."
+      },
+      {
+       "title": "GST",
+       "text": "GST applies on top of these charges. Confirm the rate with your accountant before you budget."
+      },
+      {
+       "title": "Build and upkeep",
+       "text": "The flow, CRM connection and template approvals take effort to set up and to maintain. This is separate from message fees."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Because rates change, work out your cost from your expected conversations. Count the template messages you will send in each category, and count the free-form replies the bot will send inside the window beyond the free 1,000 per number. Multiply each by the current rate, then add the provider fee and GST. Do this with live figures, not the numbers in a blog."
+    }
+   ]
+  },
+  {
+   "id": "handover-and-crm",
+   "title": "Handover, CRM and what to measure",
+   "navLabel": "Handover and CRM",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The weakest point in most setups is the handover. The bot collects details, then nobody picks them up. Decide in advance who is notified, how, and how fast. A message to a shared team phone or an alert in your CRM works better than hoping someone checks a dashboard."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Let people reach a human at any time. A simple word such as AGENT or a button saying talk to a person should always work. Someone with an urgent or unusual question will be annoyed by a bot that keeps repeating its menu."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Each lead record should carry the number, name if given, the answers to your questions, the source (which ad, QR code or page), the consent record, the status and the owner. The source field is easy to skip and very useful, because it tells you which channel brings buyers rather than just chats."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Measure a few things only. How quickly the first reply goes out, how many enquiries finish the questions, how many reach a person, and how many become customers. If many people drop at one question, rewrite that question. If many leads reach your team but few buy, your qualifying questions are probably too loose."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you want a tool-level view of how to wire the messages themselves, our guide on automating WhatsApp messages for business covers it. This post is about the lead process around the messages."
+    }
+   ]
+  },
+  {
+   "id": "faq-and-next-steps",
+   "title": "Questions owners ask, and where to start",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Can I do this with the normal WhatsApp Business app?",
+       "a": "The app has simple features such as quick replies and greeting messages, which help at low volume. For a full flow with a CRM and follow-up templates you would normally use the API through a provider. Check what the app currently allows before deciding."
+      },
+      {
+       "q": "Is it legal to message people for marketing on WhatsApp?",
+       "a": "Meta's policy expects people to have given their number and agreed to receive messages, and to be able to opt out. Data protection duties in India are also coming. We cannot give legal advice, so have your wording reviewed by a lawyer."
+      },
+      {
+       "q": "How much does WhatsApp automation cost?",
+       "a": "It depends on Meta's rates for template categories and for service messages beyond the free 1,000 per number each month, your provider's fee and any markup, GST, and the one-time effort to build the flow. Rates change, so check Meta's pricing page and get written provider quotes."
+      },
+      {
+       "q": "Will a bot put customers off?",
+       "a": "A bot that answers quickly, asks few questions and offers a person on request usually helps. A bot that traps people in menus puts them off. Keep the flow short and always keep a route to a human."
+      },
+      {
+       "q": "Can I message a lead the next day?",
+       "a": "Outside the 24-hour window after their last message you can only send an approved template, and it must follow the opt-in the person gave."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you are starting, begin small. Pick one source of leads, such as a website button or an ad, write a flow of three questions, send the answers to a sheet, and name one person to take over. Run it for a few weeks, then improve it. Add templates, a CRM and more sources only when the first version works."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We can help plan and build this kind of flow, starting from your lead sources and your team's real capacity to respond."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How to automate WhatsApp messages for business",
+       "to": "/blogs/how-to-automate-whatsapp-messages-for-business"
+      },
+      {
+       "text": "How much does business automation cost?",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      },
+      {
+       "text": "How to Automate Repetitive Business Tasks",
+       "to": "/blogs/how-to-automate-repetitive-business-tasks"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Want a simple WhatsApp lead flow for your business? Tell us how enquiries reach you today and we will suggest a starting point.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "7 December 2026",
+ "imageAlt": "Two colleagues in a bright Indian office discuss a customer enquiry over a notebook and a phone on a desk."
+}

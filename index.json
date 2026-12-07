@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "whatsapp-automation-for-lead-generation",
+   "name": "WhatsApp lead automation",
+   "title": "WhatsApp Automation for Lead Generation",
+   "excerpt": "A plain guide to WhatsApp automation for lead generation: a sample flow, consent, how costs work, and when a person should take over the chat.",
+   "section": "Automation",
+   "tags": [
+    "WhatsApp",
+    "lead generation",
+    "automation",
+    "WhatsApp Business API",
+    "CRM"
+   ],
+   "date": "7 December 2026",
+   "imageAlt": "Two colleagues in a bright Indian office discuss a customer enquiry over a notebook and a phone on a desk.",
+   "minutes": 9,
+   "publishedAt": "2026-12-07T08:10:04+05:30"
+  },
+  {
    "slug": "how-to-protect-your-hotel-from-fake-booking-websites",
    "name": "Fake booking sites",
    "title": "Protect Your Hotel From Fake Booking Websites",
