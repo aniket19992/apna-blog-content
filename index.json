@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "power-bi-vs-tableau-for-small-business",
+   "name": "Power BI vs Tableau",
+   "title": "Power BI vs Tableau for Small Business",
+   "excerpt": "Power BI vs Tableau for small business: how pricing splits between builders and viewers, what a ten-person team pays, and how to choose.",
+   "section": "Data",
+   "tags": [
+    "Power BI",
+    "Tableau",
+    "business intelligence",
+    "dashboards",
+    "small business",
+    "software costs"
+   ],
+   "date": "7 December 2026",
+   "imageAlt": "A small group of office workers in an Indian office discuss a printed chart together at a desk by a window.",
+   "minutes": 7,
+   "publishedAt": "2026-12-07T14:16:00+05:30"
+  },
+  {
    "slug": "nextjs-vs-wordpress-for-business-website",
    "name": "Next.js vs WordPress",
    "title": "Next.js vs WordPress for a Business Website",

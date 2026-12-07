@@ -1,0 +1,249 @@
+{
+ "name": "Power BI vs Tableau",
+ "title": "Power BI vs Tableau for Small Business",
+ "excerpt": "Power BI vs Tableau for small business: how pricing splits between builders and viewers, what a ten-person team pays, and how to choose.",
+ "slug": "power-bi-vs-tableau-for-small-business",
+ "section": "Data",
+ "tags": [
+  "Power BI",
+  "Tableau",
+  "business intelligence",
+  "dashboards",
+  "small business",
+  "software costs"
+ ],
+ "sections": [
+  {
+   "id": "where-the-cost-sits",
+   "title": "Where the cost difference really sits",
+   "navLabel": "Cost difference",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are comparing Power BI vs Tableau for a small business, the first thing to understand is that both tools charge by the person, and they charge differently for people who build reports and people who only look at them. Most comparison pages quote one headline price and stop there. That headline is rarely what your team will pay."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A typical small team has one or two people who build dashboards and a larger group of owners, managers and sales staff who just open them. So the useful question is not which tool is cheaper per seat. It is what the whole group costs each month, including the readers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A note on figures. All prices in this post are list prices reported by third-party pages that cite Microsoft and Tableau. We have not verified them on the vendors' own pages. Prices change, and Indian billing adds GST and sometimes a reseller, so please check the current rate on the official pricing pages before you budget."
+    }
+   ]
+  },
+  {
+   "id": "power-bi-pricing",
+   "title": "How Power BI is priced",
+   "navLabel": "Power BI pricing",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Power BI Desktop is free to download, and a person can build reports on their own computer without paying. That is where the phrase Power BI is free comes from, and it is only true for building reports for yourself. Sharing reports with colleagues needs a paid licence for the people who view them, unless the content sits in a Fabric capacity of F64 or larger."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For a small business that Fabric route is rarely realistic. One source puts F64 at roughly 5,003 US dollars a month on a reserved basis, which is far above what most small firms plan to spend on reporting. So assume that every viewer needs a licence."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Power BI Pro",
+       "text": "Reported at 14 US dollars per user per month, paid yearly. It was 10 dollars before 1 April 2025, so older articles quoting 10 are outdated. The India list price is reported as 1,165 rupees per user per month, paid yearly, GST extra. We could not confirm it on Microsoft's India page, so check it."
+      },
+      {
+       "title": "Power BI Premium Per User",
+       "text": "Reported at 24 US dollars, or 1,995 rupees, per user per month, paid yearly, GST extra. It is a step up for teams that need more than Pro offers."
+      },
+      {
+       "title": "Microsoft 365 E5",
+       "text": "Power BI Pro is reported as included in Microsoft 365 E5 and Office 365 E5. If you already pay for those plans, confirm with Microsoft or your reseller before buying separate licences."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The practical point is that Power BI has one main paid tier for most small teams. A builder and a viewer both need Pro to share work, so the cost scales simply with headcount."
+    }
+   ]
+  },
+  {
+   "id": "tableau-pricing",
+   "title": "How Tableau is priced",
+   "navLabel": "Tableau pricing",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Tableau splits users into three roles. Creators build and prepare data, Explorers work with data that others have set up, and Viewers only look at finished dashboards. Prices are quoted in US dollars, per user per month, billed annually. We found no official rupee prices, so any rupee figure is a conversion that moves with the exchange rate."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Standard edition",
+       "text": "Creator 75 dollars, Explorer 42 dollars, Viewer 15 dollars per user per month."
+      },
+      {
+       "title": "Enterprise edition",
+       "text": "Creator 115 dollars, Explorer 70 dollars, Viewer 35 dollars per user per month."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The detail that most pages miss is that a Tableau deployment needs at least one Creator before any Viewer seat is useful. So when you read that Tableau starts at 15 dollars, remember that this is not the cost of a working team. The smallest paid Standard setup is one Creator at 75 dollars a month, or 900 dollars a year."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is also Tableau Public, which is free. But everything published there is visible to everyone, so it rules out confidential business data such as sales, margins or customer lists. For a business that wants private dashboards, treat it as a learning tool only."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you convert dollars to rupees, label the result as approximate. One 2026 source used about 96 rupees to the dollar, which makes a Standard Creator roughly 7,200 rupees a month. Check the rate on the day you decide."
+    }
+   ]
+  },
+  {
+   "id": "ten-person-example",
+   "title": "A worked example for a ten-person team",
+   "navLabel": "Ten-person example",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Here is an illustration, not a quote. Take a team of ten with one person building reports, three managers who explore data, and six people who only view. On Tableau Standard list prices that is one Creator at 75, three Explorers at 42 and six Viewers at 15, which comes to 291 US dollars a month."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The same ten people on Power BI Pro at 14 dollars would be 140 dollars a month. At the reported India list price of 1,165 rupees, that is 11,650 rupees a month before GST. That is our own arithmetic on list prices, so please redo it with current rates and your own headcount."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The gap comes mainly from the role split. Tableau's Creator and Explorer seats cost several times what a Power BI Pro seat does. If most of your people only read dashboards, the Viewer price matters most. If several people need to build, the Creator price dominates."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Do not assume the cheaper list price decides the matter. Discounts, reseller terms, training and setup effort in India are things we could not find reliable figures for, so ask for a written quote that covers them."
+    }
+   ]
+  },
+  {
+   "id": "how-to-choose",
+   "title": "How to choose between them",
+   "navLabel": "How to choose",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Price is only one input. We would not claim that one tool has better connectors or is easier to learn, because the comparisons we can point you to are mostly opinion. Instead, test both on your own data before you pay for either."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Count builders and viewers",
+       "text": "Write down who will build reports and who will only read them. This single list drives most of the cost."
+      },
+      {
+       "title": "List your data sources",
+       "text": "Note where your numbers live: Tally exports, Excel files, a CRM, a database. Check that each tool can connect to them."
+      },
+      {
+       "title": "Build one real dashboard",
+       "text": "Use the free Power BI Desktop and a Tableau trial on the same dataset. Judge which one your builder finds clearer."
+      },
+      {
+       "title": "Get current prices in writing",
+       "text": "Ask the vendor or a reseller for an INR quote including GST, and confirm the rate against the official pricing page."
+      },
+      {
+       "title": "Check what you already own",
+       "text": "If you are on a Microsoft 365 plan, ask whether Power BI is already included."
+      }
+     ]
+    },
+    {
+     "kind": "diagram",
+     "title": "A simple way to decide",
+     "steps": [
+      "Count builders and viewers",
+      "Test both on your data",
+      "Compare the full monthly cost",
+      "Confirm prices in writing",
+      "Start with one dashboard"
+     ]
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "You plan to share dashboards with many readers on a tight budget, which makes the per-viewer price decisive.",
+      "Your confidential data would end up on Tableau Public because nobody checked the licence.",
+      "You compared only the cheapest Tableau Viewer price and forgot the required Creator.",
+      "Your quote is in dollars with no mention of GST or exchange rate.",
+      "Nobody in the team has time to build or maintain dashboards after setup."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The last point matters more than the licence. A tool that nobody maintains will not help you, whichever you pick. Our own recommendation is to start small, with one dashboard that answers one question the owner asks every week, and expand only when people actually use it."
+    }
+   ]
+  },
+  {
+   "id": "questions-and-next-steps",
+   "title": "Common questions and next steps",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Is Power BI really free?",
+       "a": "Only for building reports on your own computer with Power BI Desktop. Sharing with others needs a paid licence for each viewer, unless you use a Fabric capacity of F64 or larger, which is expensive for a small business."
+      },
+      {
+       "q": "Is Tableau more expensive than Power BI for a small team?",
+       "a": "On the list prices we found, usually yes. Tableau needs at least one Creator seat, and its Creator and Explorer seats cost much more than Power BI Pro. Check current prices on both vendors' pages."
+      },
+      {
+       "q": "Can I use Tableau Public for my business data?",
+       "a": "We would not. Everything published on Tableau Public is visible to everyone, so it is unsuitable for confidential figures."
+      },
+      {
+       "q": "Do these prices include GST?",
+       "a": "The Power BI India prices we found are listed with GST extra. Tableau is quoted in US dollars. Confirm the GST rate with your accountant and ask for a final invoice figure."
+      },
+      {
+       "q": "Which one should a first-time buyer pick?",
+       "a": "Build the same dashboard in both, count your builders and viewers, and compare the full monthly cost. The right choice depends on your team, your data sources and your existing Microsoft plans."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How to Build a Power BI Dashboard for Sales",
+       "to": "/blogs/how-to-build-a-power-bi-dashboard-for-sales"
+      },
+      {
+       "text": "Automating Reports with Power BI: A Plain Guide",
+       "to": "/blogs/automating-reports-with-power-bi"
+      },
+      {
+       "text": "How Much Does Business Automation Cost?",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure which reporting tool fits your team or budget? Tell us what you want to track and we will talk it through with you.",
+     "linkText": "Talk to us",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  }
+ ],
+ "date": "7 December 2026",
+ "imageAlt": "A small group of office workers in an Indian office discuss a printed chart together at a desk by a window."
+}
