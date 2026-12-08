@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "salesforce-integration-for-small-business",
+   "name": "Salesforce integration",
+   "title": "Salesforce Integration for Small Business",
+   "excerpt": "A plain guide to Salesforce integration for small business: the three ways to connect it, what drives cost, and what to check before you commit.",
+   "section": "Product",
+   "tags": [
+    "Salesforce",
+    "CRM integration",
+    "small business",
+    "automation",
+    "APIs"
+   ],
+   "date": "8 December 2026",
+   "imageAlt": "A woman and a colleague discuss a process diagram on a whiteboard in a small Pune office.",
+   "minutes": 7,
+   "publishedAt": "2026-12-08T08:03:57+05:30"
+  },
+  {
    "slug": "power-bi-vs-tableau-for-small-business",
    "name": "Power BI vs Tableau",
    "title": "Power BI vs Tableau for Small Business",

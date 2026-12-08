@@ -1,0 +1,254 @@
+{
+ "name": "Salesforce integration",
+ "title": "Salesforce Integration for Small Business",
+ "excerpt": "A plain guide to Salesforce integration for small business: the three ways to connect it, what drives cost, and what to check before you commit.",
+ "slug": "salesforce-integration-for-small-business",
+ "section": "Product",
+ "tags": [
+  "Salesforce",
+  "CRM integration",
+  "small business",
+  "automation",
+  "APIs"
+ ],
+ "sections": [
+  {
+   "id": "what-integration-means",
+   "title": "What Salesforce integration actually means",
+   "navLabel": "What it means",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Salesforce integration for small business simply means making Salesforce share data with the other tools you already use. Your website form creates a lead. Your email tool sees who is a customer. Your accounting system knows which deal was won. Without integration, someone copies this information by hand, and copied data tends to drift out of date."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Owners usually want to know three things: what it costs, whether they need a developer, and what can go wrong. This post answers those in plain terms. It does not replace a quote from Salesforce or a partner, because prices and limits change and depend on your edition."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Before anything else, decide which two or three flows of data matter most. A small business rarely needs everything connected. It needs the lead from the website to reach the sales person, and the won deal to reach whoever raises the invoice. Start there."
+    }
+   ]
+  },
+  {
+   "id": "three-ways",
+   "title": "Three ways to connect Salesforce",
+   "navLabel": "Three ways",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "There are broadly three routes, and the right one depends on how unusual your process is and how much you want to manage yourself."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Built-in connections and Flow",
+       "text": "Salesforce has its own automation tool called Flow. Its help documentation says Flow can call external REST APIs through HTTP Callout, where you set the endpoint, authentication and field mapping in Flow Builder. Salesforce also markets MuleSoft for Flow: Integration, with prebuilt connectors inside Flow Builder that are described as needing no coding. Check whether it is included in your licence before planning around it."
+      },
+      {
+       "title": "No-code connector tools",
+       "text": "Tools such as Zapier or Make sit between Salesforce and your other apps. They suit simple, one-way jobs like sending a new lead to a spreadsheet."
+      },
+      {
+       "title": "Custom integration",
+       "text": "A developer writes code that talks to the Salesforce API and your other system. This costs more at the start but handles unusual rules, such as your own invoice format or approval steps, and gives you full control over errors and retries."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A vendor claim you will see often is that no developer is needed. Even with no-code tools, someone still has to set up endpoints and credentials, clean the data, decide permissions and test. That someone can be a trained staff member, but the work does not disappear."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure which route fits your business? Tell us what you want connected and we will talk it through on a free consultation call, with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "cost-and-limits",
+   "title": "What drives cost and what limits apply",
+   "navLabel": "Cost and limits",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Costs come in two parts: the Salesforce licence, and the work to connect it. We recommend you keep them separate when comparing quotes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On licences, Salesforce's India page for Starter lists a rupee price per user per month, with a minimum 12-month subscription and taxes extra. Its small-business pricing page, however, lists dollar figures and no rupee amount. The two official pages disagree on currency, and blog posts quote yet other numbers. So do not trust any single figure, including ones from us. Ask for a written quote that states the currency you will be billed in, whether GST is added, and the minimum term."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On the integration work, the cost depends on scope: how many systems, how messy your data is, how many exceptions your process has, and how much testing is needed. Published estimates range very widely, which tells you scope matters more than any average. Be wary of anyone who gives a fixed number without asking about your data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Then there are API limits, which matter once tools start calling Salesforce all day. Salesforce counts requests over a rolling 24-hour window rather than resetting at midnight. Different Salesforce pages give different figures for paid editions, so do not rely on a number from a blog. Open the Limits resource in your own Salesforce org and read your actual allowance. Also check whether your edition includes API access at all, since some third-party guides suggest that lower editions restrict it. Confirm this with Salesforce before you design around it."
+    }
+   ]
+  },
+  {
+   "id": "how-to-plan",
+   "title": "How we would plan an integration",
+   "navLabel": "Planning steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "This is a general approach, not a description of any past project. It works for most small teams."
+    },
+    {
+     "kind": "diagram",
+     "title": "From idea to working integration",
+     "steps": [
+      "List the data flows that matter",
+      "Clean and agree the data",
+      "Pick the connection route",
+      "Build and test with sample records",
+      "Go live and watch the errors"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "List the flows",
+       "text": "Write each flow as a sentence: when a deal is won in Salesforce, an invoice request goes to accounts. If you cannot say it in one sentence, the process is not ready to automate."
+      },
+      {
+       "title": "Clean the data first",
+       "text": "Duplicate contacts, missing phone numbers and inconsistent company names break integrations quietly. Poor data quality is a common reason these projects disappoint, so fix it before connecting anything."
+      },
+      {
+       "title": "Choose the simplest route that works",
+       "text": "Use built-in Flow where it can do the job, a connector tool for simple jobs, and custom code only where your rules demand it."
+      },
+      {
+       "title": "Test with a few real records",
+       "text": "Run ten or twenty records through, including odd ones with missing fields. Check what happens when the other system is down."
+      },
+      {
+       "title": "Assign an owner",
+       "text": "Someone on your side should own the integration after launch, see the error notifications and know who to call."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Indian-specific needs deserve their own checks. If you want Salesforce to work with GST invoicing, Tally or the WhatsApp Business API, ask your partner to show you how it is done and point you to the official documentation for each tool. Handling of customer personal data under the DPDP Act is also something to raise with them and with your own adviser."
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "title": "Risks to watch for",
+   "navLabel": "Risks",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Every connected app is another door into your customer data. In 2025, Salesforce disabled all Salesloft integrations on 28 August as a precaution, after stored connection credentials (OAuth tokens) for Drift were compromised. It re-enabled them on 7 September, with the Drift app the only exception, which stayed disabled until further notice. We mention it not for any number, but as a reason to review which third-party apps can reach your Salesforce data and to remove the ones you no longer use."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Nobody can say which apps are connected to Salesforce or who approved them",
+      "Integration credentials belong to one person who has left or may leave",
+      "Sales and accounts keep two different customer lists that never match",
+      "Errors from the integration go to an email address nobody reads",
+      "The quote for the work does not mention testing, data clean-up or handover",
+      "You were told no developer or setup effort is needed at all"
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Compare CRMs for a growing service business",
+       "to": "/blogs/best-crm-for-a-growing-service-business"
+      },
+      {
+       "text": "Rules for connecting an ERP safely",
+       "to": "/blogs/erp-integration-best-practices"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": "Common questions",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Can a small business integrate Salesforce without a developer?",
+       "a": "For simple flows, often yes, using Flow or a connector tool. Someone still needs to set up credentials, clean data, manage permissions and test. Custom rules usually need a developer."
+      },
+      {
+       "q": "How much does Salesforce integration cost?",
+       "a": "It depends on the licence and on scope. Licence prices differ between Salesforce's own pages, so ask for a written quote showing currency, GST and minimum term. Integration work is driven by how many systems, how clean your data is and how many exceptions you have."
+      },
+      {
+       "q": "How long does it take?",
+       "a": "Published estimates vary a lot, so we would not promise a timeline before seeing your data and systems. A narrow first phase, such as one or two flows, is quicker to deliver and easier to check."
+      },
+      {
+       "q": "Are there limits on how often tools can call Salesforce?",
+       "a": "Yes. API requests are counted over a rolling 24-hour window, and the allowance depends on your edition and licences. Check the Limits resource in your own org rather than relying on blog figures."
+      },
+      {
+       "q": "Does it work with Tally, GST invoicing or WhatsApp?",
+       "a": "That depends on the tools and connectors involved. Ask your partner to demonstrate it and check the official documentation for each product before you commit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "next-steps",
+   "title": "Where to go from here",
+   "navLabel": "Next steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Good Salesforce integration for a small business is usually modest: two or three well-chosen flows, clean data, a named owner and a regular review of connected apps. Get the licence quote in writing, read your own API limits, and start small."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See how we automate repetitive tasks",
+       "to": "/blogs/how-to-automate-repetitive-business-tasks"
+      },
+      {
+       "text": "What business automation costs",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      },
+      {
+       "text": "Our work",
+       "to": "/work"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See the kind of systems and automation we build for businesses like yours.",
+     "linkText": "Explore our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "8 December 2026",
+ "imageAlt": "A woman and a colleague discuss a process diagram on a whiteboard in a small Pune office."
+}
