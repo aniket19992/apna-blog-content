@@ -1,0 +1,258 @@
+{
+ "name": "Shopify custom apps",
+ "title": "Shopify Custom App Development: A Plain Guide",
+ "excerpt": "What Shopify custom app development means, when you need one, who should own it, and what to check before you hire a developer for your store.",
+ "slug": "shopify-custom-app-development",
+ "section": "Web",
+ "tags": [
+  "Shopify",
+  "Custom apps",
+  "Ecommerce",
+  "Web development",
+  "India"
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What a Shopify custom app actually is",
+   "navLabel": "What it is",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Shopify custom app development means building a small piece of software that connects to your store and does something the standard features and App Store apps do not. It might push orders into your accounting tool, add a rule at checkout, or sync stock with a warehouse system. The app is made for your business only."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This is different from a public app. A public app is listed in the Shopify App Store and sold to many merchants. A custom app is built for one store, or installed on several stores inside one Shopify Plus organisation, and it skips App Store review. Some articles online describe custom apps as available to all merchants. That is wrong."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Because a custom app is private, it cannot use Shopify's Billing API to charge merchants. That is fine if you are building for yourself. It matters only if you were hoping to resell the same app to others, in which case you are really planning a public app, which is a different project with a different budget."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This guide is for owners and operators, not developers. It covers when a custom app makes sense, what changed recently in how they are created, who should hold the keys, and what to ask before you sign anything."
+    }
+   ]
+  },
+  {
+   "id": "do-you-need-one",
+   "title": "Do you really need a custom app?",
+   "navLabel": "Do you need one",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most stores should try the App Store first. There are apps for reviews, subscriptions, shipping, loyalty and many other common needs. A custom app starts to make sense when the need is specific to how you work and no existing app fits without awkward workarounds."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Your team copies data between Shopify and another system by hand every day.",
+      "You have tried two or three App Store apps for the same job and none matches your process.",
+      "You pay monthly for several apps that each do one small thing you only half use.",
+      "A rule unique to your business, such as special pricing for certain buyers, cannot be set up in the admin.",
+      "You need Shopify to talk to an internal tool, ERP or CRM that has no ready connector."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If none of these sound like you, a custom app is probably premature. A theme change, a no-code automation tool or a configured App Store app is usually cheaper and quicker. We would also suggest writing down the exact problem in one paragraph before talking to any developer. If you cannot describe it simply, it is not ready to be built."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A useful test is to ask what happens if you do nothing. If the answer is a few minutes lost each day, buy or configure something. If the answer is lost orders, wrong stock or a stuck sales process, a custom build deserves a serious look."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether your problem needs a custom Shopify app or a simpler fix? Talk it through with us on a free consultation call, with no cost and no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "what-changed",
+   "title": "What changed in how custom apps are created",
+   "navLabel": "Recent changes",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many older tutorials tell you to go to Settings, Apps, then Develop apps in the Shopify admin and create a custom app there. For new apps, that is outdated. According to Shopify's help pages, legacy custom apps cannot be created in the admin from January 1, 2026. Existing ones keep working. New custom apps are created through the Dev Dashboard."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Credentials also work differently. For apps made in the Dev Dashboard, the access token is not shown in the admin for you to copy. The app uses a client ID and secret instead. Please confirm the details on Shopify's developer documentation, because this area has been changing and your developer should be working from the current version."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is also a note on token expiry. According to Shopify's changelog, expiring offline tokens apply to custom apps created on or after December 1, 2026, while earlier apps can keep their existing token. That change is now in force."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Two other points are worth knowing. Custom apps that use Shopify Functions are available only on Shopify Plus, so the claim that every custom app needs Plus is not correct. And how your team opens and uses the app matters too, so ask your developer how staff will actually reach the screens."
+    }
+   ]
+  },
+  {
+   "id": "build-process",
+   "title": "How a custom app project usually runs",
+   "navLabel": "The process",
+   "blocks": [
+    {
+     "kind": "diagram",
+     "title": "From idea to a working app",
+     "steps": [
+      "Define the problem and who uses it",
+      "Choose app type and permissions",
+      "Build and test on a development store",
+      "Install on your live store",
+      "Monitor, maintain and review"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Shopify recommends the Shopify CLI for building apps, and a competent developer will already know it. What you need to care about is not the tool but the order of work. Teams that skip the first stage tend to pay for rework later, because the app solves a vaguely described problem."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Write the problem down",
+       "text": "List the task, who does it today, how often, and what a good outcome looks like. Include edge cases such as returns, partial shipments and cancelled orders."
+      },
+      {
+       "title": "Agree permissions",
+       "text": "The app should ask only for the access it needs. Reading orders is not the same as editing products or customers. Narrow permissions limit the damage if something goes wrong."
+      },
+      {
+       "title": "Test on a development store",
+       "text": "Nothing should touch your live catalogue until it has run against test data. Ask to see it handle a messy order, not only a clean one."
+      },
+      {
+       "title": "Install and watch",
+       "text": "Go live at a quiet time, and have someone check the first few days of real orders by eye."
+      },
+      {
+       "title": "Plan upkeep",
+       "text": "Shopify changes its platform regularly. Decide who will update the app and how quickly they respond when something breaks."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How long a web build takes, stage by stage",
+       "to": "/blogs/how-long-does-it-take-to-build-a-web-app"
+      },
+      {
+       "text": "Take payments right in a web app",
+       "to": "/blogs/how-to-integrate-a-payment-gateway-in-a-web-app"
+      },
+      {
+       "text": "Our web and automation services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ownership",
+   "title": "Who should own the app and its keys",
+   "navLabel": "Ownership",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "This is the part owners skip and later regret. A custom app holds credentials that let it read and sometimes change your orders, customers and products. Those credentials, the code and the hosting account should belong to your business, not to the freelancer or agency who built it."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Code in your repository",
+       "text": "Ask for the source code to live in an account you own, or to be handed over in full at the end. Without it, another developer cannot continue the work."
+      },
+      {
+       "title": "Credentials in your hands",
+       "text": "Know where the client ID and secret are stored and who can see them. Ask your developer how credentials can be replaced if they are ever exposed, and plan for that."
+      },
+      {
+       "title": "Hosting under your name",
+       "text": "The server that runs the app should be in an account you control, so a change of developer does not mean a scramble."
+      },
+      {
+       "title": "Written handover notes",
+       "text": "A short document explaining what the app does, how to deploy it and what to do when it fails. It saves a great deal when someone leaves."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If the developer leaves and none of this exists, you may be forced to rebuild from scratch. Put ownership into the agreement before work begins, not after."
+    }
+   ]
+  },
+  {
+   "id": "costs-and-faq",
+   "title": "Costs, plans and what to ask",
+   "navLabel": "Costs and questions",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Build cost depends on how many systems the app touches, how many edge cases it must handle, and how much testing you want. Agency estimates online vary enormously and use no shared method, so we would not trust any single number. We recommend scoping first, then asking for a fixed-scope estimate in writing, with a clear list of what is and is not included."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Your Shopify plan is a separate running cost. Plans in India are priced in rupees and GST is added on top. Reports also mention third-party transaction fees that differ by plan, and question whether Shopify Payments is available in India. Prices and fees change, so check the current figures on Shopify's India pricing page before you decide. For GST on developer invoices, speak to your tax adviser."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Do I need Shopify Plus for a custom app?",
+       "a": "Not in general. Plus is needed for custom apps that use Shopify Functions, and for installing one app across several stores in an organisation. A single-store custom app does not automatically need it."
+      },
+      {
+       "q": "Can a custom app be listed in the App Store?",
+       "a": "No. A custom app is private to your store or Plus organisation. A public listing means building a public app, which goes through review."
+      },
+      {
+       "q": "Where do I create a custom app now?",
+       "a": "New custom apps are created through the Dev Dashboard, since legacy creation in the admin ended on January 1, 2026. Existing apps continue to work."
+      },
+      {
+       "q": "What happens if my developer leaves?",
+       "a": "If you own the code, hosting and credentials, a new developer can take over. If not, you may have to rebuild. Settle ownership in writing at the start."
+      },
+      {
+       "q": "How long will it take?",
+       "a": "It depends on scope. Ask for a plan with stages and dates after the problem is written down, and treat any quick promise without scoping with caution."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the products and projects we have built",
+       "to": "/work"
+      },
+      {
+       "text": "Build the right thing first with an MVP approach",
+       "to": "/blogs/mvp-development-for-early-stage-startups"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See what we build and how we work, then decide whether we are the right fit for your store.",
+     "linkText": "Explore our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "8 December 2026",
+ "imageAlt": "Two people at a wooden desk by a window in a small Indian office go through printed order sheets together, one of them writing in a notebook."
+}

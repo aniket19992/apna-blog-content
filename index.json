@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "shopify-custom-app-development",
+   "name": "Shopify custom apps",
+   "title": "Shopify Custom App Development: A Plain Guide",
+   "excerpt": "What Shopify custom app development means, when you need one, who should own it, and what to check before you hire a developer for your store.",
+   "section": "Web",
+   "tags": [
+    "Shopify",
+    "Custom apps",
+    "Ecommerce",
+    "Web development",
+    "India"
+   ],
+   "date": "8 December 2026",
+   "imageAlt": "Two people at a wooden desk by a window in a small Indian office go through printed order sheets together, one of them writing in a notebook.",
+   "minutes": 8,
+   "publishedAt": "2026-12-08T11:20:38+05:30"
+  },
+  {
    "slug": "salesforce-integration-for-small-business",
    "name": "Salesforce integration",
    "title": "Salesforce Integration for Small Business",
