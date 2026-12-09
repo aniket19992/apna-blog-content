@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "whatsapp-chatbot-for-appointment-booking",
+   "name": "WhatsApp booking bot",
+   "title": "WhatsApp Chatbot for Appointment Booking",
+   "excerpt": "How a WhatsApp chatbot for appointment booking works, what it costs in two bills, what Meta allows, and what a good bot should never do.",
+   "section": "Automation",
+   "tags": [
+    "WhatsApp chatbot",
+    "appointment booking",
+    "WhatsApp Business API",
+    "automation",
+    "DPDP"
+   ],
+   "date": "9 December 2026",
+   "imageAlt": "A receptionist at a small clinic desk speaks with a seated patient in a bright, tidy waiting area.",
+   "minutes": 8,
+   "publishedAt": "2026-12-09T14:20:44+05:30"
+  },
+  {
    "slug": "shopify-custom-app-development",
    "name": "Shopify custom apps",
    "title": "Shopify Custom App Development: A Plain Guide",

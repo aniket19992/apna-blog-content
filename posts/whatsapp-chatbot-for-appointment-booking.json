@@ -1,0 +1,276 @@
+{
+ "name": "WhatsApp booking bot",
+ "title": "WhatsApp Chatbot for Appointment Booking",
+ "excerpt": "How a WhatsApp chatbot for appointment booking works, what it costs in two bills, what Meta allows, and what a good bot should never do.",
+ "slug": "whatsapp-chatbot-for-appointment-booking",
+ "section": "Automation",
+ "tags": [
+  "WhatsApp chatbot",
+  "appointment booking",
+  "WhatsApp Business API",
+  "automation",
+  "DPDP"
+ ],
+ "sections": [
+  {
+   "id": "what-it-does",
+   "title": "What a WhatsApp booking chatbot actually does",
+   "navLabel": "What it does",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A WhatsApp chatbot for appointment booking is a program that talks to your customers on WhatsApp, finds a free slot, confirms it, and reminds them before the visit. For a clinic, salon, repair shop or consulting practice, it replaces the back-and-forth of \"Is 4 pm free?\" and \"Can we shift to Thursday?\" that currently eats into someone's day."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most customers in India already use WhatsApp every day. Asking them to download an app or fill a website form adds friction. A bot meets them where they already are. That is the whole appeal, and it is a fair one."
+    },
+    {
+     "kind": "paragraph",
+     "text": "But there is a lot of vendor material that makes this sound like a switch you flip. It is not. There are two bills to understand, a few rules from Meta, a consent question under Indian data law, and some design choices that decide whether customers trust the bot or avoid it. This post walks through each of them in plain language."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Booking",
+       "text": "The customer says what they need, the bot offers real open slots, and the booking lands in your calendar or system."
+      },
+      {
+       "title": "Rescheduling and cancelling",
+       "text": "The customer changes the slot in the same chat. The old slot is freed up for someone else."
+      },
+      {
+       "title": "Reminders",
+       "text": "A message goes out before the appointment, with a way to confirm, move or cancel."
+      },
+      {
+       "title": "Handover to a person",
+       "text": "When the question is unusual, upset or medical, the chat moves to a staff member with the history attached."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how-it-works",
+   "title": "How the booking flow works behind the scenes",
+   "navLabel": "How it works",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The part that matters most is where the bot gets its slots. The reliable pattern, and the one we recommend, is that the bot reads free time from a calendar or booking tool and offers only those slots. It should never make up availability. A bot that invents a 5 pm slot nobody can honour does more harm than no bot at all."
+    },
+    {
+     "kind": "diagram",
+     "title": "A typical booking conversation",
+     "steps": [
+      "Customer messages your WhatsApp number",
+      "Bot asks service, date and preference",
+      "Bot reads free slots from your calendar",
+      "Customer picks a slot and bot confirms",
+      "Reminder goes out before the visit"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "There are two ways to collect the details. One is a plain conversation, where the bot asks questions one at a time. The other is WhatsApp Flows, a feature that lets a customer choose service, date and time from a small in-chat form. Flows can feel tidier than free typing, but confirm on Meta's developer documentation that it is available for your business account before you plan around it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If AI is used to understand messages like \"sometime next week, evening, after my office\", it should still hand the final choice to a fixed list of real slots. Language understanding can be flexible. The calendar must stay the single source of truth."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether a ready-made tool will do or your booking rules need something custom? Talk it through with us on a free consultation call, with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "two-bills",
+   "title": "The two bills: Meta and your provider",
+   "navLabel": "Costs",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Running a bot on the official WhatsApp Business Platform usually means two charges. Meta charges per delivered message, and the provider you use to connect to WhatsApp charges its own subscription or markup on top. GST applies to both. Owners often compare only the provider's monthly plan and are surprised when message charges show up separately."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Meta groups messages into categories, such as marketing, utility, authentication and service, and each has its own rate. Appointment reminders are generally listed as utility messages rather than marketing, which is cheaper, but confirm the category definitions with Meta or your provider, because a reminder that also pushes an offer can be treated differently."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Rates and free allowances change, and Meta revises them from time to time. From 1 October 2026, replies inside the 24-hour window are billed after a monthly free allowance per business number, reported as 1,000, and utility templates sent inside an open window are also charged. Check Meta's pricing page for the current figure. So we will not quote an amount here. Ask your provider for the current rate card, check it against Meta's own pricing page, and estimate your monthly cost like this: number of appointments, times the number of messages per appointment, split by category."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "A quote that shows only the provider fee and says nothing about Meta's per-message charge",
+      "No clear answer on which message types count as utility and which as marketing",
+      "Claims that service replies are always free, without pointing to Meta's current terms",
+      "No mention of GST in the estimate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "title": "What Meta and Indian law expect from you",
+   "navLabel": "Rules and consent",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Meta restricted general-purpose AI chatbots on the WhatsApp Business Platform from 15 January 2026 for existing users. This does not mean all AI is banned. Task-specific agents, such as one that books appointments for your own business, remain allowed. The test, as vendors read the terms, is whether the AI is the main product being offered or a support tool inside your own service. A booking bot sits clearly on the right side, but read Meta's current terms yourself."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Two behaviours are worth building in anyway. The bot should not pretend to be a person, and it should say it is automated if a customer asks. And it should offer a clear route to a human."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Avoid unofficial tools that connect by scanning a QR code on a normal phone. They are easy to set up, but they risk your business number being banned, and a number your customers already know is hard to replace."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On consent, the practical advice is simple. A reminder for an appointment the customer booked is different from a promotion for next month's offer. Marketing messages need specific, documented consent. Keep service consent and marketing consent as two separate flags in your records, and include an opt-out line in what you send. India's data protection rules were notified in November 2025, with most duties applying from around May 2027, so it is easier to build this properly now than retrofit it. This is not legal advice. Check your setup with a lawyer, especially if you hold health or financial details."
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "title": "Designing a bot customers will not hate",
+   "navLabel": "Good design",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The technical part is rarely where bots fail. They fail on small design choices. Here is what we would insist on in any build."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Offer real slots only",
+       "text": "Read from the calendar at the moment of the chat. Hold the slot briefly while the customer confirms, so two people do not get the same one."
+      },
+      {
+       "title": "Keep questions short",
+       "text": "Ask for service, date and name, and not much more. Every extra question loses some customers."
+      },
+      {
+       "title": "Confirm in words",
+       "text": "End with a clear summary: service, date, time, place, and how to change it."
+      },
+      {
+       "title": "Remind with an easy exit",
+       "text": "A reminder should let the customer confirm, move or cancel in one tap or reply. A no-show you knew about is a slot you can refill."
+      },
+      {
+       "title": "Hand over early",
+       "text": "If the customer is confused, angry or asks something outside booking, pass the chat to staff with the history. Do not trap people in a loop."
+      },
+      {
+       "title": "Review the chats",
+       "text": "Read a sample of real conversations each week at the start. You will find phrases customers use that you never planned for."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "You will see vendor claims about fewer no-shows or round-the-clock bookings. Treat percentages with caution. Track your own no-show rate before and after, and judge the bot by that."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Plain guide to AI chatbots for customer support",
+       "to": "/blogs/ai-chatbot-for-customer-support-guide"
+      },
+      {
+       "text": "How to automate WhatsApp messages for business",
+       "to": "/blogs/how-to-automate-whatsapp-messages-for-business"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "build-or-buy",
+   "title": "Build, buy or start small",
+   "navLabel": "Build or buy",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If your booking rules are simple, one service and one calendar, a ready-made tool from a WhatsApp provider may be enough. Check that it uses the official platform, connects to the calendar you already use, and lets you export your customer data."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A custom build starts to make sense when your rules are not simple. Examples are several staff with different skills, rooms or equipment that must be free together, payment before confirmation, or data that has to flow into your CRM or billing. Then the bot is really a piece of your booking system, and it should be designed with that in mind."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Whichever route you choose, start with one service or one location. Get that working, read the chats, fix what customers trip over, and only then widen it."
+    }
+   ]
+  },
+  {
+   "id": "faq-next",
+   "title": "Common questions and next steps",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Can a WhatsApp chatbot book appointments without a developer?",
+       "a": "For simple setups, yes, some provider tools let you configure it yourself. Once you have several staff, payments or links to other systems, you will probably need technical help."
+      },
+      {
+       "q": "Is it allowed to use an AI chatbot on WhatsApp?",
+       "a": "Meta restricted general-purpose AI assistants from January 2026, but task-specific agents such as appointment booking remain allowed. Read Meta's current terms to confirm for your case."
+      },
+      {
+       "q": "Are appointment reminders free?",
+       "a": "Not necessarily. Reminders are generally treated as utility messages, which carry a per-message charge. Free allowances and rates change, so ask your provider for the current rate card."
+      },
+      {
+       "q": "Do I need consent to send reminders?",
+       "a": "Keep a record of consent, and keep service messages separate from marketing, which needs specific consent. Have a lawyer check your setup, as this is not legal advice."
+      },
+      {
+       "q": "Can I just use my normal WhatsApp Business app number with a QR tool?",
+       "a": "We advise against it. Unofficial QR-based automation risks the number being banned. The official platform through a provider is the safer route."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A booking bot is a small system with a few moving parts: a calendar, a messaging channel, clear rules and a person behind it. Get those right and customers will simply find it easier to book with you."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See our services, including WhatsApp automation",
+       "to": "/services"
+      },
+      {
+       "text": "Browse the work we have shown",
+       "to": "/work"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See the full range of what we design, build and automate, from chatbots to workflow automation.",
+     "linkText": "Explore our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "9 December 2026",
+ "imageAlt": "A receptionist at a small clinic desk speaks with a seated patient in a bright, tidy waiting area."
+}
