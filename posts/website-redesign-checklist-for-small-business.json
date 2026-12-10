@@ -1,0 +1,261 @@
+{
+ "name": "Website redesign checklist",
+ "title": "Website Redesign Checklist for Small Business",
+ "excerpt": "A plain website redesign checklist for small business owners in India: what to decide, check before launch and watch after, in order.",
+ "slug": "website-redesign-checklist-for-small-business",
+ "section": "Web",
+ "tags": [
+  "website redesign",
+  "small business",
+  "web design",
+  "SEO",
+  "launch checklist",
+  "DPDP"
+ ],
+ "sections": [
+  {
+   "id": "refresh-or-rebuild",
+   "title": "First decide: refresh or rebuild",
+   "navLabel": "Refresh or rebuild",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most website redesign checklists for a small business start with colours and layouts. We think the better starting point is a question: does your site need a rebuild at all? One agency source makes the point that a refresh may be enough, while a full rebuild takes more time and budget. That is opinion from an agency blog, but it is a sensible question to ask before you spend anything."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A refresh means keeping the structure and address of your pages and improving the content, images, speed and design on top. A rebuild means new structure, often a new platform, and many more decisions. The checklist below works for both, but the rebuild carries more risk, mainly around lost search visibility and lost leads."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Write down, in two or three sentences, why you want to redesign. Good reasons are concrete: the site does not work on phones, people cannot find your contact details, you cannot edit it yourself, or it loads slowly. A vague reason such as 'it looks old' is worth a second look. Avoid setting a target like 'increase enquiries by 25%' just because a template checklist used it. That figure was an example in a US checklist, not a benchmark for your business."
+    },
+    {
+     "kind": "diagram",
+     "title": "The redesign in six stages",
+     "steps": [
+      "Decide refresh or rebuild",
+      "Record the current site",
+      "Inventory and plan pages",
+      "Build on a private address",
+      "Pre-launch checks and redirects",
+      "Watch after launch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "before-you-change-anything",
+   "title": "Before you change anything",
+   "navLabel": "Before you start",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The cheapest mistakes to avoid are the ones made before any design work begins. Do these four things first."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Record how the site performs today",
+       "text": "Note monthly visits, your top pages, form submissions, phone calls from the site, the number of indexed pages, backlinks and page speed. Without this you cannot tell later whether the new site is better or worse."
+      },
+      {
+       "title": "Inventory every page",
+       "text": "List every page and mark it keep, update, merge or delete. Many small sites carry old offers, duplicate service pages and thin pages nobody reads. A redesign is a good moment to tidy them, but decide deliberately."
+      },
+      {
+       "title": "Secure your accounts",
+       "text": "Keep a written record of login and ownership details for your domain, hosting, analytics, business email and social accounts. These should be in your company's name, not in a freelancer's or an old vendor's name."
+      },
+      {
+       "title": "Ask who owns the finished site",
+       "text": "Before signing with anyone, ask in writing who owns the design, the code and the content once the work is paid for, and whether you receive full access to everything at handover."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Account ownership is the item small businesses most often leave until a crisis. If your domain is registered under someone else's email, getting it back later can be slow and stressful. Sort it out now while everyone is cooperative."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether your site needs a refresh or a full rebuild? Talk it through with us on a free consultation call. It is a first conversation about your problem, with no cost and no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "content-and-design",
+   "title": "Content, structure and design decisions",
+   "navLabel": "Content and design",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "With the inventory done, you know what content survives. Now decide what a visitor should do on each important page. For most small businesses the answer is one of three things: call, send a message or fill a form. Make that action obvious on every page, and make sure it works on a phone, since many of your visitors will be using one."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Clear services pages",
+       "text": "One page per main service, written in the words your customers use, with a plain next step at the end."
+      },
+      {
+       "title": "Proof that is real",
+       "text": "Use only genuine reviews, photos and work samples that you have permission to show. Remove anything you cannot back up."
+      },
+      {
+       "title": "Easy contact",
+       "text": "Phone number, WhatsApp link, address and form visible without hunting. Test each of them on a real phone."
+      },
+      {
+       "title": "Editable by your team",
+       "text": "Decide who will update the site after launch and check they can do simple edits without calling a developer."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you are still choosing a platform, our posts comparing Next.js and WordPress, and Framer and Webflow, explain the trade-offs in plain terms."
+    }
+   ]
+  },
+  {
+   "id": "build-and-launch",
+   "title": "Building safely and launching without losing traffic",
+   "navLabel": "Build and launch",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Ask your developer to build the new site on a private address, so customers keep seeing the live site while work continues. This is also where the main search risk sits. If your new pages have different addresses from the old ones, anyone who clicked an old link or search result lands on an error page unless you have set up redirects."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The approach commonly recommended is to map every old address to the closest new page and use permanent server-side redirects (301 or 308). Redirect straight to the final page rather than through a chain of several hops. Keep the redirects in place for at least a year, according to Google's site move guidance as reported by several guides. Please verify this on Google's own site move documentation, since it is the authority here. One more point from the same sources: rankings can fluctuate during a move, so be wary of anyone who promises gains."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The new site is still blocked from search engines by a noindex tag or password left over from staging",
+      "Canonical tags on new pages point to the private staging address",
+      "Old addresses show a 404 error instead of redirecting",
+      "Redirects send visitors through two or three hops before the final page",
+      "The contact form, phone link or WhatsApp button does not work on a phone",
+      "Analytics is not recording visits on the new site"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The list above is what to check in the first hour after launch. Staging leftovers, wrong canonicals and missing tracking are common and quick to fix if caught early."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Speed deserves a check too. Google's Core Web Vitals call a page good when the largest content loads in 2.5 seconds or less (LCP), interaction responds in 200 milliseconds or less (INP) and layout shift is 0.1 or less (CLS), measured on real visits at the 75th percentile. Note that INP replaced the older FID metric in March 2024, so any report still citing FID is out of date. Confirm the current thresholds at web.dev before you set requirements for your developer."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Compare Next.js and WordPress for a business site",
+       "to": "/blogs/nextjs-vs-wordpress-for-business-website"
+      },
+      {
+       "text": "Compare Framer and Webflow",
+       "to": "/blogs/framer-vs-webflow-for-business-websites"
+      },
+      {
+       "text": "See our website and build services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forms-privacy-and-after-launch",
+   "title": "Lead forms, privacy and life after launch",
+   "navLabel": "Forms and after launch",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If your site collects names, phone numbers or emails, your form and privacy notice are part of the redesign. India's DPDP Rules were notified on 13 November 2025. Secondary sources say the core notice and consent duties apply from 13 May 2027, but we have not seen the official text, so please confirm dates and whether they apply to your business against the official gazette or MeitY, or with a lawyer. This is not legal advice."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In practice, per the sources, a privacy notice should be understandable on its own, say what personal data you collect and why, and explain how a person can exercise their rights. Consent should be free, specific, informed and unambiguous, and withdrawing it should be as easy as giving it. A sensible habit is to collect only what you need on a form and to write the purpose beside it in plain words."
+    },
+    {
+     "kind": "paragraph",
+     "text": "After launch, compare against the numbers you recorded at the start: visits, form submissions, calls, indexed pages and speed. Check weekly for the first month, look for pages that lost traffic and fix redirects first. Security also needs attention on a new site, and our website security checklist covers that."
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": "Common questions",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "How long should I keep old-page redirects?",
+       "a": "Guidance reported from Google says at least one year. Some guides say 180 days, which is shorter than that advice. Check Google's site move documentation for the current position."
+      },
+      {
+       "q": "Will a redesign hurt my search rankings?",
+       "a": "It can if addresses change without redirects or if staging settings go live. Google notes rankings may fluctuate during a move. Careful planning reduces the risk, but nobody can promise a result."
+      },
+      {
+       "q": "Do I need the Change of Address tool?",
+       "a": "That tool is for moving to a new domain. Sources disagree on its use for a redesign where addresses stay the same, so check Google's documentation for your case."
+      },
+      {
+       "q": "Who should own my domain and hosting accounts?",
+       "a": "Your business, registered with an email you control. Keep a record of all logins and confirm in writing what you receive at handover."
+      },
+      {
+       "q": "Does the DPDP law apply to my small business site?",
+       "a": "We cannot confirm that for you. If your site collects personal data through forms, read the official Rules text or ask a lawyer, and keep your notice and consent wording clear."
+      },
+      {
+       "q": "What is the first thing to do?",
+       "a": "Record your current traffic, top pages, leads and speed, then inventory your pages. Everything else depends on knowing where you stand."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you want a second pair of eyes on your plan, we are happy to look at it with you."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Security checks for your new site",
+       "to": "/blogs/website-security-checklist-for-small-business"
+      },
+      {
+       "text": "Websites we built for Kotech Infra",
+       "to": "/blogs/kotech-infra-website"
+      },
+      {
+       "text": "Our work",
+       "to": "/work"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See the range of website, automation and data work we take on, and how we scope it.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "10 December 2026",
+ "imageAlt": "A shop owner and a young employee sit at a table in a bright office going through printed page layouts and a handwritten checklist together."
+}
