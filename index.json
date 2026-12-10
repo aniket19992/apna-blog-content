@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "website-security-checklist-for-small-business",
+   "name": "Website security",
+   "title": "Website Security Checklist for Small Business",
+   "excerpt": "A plain website security checklist for small business owners: who holds your logins, backups, updates, monitoring and what Indian rules ask of you.",
+   "section": "Security",
+   "tags": [
+    "website security",
+    "small business",
+    "backups",
+    "CERT-In",
+    "DPDP"
+   ],
+   "date": "10 December 2026",
+   "imageAlt": "A woman business owner and a colleague review a printed checklist together at a desk in a small office in Pune.",
+   "minutes": 8,
+   "publishedAt": "2026-12-10T08:21:45+05:30"
+  },
+  {
    "slug": "whatsapp-chatbot-for-appointment-booking",
    "name": "WhatsApp booking bot",
    "title": "WhatsApp Chatbot for Appointment Booking",

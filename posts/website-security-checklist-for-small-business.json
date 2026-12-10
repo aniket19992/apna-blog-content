@@ -1,0 +1,269 @@
+{
+ "name": "Website security",
+ "title": "Website Security Checklist for Small Business",
+ "excerpt": "A plain website security checklist for small business owners: who holds your logins, backups, updates, monitoring and what Indian rules ask of you.",
+ "slug": "website-security-checklist-for-small-business",
+ "section": "Security",
+ "tags": [
+  "website security",
+  "small business",
+  "backups",
+  "CERT-In",
+  "DPDP"
+ ],
+ "sections": [
+  {
+   "id": "why-checklist",
+   "title": "Why a short checklist helps more than a long audit",
+   "navLabel": "Why a checklist",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most articles on this topic are written for developers. They talk about TLS versions, header policies and forty-point audits. If you run a clinic, a school, a factory or a services firm, that is not the list you need. You need a website security checklist for small business that you can run yourself in an afternoon, and that you can hand to your developer or agency and say, \"show me each of these.\""
+    },
+    {
+     "kind": "paragraph",
+     "text": "This post is built around ownership and recovery first, and technical settings second. That order matters. A site with a perfect certificate can still be lost because the domain is registered in a former employee's name, or because the only person who knew the hosting password has left."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We have kept it to things an owner can verify by asking questions or looking at a screen. We are not giving legal advice, and no checklist can guarantee that a site will never be attacked. The aim is to make an attack less likely, easier to notice and easier to recover from."
+    }
+   ]
+  },
+  {
+   "id": "own-your-access",
+   "title": "Start with who holds the keys",
+   "navLabel": "Ownership and access",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The most common gap is not a clever hacker. It is that nobody in the business can say who controls the domain, the hosting account and the website admin login. Settle this first, because every other item depends on it."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Domain registration",
+       "text": "The domain should be registered in the company's name, with a company email address you control as the contact. Check who the registrar account belongs to and that you can log in to it."
+      },
+      {
+       "title": "Hosting account",
+       "text": "The hosting or cloud account should be in the business's name and paid from the business. A developer can be added as a user, but the owner account stays with you."
+      },
+      {
+       "title": "Website admin logins",
+       "text": "Every person who edits the site should have their own login. Shared passwords make it impossible to know who did what or to remove one person safely."
+      },
+      {
+       "title": "Two-step login",
+       "text": "Turn on two-step verification for the registrar, hosting, website admin and the email account that receives password resets. The email account is the key to all the others."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Then ask a hard question: what happens to access when a freelancer or agency finishes? A common mistake is to leave their accounts active for years. When a vendor leaves, remove their logins, change shared passwords and confirm in writing that you hold every account."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "You do not know whose name the domain is registered in.",
+      "The developer holds the only hosting login and you cannot see the account.",
+      "Several people use one shared admin password.",
+      "Former staff or vendors can still log in.",
+      "Password reset emails go to a personal address of someone who has left."
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure where your website stands? Talk it through with us on a free consultation call. It is a first conversation about your problem, with no cost and no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "keep-site-healthy",
+   "title": "Keep the site itself in good shape",
+   "navLabel": "Site health",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Once access is sorted, look at the site. The OWASP Top 10:2025, a respected awareness list of web risks, puts broken access control first, security misconfiguration second and software supply chain failures third. In plain terms: people can reach things they should not, settings are left unsafe, and outdated or untrusted components get in. Use it to understand the risks, not as a tick list."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Update everything",
+       "text": "Keep the website platform, themes, plugins and server software up to date. If you use a language such as PHP, check the official support page for which versions still receive fixes rather than relying on a number from a blog."
+      },
+      {
+       "title": "Remove what you do not use",
+       "text": "Delete old plugins, unused admin accounts, test pages and forgotten subdomains. Every extra part is something that can be left unpatched."
+      },
+      {
+       "title": "Give people the least access they need",
+       "text": "An editor does not need administrator rights. Review the user list every few months and remove anyone who no longer needs access."
+      },
+      {
+       "title": "Use strong, unique passwords",
+       "text": "A password manager helps. Reusing a password from another service is a quiet way for an attacker to get in."
+      },
+      {
+       "title": "Check the certificate",
+       "text": "Make sure the HTTPS certificate covers both the www and non-www versions of your address, and that it renews on time. Switch on HSTS only once HTTPS works everywhere on the site."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "One point deserves care. An SSL certificate encrypts traffic between the visitor and your site. It does not stop malware, SQL injection or someone taking over an account. The padlock in the browser is necessary, but it is not proof that the site is safe."
+    }
+   ]
+  },
+  {
+   "id": "backups-monitoring",
+   "title": "Backups, monitoring and a recovery plan",
+   "navLabel": "Backups and recovery",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Prevention fails sometimes. What decides the damage is how fast you notice and how fast you can restore. Backups are the part owners most often assume someone else has handled."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ask your developer or host: how often is the site backed up, where are the copies stored, and when was a restore last tested? A backup that has never been restored is a hope, not a plan. Secondary summaries of the CERT-In guidance for MSMEs mention a regular backup schedule with encrypted copies kept offsite and offline. Check the wording in the official document before relying on that summary."
+    },
+    {
+     "kind": "diagram",
+     "title": "A simple recovery routine",
+     "steps": [
+      "Backups run on a schedule",
+      "Copies stored away from the server",
+      "Restore tested on a copy",
+      "Named person knows who to call",
+      "Site restored and logins changed"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Monitoring can be simple. Ask for alerts, or review the logs, for unexpected admin logins, repeated failed logins, new user accounts, unexpected file changes, suspicious redirects and server errors. Any of these deserves a question to your developer the same day."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If your business emails customers from your domain, also ask about SPF, DKIM and DMARC. These email settings make it harder for someone to send fake emails that appear to come from you."
+    }
+   ]
+  },
+  {
+   "id": "cta-mid",
+   "title": "Where to get a second pair of eyes",
+   "navLabel": "Getting help",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you read the list above and cannot answer half the questions, that is useful information. It means the site depends on one person's memory."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Compare Next.js and WordPress before choosing a platform",
+       "to": "/blogs/nextjs-vs-wordpress-for-business-website"
+      },
+      {
+       "text": "See what to do when a fake site copies your brand",
+       "to": "/blogs/how-to-take-down-a-fake-website-impersonating-your-brand"
+      },
+      {
+       "text": "Browse our services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-rules",
+   "title": "What Indian guidance and law say",
+   "navLabel": "Indian rules",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Two Indian sources are worth knowing. The first is CERT-In's \"15 Elemental Cyber Defense Controls\" for MSMEs, version 1.0 dated 1 September 2025. It asks for a named person in charge of security, periodic policy review, checks on vendors, a minimum continuity plan for critical applications and attention to security advisories. Read the full document yourself before quoting specific controls."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The guidance says MSMEs may conduct baseline audits through CERT-In empanelled auditors. Some articles describe yearly audits as mandatory. We would treat that as unsettled and read the official text, or ask your adviser, before assuming either way."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The second is the Digital Personal Data Protection Rules, notified in November 2025. As summarised by several sources, the core duties for businesses that handle personal data, including security safeguards and breach intimation, apply from 13 May 2027. Breach reporting is summarised as informing affected people and the Data Protection Board without delay, with a detailed report within 72 hours unless the Board allows longer. Dates and details can change, so check the gazette text or ask a lawyer about your own case."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For a website, the practical meaning is simple. If your site collects names, phone numbers or health or payment details through forms, you should know where that data goes, who can see it and how you would find out if it leaked."
+    }
+   ]
+  },
+  {
+   "id": "faq-next",
+   "title": "Common questions and next steps",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Is an SSL certificate enough to secure my website?",
+       "a": "No. It encrypts traffic between the visitor and your site, but it does not stop malware, injection attacks or a stolen admin password. Treat it as one item on the list."
+      },
+      {
+       "q": "How often should I check this list?",
+       "a": "Go through ownership and user accounts every few months, and again whenever a developer, agency or staff member leaves. Updates and backups should be on a routine your developer can describe to you."
+      },
+      {
+       "q": "Do I need a CERT-In audit?",
+       "a": "The official wording says MSMEs may conduct baseline audits through empanelled auditors. Some articles call it mandatory. Read the CERT-In document or ask an adviser about your situation."
+      },
+      {
+       "q": "What should I do first if I think my site is hacked?",
+       "a": "Change the passwords for hosting, the website admin and the email account tied to them, then contact your developer or host. Keep a note of what you saw and when. Restoring from a tested backup is often the quickest route."
+      },
+      {
+       "q": "What does a security check cost?",
+       "a": "It depends on the size of the site and who does the work. Ask providers for current rates and a clear scope before you agree."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you do only three things this week, do these: confirm that the domain, hosting and admin accounts are in your business's name, turn on two-step login, and ask for proof that a backup can be restored."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the websites and products we have built",
+       "to": "/work"
+      },
+      {
+       "text": "Read how we approached the Kotech Infra website",
+       "to": "/blogs/kotech-infra-website"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "We design, build and automate software, from websites to secure systems a team relies on. See what we offer.",
+     "linkText": "Explore our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "10 December 2026",
+ "imageAlt": "A woman business owner and a colleague review a printed checklist together at a desk in a small office in Pune."
+}
