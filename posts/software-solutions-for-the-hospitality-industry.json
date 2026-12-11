@@ -1,0 +1,264 @@
+{
+ "name": "Hospitality software",
+ "title": "Software Solutions for the Hospitality Industry",
+ "excerpt": "A plain guide for hotel and restaurant owners: which software you need, how to test a demo, and when to buy a product or commission a build.",
+ "slug": "software-solutions-for-the-hospitality-industry",
+ "section": "Product",
+ "tags": [
+  "hospitality",
+  "hotel software",
+  "PMS",
+  "channel manager",
+  "booking engine",
+  "buying guide"
+ ],
+ "sections": [
+  {
+   "id": "what-you-need",
+   "title": "What software a hotel actually needs",
+   "navLabel": "What you need",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most lists of software solutions for the hospitality industry are written to sell one product. They rank tools without telling you how to choose. This post does the opposite. It explains the main categories, how to match them to your property, and how to judge a demo before you pay."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hospitality software is not one thing. It is a small set of tools that do different jobs, and many owners buy the wrong one first because the names sound alike."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Property management system (PMS)",
+       "text": "Runs reservations, the front desk, housekeeping and billing. It is the daily working system for staff."
+      },
+      {
+       "title": "Channel manager",
+       "text": "Keeps your rates and room stock in sync across online travel agents, so you do not sell the same room twice."
+      },
+      {
+       "title": "Booking engine",
+       "text": "Lets guests book directly on your own website, so the booking does not have to pass through a third party."
+      },
+      {
+       "title": "Point of sale (POS)",
+       "text": "Handles orders and bills in your restaurant or cafe, and ideally posts charges to the guest's room bill."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Some products bundle several of these. Others do one job well and connect to the rest. Neither is automatically better. What matters is whether the pieces you use share data, so that nobody types the same booking twice."
+    }
+   ]
+  },
+  {
+   "id": "match-to-size",
+   "title": "Match the stack to your property",
+   "navLabel": "Match to size",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A common piece of advice, and one we agree with, is to start small. A property of around 10 rooms may do well with a channel manager and a booking engine first. A hotel of around 60 rooms with its own restaurant usually needs a full PMS, because front desk, housekeeping, billing and food charges all have to line up. Treat this as a starting point and not a rule. Your own way of working decides."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Before you look at any product, write down how a booking travels through your property today. Who takes it, where is it noted, who tells housekeeping, who prepares the bill, who follows up after checkout. The gaps in that list are the problems software should solve. If a feature does not remove a step you actually perform, it is not worth paying for."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be careful with the claim that cloud software suits every hotel. Sources disagree, with some favouring cloud for mid-sized properties and others favouring a custom build. The honest answer depends on your internet reliability, your budget, and how unusual your operations are."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure which of these tools your property needs, or whether a product or a custom build makes more sense? Talk it through with us on a free consultation call. There is no cost and no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "india-rules",
+   "title": "Indian rules your software should handle",
+   "navLabel": "Indian rules",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Software built abroad often fits Indian billing and compliance badly. Ask every vendor to show, not tell, how they handle the following. We are not giving tax or legal advice here, so confirm each point with your accountant and the official notification."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "GST on room billing",
+       "text": "Recent 2026 sources describe 5% without input tax credit up to Rs 7,500 a night and 18% with credit above that, decided on the price actually charged after discount and applied night by night. Check the current rule with your accountant and the official notification. The software should apply the right rate per night without manual edits."
+      },
+      {
+       "title": "Tax invoices",
+       "text": "Once GST applies, a tax invoice is needed. Room accommodation is commonly billed under SAC 996311. Ask to see a sample invoice from the system."
+      },
+      {
+       "title": "Food licensing",
+       "text": "Hotels and restaurants serving food need FSSAI registration or a licence. Thresholds are described differently by different sources, so check the current rules on the official FoSCoS portal."
+      },
+      {
+       "title": "Guest data",
+       "text": "The Digital Personal Data Protection Rules were notified in November 2025, and most substantive duties apply from 13 May 2027. Guest names, phone numbers and ID copies are personal data, so ask where the vendor stores them and how you can export or delete them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "test-a-demo",
+   "title": "How to test a demo before you pay",
+   "navLabel": "Test a demo",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A polished demo shows the best path. Your property lives on the awkward paths. Ask the vendor to run your real situations, and sit with the people who will use the system every day."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Bring five real cases",
+       "text": "Take a group booking, a late checkout, a room change, a discounted rate and a cancellation. Ask the vendor to do each live."
+      },
+      {
+       "title": "Produce a GST invoice",
+       "text": "Ask for a tax invoice with your property details on it and check the rate and the tax split with your accountant."
+      },
+      {
+       "title": "Break the internet",
+       "text": "Ask what happens if the connection drops. Cloud systems need internet. Small properties often keep a 4G hotspot or a second line as backup, and some systems offer offline check-in that syncs later."
+      },
+      {
+       "title": "Ask for an export",
+       "text": "Request a full export of your guest and booking data in a common format. If it is hard to get out, it will be hard to leave."
+      },
+      {
+       "title": "Let front desk staff try it",
+       "text": "The person who checks guests in at 11 pm decides whether the system works. Give them the trial, not the owner."
+      }
+     ]
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The vendor will not show a sample invoice or will only show screenshots",
+      "Pricing is vague and changes with each call",
+      "Every answer to a question about your process is 'we can customise that later'",
+      "Data export is described as 'available on request' with no detail",
+      "The only reviews or rankings come from the vendor's own blog"
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Automate repetitive business tasks",
+       "to": "/blogs/how-to-automate-repetitive-business-tasks"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cost-and-setup",
+   "title": "Cost, setup time and buy or build",
+   "navLabel": "Cost and setup",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Prices are hard to pin down. Published figures disagree, and most vendors do not publish prices at all. Cost usually depends on room count, the modules you switch on and the number of online travel agent connections. Ask for a written quote based on those three, and check the current rate before you decide. We will not quote an amount here because it would be out of date soon."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On setup time, ready-made products are often described as going live within a few days, while custom builds are described as taking several weeks. Treat both as typical figures, not promises. Your own data cleanup and staff training will often take longer than the installation."
+    },
+    {
+     "kind": "diagram",
+     "title": "Buy or build decision",
+     "steps": [
+      "List your daily workflow",
+      "Test two or three products",
+      "Note what they cannot do",
+      "Decide if the gap is worth a build",
+      "Start small and connect the rest"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Our advice is to buy a ready-made product for the standard jobs: rooms, rates, billing. Consider a custom piece only where your process is truly different, for example a link between your booking data and a reporting dashboard, or a WhatsApp flow for guest queries. We design, build and automate software, and the person who scopes the work is the person who builds it, so you talk to the one who will do it."
+    }
+   ]
+  },
+  {
+   "id": "questions-and-next-steps",
+   "title": "Questions owners ask and next steps",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Do I need a PMS if I only have ten rooms?",
+       "a": "Not always. A small property may begin with a channel manager and a booking engine and add a PMS when billing and housekeeping become hard to manage by hand."
+      },
+      {
+       "q": "Is cloud software always the right choice?",
+       "a": "No. Cloud tools need reliable internet, so plan a backup connection. Some properties with unusual needs prefer a custom build. Decide after testing with your own cases."
+      },
+      {
+       "q": "How do I compare vendor prices?",
+       "a": "Ask each vendor for a quote on the same basis: room count, modules and online agent connections. Then check the current rate, as published prices change and vary."
+      },
+      {
+       "q": "Can software handle GST for me?",
+       "a": "It can apply rates and produce invoices, but the rules change. Have your accountant confirm the rate logic against the official notification."
+      },
+      {
+       "q": "What should I do about guest data?",
+       "a": "Ask where it is stored, who can see it, and how you can export or delete it. The data protection rules begin to bite from May 2027, so it is better to ask now."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Software is only one part of running a hotel safely. Fake booking sites can take your guests too. We find and report fake hotel booking websites for hotels in Nainital, and the same care in choosing tools applies to protecting your name online."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the work we have done",
+       "to": "/work"
+      },
+      {
+       "text": "Hotel brand protection",
+       "to": "/hospitality"
+      },
+      {
+       "text": "How to build an internal tool for your team",
+       "to": "/blogs/how-to-build-an-internal-tool-for-your-team"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you have decided what you need and want to see how we build and automate software, start with our services.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "11 December 2026",
+ "imageAlt": "A hotel receptionist in a blue shirt welcomes a guest at a wooden front desk in a bright lobby in a hill-station hotel."
+}

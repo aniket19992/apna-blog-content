@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "software-solutions-for-the-hospitality-industry",
+   "name": "Hospitality software",
+   "title": "Software Solutions for the Hospitality Industry",
+   "excerpt": "A plain guide for hotel and restaurant owners: which software you need, how to test a demo, and when to buy a product or commission a build.",
+   "section": "Product",
+   "tags": [
+    "hospitality",
+    "hotel software",
+    "PMS",
+    "channel manager",
+    "booking engine",
+    "buying guide"
+   ],
+   "date": "11 December 2026",
+   "imageAlt": "A hotel receptionist in a blue shirt welcomes a guest at a wooden front desk in a bright lobby in a hill-station hotel.",
+   "minutes": 7,
+   "publishedAt": "2026-12-11T08:04:21+05:30"
+  },
+  {
    "slug": "website-redesign-checklist-for-small-business",
    "name": "Website redesign checklist",
    "title": "Website Redesign Checklist for Small Business",
