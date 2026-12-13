@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "workflow-automation-for-service-businesses",
+   "name": "Service workflow automation",
+   "title": "Workflow Automation for Service Businesses",
+   "excerpt": "A plain guide to workflow automation for service businesses: pick one workflow, count the monthly running cost, and decide who maintains it.",
+   "section": "Automation",
+   "tags": [
+    "workflow automation",
+    "service business",
+    "WhatsApp",
+    "Zapier",
+    "running costs"
+   ],
+   "date": "13 December 2026",
+   "imageAlt": "Two colleagues in a bright Pune office talk across a desk, one holding a paper file, while a wall planner and stacked folders sit behind them.",
+   "minutes": 8,
+   "publishedAt": "2026-12-13T08:17:58+05:30"
+  },
+  {
    "slug": "what-is-brand-protection-and-why-it-matters",
    "name": "Brand protection",
    "title": "What Is Brand Protection and Why It Matters",
