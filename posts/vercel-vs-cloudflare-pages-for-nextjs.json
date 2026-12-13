@@ -1,0 +1,273 @@
+{
+ "name": "Vercel vs Cloudflare Pages",
+ "title": "Vercel vs Cloudflare Pages for Next.js",
+ "excerpt": "Vercel vs Cloudflare Pages for Next.js, explained for business owners: what to check on cost, what to test, and how to choose without lock-in.",
+ "slug": "vercel-vs-cloudflare-pages-for-nextjs",
+ "section": "Web",
+ "tags": [
+  "Next.js",
+  "Vercel",
+  "Cloudflare",
+  "Hosting",
+  "Web"
+ ],
+ "sections": [
+  {
+   "id": "the-short-answer",
+   "title": "The short answer for a business owner",
+   "navLabel": "Short answer",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are comparing Vercel vs Cloudflare Pages for Next.js, you are probably trying to answer three plain questions. Which one will run my website reliably, what will it cost each month, and who looks after it when something breaks. This post answers those without assuming you write code."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Our short answer is this. Vercel is the more direct fit if your site uses the full range of Next.js features and you are happy to pay for a commercial plan. Cloudflare is worth a serious look if your site is mostly static pages, or if your developer is comfortable with Cloudflare's Workers platform. Neither is right for every business, and the choice depends on what your site actually does."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One point of confusion needs clearing first. Cloudflare has two products that people mix up: Pages and Workers. Many articles, including older ones, treat them as the same thing. They are not, and the difference matters for Next.js."
+    }
+   ]
+  },
+  {
+   "id": "pages-vs-workers",
+   "title": "Cloudflare Pages and Workers are not the same",
+   "navLabel": "Pages vs Workers",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Cloudflare Pages is Cloudflare's dedicated product for hosting static and Git-built sites. For Next.js, the older route was a tool called @cloudflare/next-on-pages. That tool is now deprecated and its repository is archived. Cloudflare points existing apps to a migration guide and new projects to vinext."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cloudflare's own Next.js guide for Workers now recommends vinext as the default way to run Next.js there. OpenNext is still documented for existing apps that cannot move yet. The OpenNext Cloudflare adapter runs Next.js on Workers using the Node.js runtime, and it supports all minor and patch versions of Next.js 16 and the latest minor of 15."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One caution before you choose vinext for a live company site: it is still in beta, and Cloudflare's guide says it is not yet a drop-in replacement for every application or production workload. Test compatibility on a copy of your site first. OpenNext is the more established route for existing apps."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Pages itself is still documented for one case: a static Next.js export. You pick the Next.js (Static HTML Export) preset and Pages rebuilds the site on each commit. If your site is a brochure, a portfolio or a blog with no server-side features, that is a simple and workable setup."
+    },
+    {
+     "kind": "paragraph",
+     "text": "You will find online arguments about whether Pages is being retired. We would not rely on forum debate. Read what Cloudflare's documentation says today, and ask your developer which path they would use for a new project."
+    },
+    {
+     "kind": "quote",
+     "text": "For a new Next.js site that needs server features on Cloudflare, the question is usually Workers, not Pages."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure which host fits your site? Book a free consultation call and we will talk through your site and your options, at no cost and with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "cost-and-licence",
+   "title": "What each one costs and what the licence allows",
+   "navLabel": "Cost and licence",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Prices and limits change, so treat everything below as a list of things to check on the vendor's own pricing page, not as a quote."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Vercel Hobby is not for business",
+       "text": "The free Hobby plan is meant for personal, non-commercial use. A company website should be on a paid plan. Confirm this in Vercel's current terms before you launch."
+      },
+      {
+       "title": "Vercel Pro is priced per seat",
+       "text": "Pro is billed per deploying seat, with a usage credit included and metered usage on top. Extra people who deploy add to the bill. Check the current seat price and what the credit covers."
+      },
+      {
+       "title": "Billing is in US dollars",
+       "text": "Metered usage on Vercel is billed in dollars, with VAT treatment to be checked. Ask your accountant how a dollar invoice from a foreign vendor is handled for your company, including GST questions."
+      },
+      {
+       "title": "Cloudflare allowances differ by product",
+       "text": "Static asset requests on Workers are described as free, and Pages Functions are priced like Workers. Check Cloudflare's pricing page for the current free allowance and paid rates before you plan around them."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Check with each vendor whether they bill in rupees and issue GST invoices, and ask about payment methods and hosting regions close to your Indian users. Put those answers in writing before you commit."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also be careful with free-tier limits quoted in blogs. Do not plan around any figure you read in a third-party article. Read the vendor's pricing page itself."
+    }
+   ]
+  },
+  {
+   "id": "cta-middle",
+   "title": "Choosing for your own site",
+   "navLabel": "Choosing",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The right host depends on what your site does: forms, logins, payments, a dashboard, or only pages that rarely change. Hosting is a small part of the total cost, but a wrong choice is annoying to undo."
+    }
+   ]
+  },
+  {
+   "id": "how-to-decide",
+   "title": "How to decide, step by step",
+   "navLabel": "How to decide",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "We recommend working through the choice in a fixed order. It stops you from picking a host first and then discovering your site needs something it handles badly."
+    },
+    {
+     "kind": "diagram",
+     "title": "Choosing a Next.js host",
+     "steps": [
+      "List what the site does",
+      "Static or server features",
+      "Check licence and pricing",
+      "Test on a staging copy",
+      "Decide who maintains it"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "List what the site does",
+       "text": "Write down every feature in plain words: contact forms, login, payments, search, a blog. This list decides everything after it."
+      },
+      {
+       "title": "Separate static from server features",
+       "text": "If everything can be built ahead of time as plain pages, a static export is enough and Cloudflare Pages is a simple fit. If pages must be built on request, you need a server runtime, which, between these two options, means Vercel or Cloudflare Workers."
+      },
+      {
+       "title": "Check licence and pricing on the vendor pages",
+       "text": "Read Vercel's terms and pricing, and Cloudflare's pricing, as they stand on the day you decide. Note the billing currency and ask your accountant about invoices."
+      },
+      {
+       "title": "Test on a staging copy",
+       "text": "Deploy a copy to your short list and click through every feature. Pay attention to images, forms, redirects and anything that runs on the server. For OpenNext on Cloudflare, check the official feature table in Cloudflare's documentation for what is supported today, and test those features on your own pages."
+      },
+      {
+       "title": "Decide who maintains it",
+       "text": "Name the person who will watch deployments, renew plans and fix failures after launch. A host is only as good as the person looking after it."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services for building and deploying web projects",
+       "to": "/services"
+      },
+      {
+       "text": "Next.js vs WordPress for a business website",
+       "to": "/blogs/nextjs-vs-wordpress-for-business-website"
+      },
+      {
+       "text": "How to reduce web app loading time",
+       "to": "/blogs/how-to-reduce-web-app-loading-time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moving-later",
+   "title": "Lock-in, maintenance and moving later",
+   "navLabel": "Moving later",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Next.js is open source, so you are not trapped on one host. Still, moving is not free. Things that differ between platforms include how redirects and headers are handled, how static files are served relative to server code, and how server functions are limited. The _headers and _redirects files work on both Pages and Workers, but routing behaviour differs, so check Cloudflare's migration guide before any move."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Your site uses features that only work on one platform and nobody has written down which ones.",
+      "The hosting account is in a developer's personal name, not your company's.",
+      "Nobody knows when the paid plan renews or who receives the invoice.",
+      "You chose the host because a blog said it was cheapest, without testing your own pages.",
+      "Your developer cannot explain how to deploy a change or roll one back."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Our advice is to keep the hosting account and domain in your company's name, keep the code in a repository you own, and keep a short written note on how the site is deployed. With those three in place, switching hosts later is a planned task, not an emergency."
+    },
+    {
+     "kind": "paragraph",
+     "text": "When we scope a web project, we treat deployment as part of the build, not an afterthought. The person who scopes the work is the person who builds it, so the hosting decision stays with someone who knows the code."
+    }
+   ]
+  },
+  {
+   "id": "faq-and-next-steps",
+   "title": "Common questions and where to go next",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Can I use Vercel's free plan for my company website?",
+       "a": "The Hobby plan is meant for personal, non-commercial use, so a business site should be on a paid plan. Check Vercel's current terms and pricing page to be sure."
+      },
+      {
+       "q": "Is Cloudflare Pages good for Next.js?",
+       "a": "It works for a static export of Next.js. For server features, Cloudflare's documentation now points new projects to Workers, using vinext, with OpenNext documented for existing apps. Note that vinext is in beta, so test compatibility first; OpenNext is the more established route for existing apps."
+      },
+      {
+       "q": "Is the old next-on-pages tool still safe to use?",
+       "a": "It is deprecated and its repository is archived. Existing apps should follow Cloudflare's migration guide, and new projects should use the route Cloudflare recommends."
+      },
+      {
+       "q": "Which is cheaper?",
+       "a": "It depends on traffic, features and team size. Vercel Pro is priced per deploying seat plus usage, and Cloudflare has its own allowances and rates. Check both pricing pages for current numbers."
+      },
+      {
+       "q": "Will we be billed in rupees?",
+       "a": "Ask each vendor directly whether they bill in rupees and issue GST invoices, and ask your accountant how foreign invoices and GST apply to your company."
+      },
+      {
+       "q": "Can we move hosts later?",
+       "a": "Yes, since Next.js is open source, but expect some work on routing, redirects and server functions. Keep the code and accounts in your company's name to make it easier."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the web projects we have built",
+       "to": "/work"
+      },
+      {
+       "text": "Website security checklist for small business",
+       "to": "/blogs/website-security-checklist-for-small-business"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you want help building or deploying a Next.js site, see the full list of what we do.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "13 December 2026",
+ "imageAlt": "Three people sit around a table in a bright office, discussing with a notepad and pen in front of them."
+}

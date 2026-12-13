@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "vercel-vs-cloudflare-pages-for-nextjs",
+   "name": "Vercel vs Cloudflare Pages",
+   "title": "Vercel vs Cloudflare Pages for Next.js",
+   "excerpt": "Vercel vs Cloudflare Pages for Next.js, explained for business owners: what to check on cost, what to test, and how to choose without lock-in.",
+   "section": "Web",
+   "tags": [
+    "Next.js",
+    "Vercel",
+    "Cloudflare",
+    "Hosting",
+    "Web"
+   ],
+   "date": "13 December 2026",
+   "imageAlt": "Three people sit around a table in a bright office, discussing with a notepad and pen in front of them.",
+   "minutes": 8,
+   "publishedAt": "2026-12-13T17:18:13+05:30"
+  },
+  {
    "slug": "workflow-automation-for-service-businesses",
    "name": "Service workflow automation",
    "title": "Workflow Automation for Service Businesses",
