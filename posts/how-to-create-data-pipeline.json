@@ -1,0 +1,267 @@
+{
+ "name": "Data pipeline",
+ "title": "How to Create a Data Pipeline: A Plain Guide",
+ "excerpt": "A plain guide for business owners on how to create a data pipeline: goals, sources, tools, cleaning, loading, monitoring and data protection checks.",
+ "slug": "how-to-create-data-pipeline",
+ "section": "Data",
+ "tags": [
+  "data pipeline",
+  "data engineering",
+  "ETL",
+  "ELT",
+  "DPDP",
+  "business reporting"
+ ],
+ "sections": [
+  {
+   "id": "what-a-pipeline-is",
+   "title": "What a data pipeline is, in plain terms",
+   "navLabel": "What it is",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you want to know how to create a data pipeline, start with the plain meaning. A data pipeline is an automated flow of data from one system to another. Your billing software, your CRM, your website forms and your spreadsheets each hold a piece of the picture. A pipeline moves that data to one place, on a schedule, without someone copying and pasting every week."
+    },
+    {
+     "kind": "paragraph",
+     "text": "You will hear the word ETL often. It stands for extract, transform, load, and it is one type of pipeline. A pipeline does not have to change the data at all. Sometimes it only copies records from A to B. That is still a pipeline."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This guide is written for owners and operators, not engineers. It explains the stages, the decisions that are yours to make, and what to ask anyone you hire. Most online guides are written by tool vendors for data engineers, so they skip the business questions that decide whether a pipeline is worth building."
+    }
+   ]
+  },
+  {
+   "id": "before-you-build",
+   "title": "Decide what the pipeline is for",
+   "navLabel": "Start with goals",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The first step has nothing to do with software. Write down who will use the data and what decision it should help them make. A sales head who wants a weekly view of leads against closed deals needs a very different pipeline from a finance team that wants daily payment reconciliation."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Then list the sources. For each one, note where the data lives, who owns it, how often it changes and how you can get it out: an export, an API, a database connection or only a manual download. A source with no reliable way out is a problem to know about on day one, not in week six."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Several people keep their own spreadsheets of the same numbers and the totals never match.",
+      "Someone spends hours every week copying data between tools before a report can go out.",
+      "Reports are always a few days old by the time leadership sees them.",
+      "Nobody can say which figure is the correct one when two reports disagree.",
+      "You want a dashboard but the data behind it lives in four places."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If two or three of these sound familiar, a pipeline is likely worth considering. If your data lives in one system and that system already reports well, you may not need one yet."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure what your first pipeline should connect, or whether you need one at all? Talk it through with us on a free consultation call, with no cost and no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "build-steps",
+   "title": "The steps to create a data pipeline",
+   "navLabel": "Build steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The build sequence is similar across most guides: define goals and users, identify sources, design the processing and the destination, choose tools, bring data in, clean and transform it, load it, and then monitor it. Here is what each stage means for a non-technical owner."
+    },
+    {
+     "kind": "diagram",
+     "title": "From source to report",
+     "steps": [
+      "Define goals and users",
+      "List and test sources",
+      "Choose destination and tools",
+      "Ingest and clean",
+      "Load to destination",
+      "Monitor and fix"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Define goals and users",
+       "text": "Write the three to five questions the data must answer. Keep the first version small. A pipeline that answers one question reliably is better than one that tries to cover the whole business."
+      },
+      {
+       "title": "Identify and test sources",
+       "text": "Confirm that you can actually extract data from each source and note the format. Check who holds the login and what happens when a password or access key changes."
+      },
+      {
+       "title": "Design the destination",
+       "text": "Decide where the data will land. For a small business this may be a simple database or a cloud data warehouse, and your reporting tool, such as Power BI, reads from it."
+      },
+      {
+       "title": "Ingest the data",
+       "text": "Bring the data in on a schedule. Where possible, copy only what changed since the last run, using a saved marker such as the last update time, instead of reloading everything each time."
+      },
+      {
+       "title": "Clean and transform",
+       "text": "Remove duplicates, handle missing values, fix formats such as dates and phone numbers, and apply your business rules, for example what counts as a closed deal."
+      },
+      {
+       "title": "Load and monitor",
+       "text": "Write the cleaned data to the destination, then set up alerts for failed runs, empty loads and sudden changes in volume. A pipeline nobody watches will quietly break."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta-and-tools",
+   "title": "Choosing tools without getting lost",
+   "navLabel": "Choosing tools",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Tool lists are mostly vendor preferences, so treat them with some care. Broadly, you have three routes. You can write custom code, which gives full control but needs someone to maintain it. You can use managed connectors such as Fivetran, Airbyte or Hevo Data, which move data from common apps without much code. Or you can use an orchestration tool such as Apache Airflow, Prefect or Dagster to schedule and run tasks you define yourself."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Managed connectors are usually priced by usage or by some billing unit, so the cost depends on how much data you move. Check each vendor's current pricing page before you decide. For the orchestration tools, check the official project site for how actively each is maintained."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Managed connectors",
+       "text": "Quicker to start for common sources. Cost grows with usage, and unusual sources may not be supported."
+      },
+      {
+       "title": "Orchestration tools",
+       "text": "Flexible for custom logic. Someone has to run, update and fix them."
+      },
+      {
+       "title": "Custom scripts",
+       "text": "Fine for one or two simple flows. They become hard to manage as the number of flows grows."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etl-or-elt",
+   "title": "ETL or ELT: a choice that is still debated",
+   "navLabel": "ETL or ELT",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "ETL transforms data before loading it. ELT loads the raw data first and transforms it inside the destination. Many vendor posts say ELT is now the default. Others argue for a mix of both, and some say ETL is still needed where data must be filtered or masked before it lands anywhere. Treat this as an open question, not a settled rule."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For an owner, the practical test is simple. If the raw data contains things you should not store widely, such as personal details, transform or mask it before loading. If the data is low risk and your team wants flexibility to reshape it later, loading raw and transforming afterwards can be easier to change."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Compare two dashboard tools before choosing one",
+       "to": "/blogs/power-bi-vs-tableau-for-small-business"
+      },
+      {
+       "text": "See how we connect CRM data to the rest of your business",
+       "to": "/blogs/salesforce-integration-for-small-business"
+      },
+      {
+       "text": "Browse our services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data-protection",
+   "title": "Data protection checks before you go live",
+   "navLabel": "Data protection",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If your pipeline carries personal data about customers or staff, India's data protection rules matter to its design. The Government notified the Digital Personal Data Protection Rules, 2025, which give effect to the DPDP Act, 2023. Most obligations are reported to apply from 13 May 2027, but dates and details can change, so check the official text and the e-Gazette, and ask a qualified lawyer how they apply to your business."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There are design points worth raising with whoever builds your pipeline. Move only the personal fields you actually need. Keep a record of where each personal field travels. Plan for erasure, because personal data generally should not be kept once its purpose is served or consent is withdrawn, unless a law requires otherwise, and copies in a warehouse or backup count too. Retention rules and erasure rules need to be read together, so confirm the exact requirements against the Rules rather than a summary."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If an outside vendor or tool processes the data, responsibility for compliance stays with your business, and contracts with processors should include security provisions. Penalties under the Act are set as maximums, with the highest tied to failing to keep reasonable security safeguards. Separately, CERT-In directions cover incident reporting and log retention, so check them at cert-in.org.in. This is general information, not legal advice."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Do I need a data engineer to create a data pipeline?",
+       "a": "For one or two simple flows between common tools, a managed connector may be enough with some technical help. For many sources, messy data or personal data, someone with data engineering skills should design it, whether in your team or hired."
+      },
+      {
+       "q": "How long does it take to build a pipeline?",
+       "a": "It depends on the number of sources, how clean the data is and how complex your business rules are. A small first version with one or two sources is far quicker than a full rollout. Ask any vendor to break the estimate down by stage."
+      },
+      {
+       "q": "What does a data pipeline cost?",
+       "a": "It depends on the tools, the data volume and the amount of custom work. Managed connectors are usually priced by usage, so check each vendor's current pricing page. Ask for a written scope before agreeing to a price."
+      },
+      {
+       "q": "What is the difference between ETL and ELT?",
+       "a": "ETL transforms data before it is loaded into the destination. ELT loads raw data first and transforms it inside the destination. Which is better depends on your data, your risk and your team."
+      },
+      {
+       "q": "How do I keep a pipeline from breaking quietly?",
+       "a": "Set alerts for failed runs, empty loads and unusual changes in volume, and name one person who checks them. Also record who holds the access keys for each source."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "next-steps",
+   "title": "Where to go from here",
+   "navLabel": "Next steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Start small. Pick one question the business needs answered, connect the two or three sources behind it, clean the data, and put the result in front of the people who will use it. Once that works and someone is watching it, add the next source."
+    },
+    {
+     "kind": "paragraph",
+     "text": "When you talk to a vendor, ask who scopes the work, who maintains it afterwards, where the data will be stored, and how personal data is handled and erased. Clear answers to those four questions tell you more than a tool list does."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the kinds of projects we have delivered",
+       "to": "/work"
+      },
+      {
+       "text": "Set up reliable releases with a CI/CD pipeline",
+       "to": "/blogs/ci-cd-pipeline-setup-for-small-teams"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "We build and automate software, including data and reporting work such as Power BI and integrations. See how we work with teams like yours.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "14 December 2026",
+ "imageAlt": "Three people from a small office team are reviewing printed sheets and a hand-drawn diagram on a whiteboard in a bright Pune office."
+}

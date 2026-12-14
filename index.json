@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-to-create-data-pipeline",
+   "name": "Data pipeline",
+   "title": "How to Create a Data Pipeline: A Plain Guide",
+   "excerpt": "A plain guide for business owners on how to create a data pipeline: goals, sources, tools, cleaning, loading, monitoring and data protection checks.",
+   "section": "Data",
+   "tags": [
+    "data pipeline",
+    "data engineering",
+    "ETL",
+    "ELT",
+    "DPDP",
+    "business reporting"
+   ],
+   "date": "14 December 2026",
+   "imageAlt": "Three people from a small office team are reviewing printed sheets and a hand-drawn diagram on a whiteboard in a bright Pune office.",
+   "minutes": 8,
+   "publishedAt": "2026-12-14T17:05:52+05:30"
+  },
+  {
    "slug": "vercel-vs-cloudflare-pages-for-nextjs",
    "name": "Vercel vs Cloudflare Pages",
    "title": "Vercel vs Cloudflare Pages for Next.js",
