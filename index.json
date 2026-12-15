@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "workflow-automation-vs-process-automation",
+   "name": "Workflow vs process automation",
+   "title": "Workflow vs Process Automation: Which to Pick",
+   "excerpt": "Workflow automation vs process automation: what each term means, where sources disagree, and how a small business can choose where to start.",
+   "section": "Automation",
+   "tags": [
+    "workflow automation",
+    "process automation",
+    "business automation",
+    "RPA",
+    "small business"
+   ],
+   "date": "15 December 2026",
+   "imageAlt": "Two people in an office in Pune stand by a whiteboard, discussing a hand-drawn diagram of boxes and arrows.",
+   "minutes": 7,
+   "publishedAt": "2026-12-15T08:13:25+05:30"
+  },
+  {
    "slug": "how-to-create-data-pipeline",
    "name": "Data pipeline",
    "title": "How to Create a Data Pipeline: A Plain Guide",

@@ -1,0 +1,254 @@
+{
+ "name": "Workflow vs process automation",
+ "title": "Workflow vs Process Automation: Which to Pick",
+ "excerpt": "Workflow automation vs process automation: what each term means, where sources disagree, and how a small business can choose where to start.",
+ "slug": "workflow-automation-vs-process-automation",
+ "section": "Automation",
+ "tags": [
+  "workflow automation",
+  "process automation",
+  "business automation",
+  "RPA",
+  "small business"
+ ],
+ "sections": [
+  {
+   "id": "short-answer",
+   "title": "The short answer",
+   "navLabel": "Short answer",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are comparing workflow automation vs process automation, the honest answer is that there is no single agreed line between them. Different vendors and consultancies draw the line in different places, and some say the two terms mean the same thing. So before you read any comparison, including this one, it helps to know which definition the writer is using."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In this post we use a simple working split. Workflow automation moves work between people and systems according to rules: a form is submitted, a manager is asked to approve, a message goes out. Process automation looks at a whole business process from start to finish, often across several systems and teams, and automates as much of the work itself as makes sense."
+    },
+    {
+     "kind": "paragraph",
+     "text": "That split is ours, chosen because it is useful for a business owner. It is not an industry standard, and you will find sources that reverse it. What matters for you is not the label. It is whether the thing you want to fix is a handoff problem or a whole-journey problem."
+    }
+   ]
+  },
+  {
+   "id": "where-sources-disagree",
+   "title": "Why the definitions keep changing",
+   "navLabel": "Definitions",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most pages that rank for this topic are written by software vendors, and their definitions tend to suit their own product. That is not dishonest, but it explains the confusion. A tool that routes approvals will describe workflow automation as the main thing. A tool that connects many systems will describe process automation as the bigger idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The published views really do differ. One source says workflow automation improves how work flows, while process automation automates the work itself. Another says workflow moves work between people, while process automation completes tasks across systems. A third says workflow handles individual rule-based tasks, while process automation covers end-to-end work across teams. A fourth says the terms are identical, different or slightly different depending on who you ask."
+    },
+    {
+     "kind": "paragraph",
+     "text": "IBM describes business process automation as using software to automate complex and repetitive processes, connecting multiple enterprise IT systems. The word enterprise matters. It suggests a larger organisation, and a small firm should not read it as a sign that it needs a big programme. Check the IBM page directly for its current wording before you rely on it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is also a wider field above both, called business process management. It covers designing, modelling, running, monitoring and improving processes. Workflow automation and robotic process automation, usually shortened to RPA, are tools inside that field."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether your problem is a workflow or a whole process? Book a free consultation call and we will talk through it with you, with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "side-by-side",
+   "title": "The two compared in practice",
+   "navLabel": "Side by side",
+   "blocks": [
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Workflow automation: scope",
+       "text": "One task or a short chain of steps, such as routing a leave request or sending a follow-up after a form is filled."
+      },
+      {
+       "title": "Workflow automation: who is involved",
+       "text": "Usually people and systems handing work to each other. Humans often stay in the loop to approve or decide."
+      },
+      {
+       "title": "Process automation: scope",
+       "text": "A full process from trigger to outcome, such as order to delivery to invoice, often touching several systems."
+      },
+      {
+       "title": "Process automation: effort",
+       "text": "More mapping, more integration work and more people to agree with. The result can be larger, but so is the commitment."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Microsoft describes workflow automation tools as software, often drag-and-drop or no-code, that route tasks or data between people and systems using rules and triggers. That matches the first column above. Treat it as a description of the category from a vendor, not a neutral ruling."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A useful test is to ask what breaks today. If work sits in someone's inbox waiting for a nudge, you have a workflow problem. If the same customer details are typed into three systems and the numbers never match, you have a process problem, because the issue spans the whole journey."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In real projects the two overlap. A process automation effort is usually built from many small workflows. That is why we would not ask a client to choose one label. We would ask which step hurts most and start there."
+    }
+   ]
+  },
+  {
+   "id": "rpa-and-legacy",
+   "title": "Where RPA fits",
+   "navLabel": "RPA",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "RPA deserves a mention because it is often bundled into the process automation conversation. RPA software imitates human clicks in existing applications, which can help when an older system has no way to connect to anything else."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The trade-off is upkeep. Bots that depend on screen layouts can break when an interface changes, so they need ongoing maintenance. If a system offers a proper integration, that is usually the steadier route. If it does not, RPA may be the practical option, but plan for someone to look after it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be careful with bold claims about RPA dying or about exact savings percentages. We have not seen figures we can trace to a primary source, so we leave them out. Judge any tool on your own process and on what its vendor currently charges."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Workflow automation for service businesses",
+       "to": "/blogs/workflow-automation-for-service-businesses"
+      },
+      {
+       "text": "How to automate repetitive tasks",
+       "to": "/blogs/how-to-automate-repetitive-business-tasks"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how-to-choose",
+   "title": "How a small team should choose",
+   "navLabel": "How to choose",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Whatever you call it, the sequence of work is similar. Map first, automate second. A common mistake is buying a tool before anyone has written down how the work actually happens, which just speeds up a messy process."
+    },
+    {
+     "kind": "diagram",
+     "title": "A sensible order of work",
+     "steps": [
+      "Write down the current steps",
+      "Mark delays and repeated typing",
+      "Pick one painful step",
+      "Automate it and keep a human check",
+      "Review after a few weeks"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Map the real process",
+       "text": "Sit with the people who do the work and note each step, who does it and which system holds the data. A simple flowchart is enough. BPMN is the standard notation if you want a formal one, but you do not need it to begin."
+      },
+      {
+       "title": "Choose one step, not the whole chain",
+       "text": "Pick the step that costs the most time or causes the most errors. Smaller wins are easier to trust and easier to fix."
+      },
+      {
+       "title": "Decide where a person stays",
+       "text": "Keep human review for decisions that carry risk, such as refunds, approvals or anything customer-facing that could go wrong."
+      },
+      {
+       "title": "Name an owner",
+       "text": "Someone must look after the automation after it goes live. Rules change, forms change and tools change."
+      }
+     ]
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Work waits for someone to remember to pass it on",
+      "The same data is typed into more than one system",
+      "Reports differ depending on who prepared them",
+      "Only one person knows how a task is done",
+      "Customers ask for status updates because nobody can see where things are"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If two or three of these sound familiar, you have a good candidate for automation. Costs depend on the number of steps, the systems involved and the tool plan you pick, so check each vendor's pricing page for current rates rather than trusting an old article."
+    }
+   ]
+  },
+  {
+   "id": "faq-and-next",
+   "title": "Common questions and next steps",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Are workflow automation and process automation the same?",
+       "a": "Not always. Some sources treat them as the same, others draw a line between task routing and end-to-end work. Ask any vendor how they define each term."
+      },
+      {
+       "q": "Which should a small business start with?",
+       "a": "Usually one workflow: a single step that wastes time, such as approvals or follow-ups. A larger process effort can come later once that works."
+      },
+      {
+       "q": "Do we need to map the process first?",
+       "a": "Yes, we recommend it. Even a rough written list of steps shows what is worth automating and what should be fixed before any software is added."
+      },
+      {
+       "q": "Is RPA the same as process automation?",
+       "a": "No. RPA is one tool that copies human clicks in existing software. It can help with older systems but needs maintenance when screens change."
+      },
+      {
+       "q": "How much will it cost?",
+       "a": "It depends on the number of steps, the systems involved and the tool plan. Check the current pricing of any tool you consider."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "What business automation costs",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      },
+      {
+       "text": "n8n and Zapier compared",
+       "to": "/blogs/n8n-vs-zapier-for-business-automation"
+      },
+      {
+       "text": "Examples of our work",
+       "to": "/work"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "We design, build and automate software, and the person who scopes your work is the person who builds it. See the services we offer.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "15 December 2026",
+ "imageAlt": "Two people in an office in Pune stand by a whiteboard, discussing a hand-drawn diagram of boxes and arrows."
+}
