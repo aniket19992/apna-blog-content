@@ -1,0 +1,240 @@
+{
+ "name": "Web app process",
+ "title": "Custom Web Application Development Process",
+ "excerpt": "A plain walkthrough of the custom web application development process: the stages, what you decide at each one, and how to judge a vendor's plan.",
+ "slug": "custom-web-application-development-process",
+ "section": "Web",
+ "tags": [
+  "custom web application",
+  "development process",
+  "software planning",
+  "web app",
+  "project management"
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "title": "The process in one view",
+   "navLabel": "Overview",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are about to commission software, the custom web application development process can look like a black box. You hand over an idea, wait, and something arrives. It does not need to work like that. The work follows a fairly steady order, and at every stage there is something you decide or supply. Owners who know this tend to get better software and fewer surprises."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Guides from Atlassian and Microsoft describe the same core stages: planning or analysis, design, development, testing, deployment and maintenance. The labels differ from guide to guide. You will see six stages, seven, eight or even ten. That is a framing, not a rule. What matters is the sequence, and that nobody skips a stage quietly."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be a little careful with articles on this topic. Most are written by companies that sell development, and their timelines and uplift figures are not neutral. We have left such numbers out. This post is about the order of work and your part in it."
+    },
+    {
+     "kind": "diagram",
+     "title": "The usual order of work",
+     "steps": [
+      "Discovery and requirements",
+      "Design and prototype",
+      "Development",
+      "Testing and staging",
+      "Launch",
+      "Maintenance and changes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "before-code",
+   "title": "Before any code is written",
+   "navLabel": "Before coding",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The first stage is discovery. The vendor asks who will use the app, what they do today, where it hurts, and what a good outcome looks like. A common mistake is to arrive with a feature list instead of a problem. A list of screens tells a developer what to build. A problem tells them what is worth building."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The output of discovery is usually a written requirements document, often called a Software Requirement Specification. It says what the app must do, for whom, and what is out of scope for now. Testing later is checked against this document, so vague wording here becomes arguments later. We recommend you read it line by line and ask what each sentence means in practice."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Describe the problem",
+       "text": "Write down the task that is slow, error-prone or impossible today, and who does it."
+      },
+      {
+       "title": "Name the users",
+       "text": "List each type of user, such as customer, staff member and admin, and what each needs to do."
+      },
+      {
+       "title": "Separate must-have from later",
+       "text": "Pick the smallest set of features that makes the app useful on day one. Park the rest."
+      },
+      {
+       "title": "Sign off the requirements",
+       "text": "Approve the written document before design starts, so changes after this point are visible and priced."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "This is also where you should ask how the work will be run. One guide says Agile suits fast-moving teams, while Waterfall and similar models suit regulated work with a fixed scope. Treat that as a rule of thumb. If you choose an Agile style, ask how long each working cycle is. Sprint length is agreed per project, and you should not accept a number just because a vendor says it is standard."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure what your first stage should look like? Talk it through with us on a free consultation call, with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "design-and-build",
+   "title": "Design and build",
+   "navLabel": "Design and build",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Design comes in two parts. First is the structure: how screens connect, what data is stored and how the pieces talk to each other. Second is the look and feel. Ask to see clickable prototypes before development begins. Changing a drawing costs very little. Changing finished code costs much more."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Development is the longest stage. A good vendor shows you working software at regular points instead of disappearing for months. You do not need to understand the code. You need to open the build, try a real task, and say what feels wrong. Your feedback in this stage is worth more than any status report."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Regular demos",
+       "text": "Working software you can click through, shown at agreed intervals rather than one big reveal at the end."
+      },
+      {
+       "title": "A named decision maker on your side",
+       "text": "One person who can answer questions in a day or two. Slow answers are a common reason projects drift."
+      },
+      {
+       "title": "Real content and data",
+       "text": "Sample records, logos, price lists and text from your business. Placeholder content hides problems."
+      },
+      {
+       "title": "A change process",
+       "text": "A simple rule for how new requests are estimated and approved, so scope does not grow unnoticed."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Accessibility is worth raising here as good practice, such as readable contrast and keyboard use. We have not confirmed that a specific standard is mandatory for a private business app, so ask your adviser if you have an obligation."
+    }
+   ]
+  },
+  {
+   "id": "testing-and-launch",
+   "title": "Testing, data protection and launch",
+   "navLabel": "Testing and launch",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Testing checks that the app works, is secure and performs acceptably, and that it matches the requirements agreed at the start. It should happen throughout development, not only at the end. Before launch, a good team puts a final version on a staging site, a private copy of the live setup, so you can test with realistic data before real users arrive."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Plan for data protection at this point, or better, during design. If your app stores personal data of customers or staff in India, the Digital Personal Data Protection Rules may apply. The government's press release says the Rules were notified in November 2025 and give full effect to the DPDP Act, 2023. Sources indicate most obligations apply from 13 May 2027, but please check the official text for what applies to your app. Whether the Rules cover your business depends on how you use data, so speak to a qualified lawyer. This is general information, not legal advice."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The vendor cannot say where user data will be stored or who can see it.",
+      "There is no staging version to test before going live.",
+      "Testing is described as something done in the last week.",
+      "Nobody has agreed who approves the launch.",
+      "There is no plan for backups or for what happens if something goes wrong on launch day."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Launch itself should be a planned event with a checklist, not a surprise. Decide in advance who tests the live app first, and who you call if something breaks."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Check how long a web app usually takes",
+       "to": "/blogs/how-long-does-it-take-to-build-a-web-app"
+      },
+      {
+       "text": "Start smaller with an MVP",
+       "to": "/blogs/mvp-development-for-early-stage-startups"
+      },
+      {
+       "text": "See our services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after-launch",
+   "title": "After launch and how to choose a vendor",
+   "navLabel": "After launch",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Maintenance begins right after deployment, as Microsoft's guide also notes. Software needs updates, fixes, hosting and monitoring, and real users will ask for changes you did not think of. Ask before you sign how post-launch work is priced: a monthly retainer, hourly work, or a fixed fee for each change. Also ask who owns the source code and who holds the hosting and domain accounts. You should be able to move your app if you ever change vendor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On cost and timing, we cannot give you reliable figures that fit every app, and we are wary of anyone who does without hearing your requirements. Both depend on scope, the number of user types, integrations and how much needs to be designed from scratch. Ask for a written plan with stages, deliverables and an estimate for each, and compare plans rather than headline prices."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "How many stages are there in custom web application development?",
+       "a": "Guides list six to ten, depending on how they group the work. The core sequence is planning, design, development, testing, deployment and maintenance. Focus on the order and on what you approve at each step."
+      },
+      {
+       "q": "What do I need to provide as the business owner?",
+       "a": "A clear description of the problem, a person who can make decisions quickly, real content and data, and timely feedback on demos. Your input in the early stages shapes everything after."
+      },
+      {
+       "q": "How much does a custom web application cost?",
+       "a": "It depends on scope, user types, integrations and design effort. Ask vendors for a written plan with an estimate per stage, and check the current rates when you compare them."
+      },
+      {
+       "q": "Do I need to worry about data protection laws?",
+       "a": "If the app stores personal data of people in India, the DPDP Rules may apply. Check the official text and speak to a qualified lawyer about your case."
+      },
+      {
+       "q": "Who owns the code after the project?",
+       "a": "That is set by your contract, so agree it in writing before work starts. Also confirm who controls hosting and domain accounts."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our work",
+       "to": "/work"
+      },
+      {
+       "text": "Planning a custom app for a young company",
+       "to": "/blogs/custom-web-application-development-for-startups"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See the kinds of software we design, build and automate, and how the person who scopes the work is the person who builds it.",
+     "linkText": "Explore our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "15 December 2026",
+ "imageAlt": "A small team of Indian office workers gathers around a table and a whiteboard in a bright Pune office, discussing a plan together."
+}

@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "custom-web-application-development-process",
+   "name": "Web app process",
+   "title": "Custom Web Application Development Process",
+   "excerpt": "A plain walkthrough of the custom web application development process: the stages, what you decide at each one, and how to judge a vendor's plan.",
+   "section": "Web",
+   "tags": [
+    "custom web application",
+    "development process",
+    "software planning",
+    "web app",
+    "project management"
+   ],
+   "date": "15 December 2026",
+   "imageAlt": "A small team of Indian office workers gathers around a table and a whiteboard in a bright Pune office, discussing a plan together.",
+   "minutes": 7,
+   "publishedAt": "2026-12-15T17:13:08+05:30"
+  },
+  {
    "slug": "workflow-automation-vs-process-automation",
    "name": "Workflow vs process automation",
    "title": "Workflow vs Process Automation: Which to Pick",
