@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "erp-integration-challenges",
+   "name": "ERP integration",
+   "title": "ERP Integration Challenges and How to Handle Them",
+   "excerpt": "Why connecting an ERP to your other systems goes wrong, and the checks an owner can make before anyone builds a connection.",
+   "section": "Data",
+   "tags": [
+    "ERP",
+    "integration",
+    "data quality",
+    "data migration",
+    "business systems"
+   ],
+   "date": "16 December 2026",
+   "imageAlt": "Two office workers in a Pune workplace sit together at a desk going over printed papers and making notes, with a whiteboard of handwritten diagrams behind them.",
+   "minutes": 8,
+   "publishedAt": "2026-12-16T08:06:42+05:30"
+  },
+  {
    "slug": "custom-web-application-development-process",
    "name": "Web app process",
    "title": "Custom Web Application Development Process",

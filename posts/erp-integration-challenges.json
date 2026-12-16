@@ -1,0 +1,282 @@
+{
+ "name": "ERP integration",
+ "title": "ERP Integration Challenges and How to Handle Them",
+ "excerpt": "Why connecting an ERP to your other systems goes wrong, and the checks an owner can make before anyone builds a connection.",
+ "slug": "erp-integration-challenges",
+ "section": "Data",
+ "tags": [
+  "ERP",
+  "integration",
+  "data quality",
+  "data migration",
+  "business systems"
+ ],
+ "sections": [
+  {
+   "id": "why-integration-is-hard",
+   "title": "Why ERP integration is harder than it looks",
+   "navLabel": "Why it is hard",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "An ERP is meant to be the single place where orders, stock, purchases and accounts meet. In reality most businesses also run a CRM, a billing tool, a website, spreadsheets and sometimes a WhatsApp inbox. Connecting all of these to the ERP is where most of the trouble starts. The common erp integration challenges are rarely about clever technology. They are about data that does not match, old systems that cannot talk to new ones, and nobody being clearly responsible for the result."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Owners often hear that integration is a one-time technical task: connect the pipes, test, finish. That is not how it behaves. Sources that cover this topic describe integration as continuous work that touches the whole organisation. Systems get updated, products are added, rules change, and the connection has to keep up."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Another belief to drop is that a cloud ERP removes the problem. Cloud products bring their own integration challenges, such as how each tool exposes its data and how changes are handled. Moving to the cloud changes where the work sits. It does not remove the work."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This post explains the main problems in plain terms, shows the order in which we would check things before building anything, and lists questions to ask any team you hire. If you want a rules-based companion, our post on ERP integration best practices covers what to do. This one focuses on what goes wrong."
+    }
+   ]
+  },
+  {
+   "id": "the-main-challenges",
+   "title": "The main challenges, one by one",
+   "navLabel": "Main challenges",
+   "blocks": [
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Data that does not match",
+       "text": "One system calls a product A-100 while another calls it A100-BLK. Units of measure and address formats can also differ. If these are not reconciled, the same item shows up as two, and reports stop agreeing with each other."
+      },
+      {
+       "title": "Older systems without modern connections",
+       "text": "Some accounting or stock tools were never built to share data with other software. Getting data out may mean file exports, manual steps or custom work, each of which adds delay and a chance of error."
+      },
+      {
+       "title": "Sync that is late or unreliable",
+       "text": "Data may move on a schedule, not instantly. If a sale is recorded in one place and stock is updated hours later, staff make decisions on old numbers."
+      },
+      {
+       "title": "Cost that is underestimated",
+       "text": "Teams budget for building the connection and forget cleaning data, testing with real records, training and ongoing fixes."
+      },
+      {
+       "title": "People resisting the change",
+       "text": "If staff keep using their old spreadsheets because the new flow is slower for them, the integrated system fills with gaps."
+      },
+      {
+       "title": "Security gaps",
+       "text": "Every connection is another door. Who can read what, where passwords or keys are kept, and who is told when access should be removed all need an answer."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "One report on Indian small manufacturers, which we know only from a second-hand summary, describes staff and management resistance as a bigger barrier than software cost. Other studies rank high implementation cost as the first barrier, so the evidence does not point one way. If the exact figures matter to you, check the original sources instead of relying on our word. The practical lesson stands without them: plan for people as carefully as for software."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Manual data entry is also reported as a common day-to-day problem in small businesses that adopt ERP. That fits what you would expect. If an integration leaves gaps, someone fills them by typing, and typing is where mistakes enter."
+    },
+    {
+     "kind": "cta",
+     "text": "Book a free consultation call to talk through your ERP and the systems around it. It is a first conversation about your problem, with no cost and no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "passing-tests-is-not-done",
+   "title": "Why a connection that passes testing can still fail",
+   "navLabel": "After go-live",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A common mistake is to treat a successful test as the finish line. Tests usually use a handful of clean records. Real life brings large volumes, odd entries, half-filled forms and days when one system is down. Integrations that looked fine in testing can fail later under exactly these conditions."
+    },
+    {
+     "kind": "paragraph",
+     "text": "What helps is deciding in advance what should happen when something goes wrong. If the ERP is unreachable when an order arrives, is the order queued and retried, or lost? Who is alerted? Who fixes it, and how quickly? We recommend writing these answers down before go-live, in a page the whole team can read."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is also a dependency risk. Custom links built directly between two systems are tied to the people who built them. If those developers move on and nothing is documented, even a small fix becomes slow and costly. Note that some integration vendors push this point to sell their own tools, so judge it on your own situation. Whoever builds your connection, ask for plain documentation and for access to the code or configuration in your own accounts."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Reports from the ERP and from the sales tool give different totals for the same month.",
+      "Staff keep a private spreadsheet because they do not trust the system.",
+      "Only one person knows how the connection works.",
+      "Errors are found by customers, not by an alert.",
+      "Nobody can say who approves a change to product or customer records."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data-migration-and-india",
+   "title": "Data migration and the Indian context",
+   "navLabel": "Migration and India",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "When you move to a new ERP or connect an old one, existing records come along. Typical risks are lost or duplicated records, broken links between stock items and supplier records, and old errors being carried into the new system. Cleaning data before moving it is cheaper than finding problems after. We would budget time and money for cleansing, though we will not quote a percentage because no reliable basis exists for one."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One point that is often missed: the business owners of each data set, not only the IT side, should sign off on it. The person who runs purchasing knows whether the supplier list is right. The person who runs accounts knows whether the customer ledger is right. Technical staff cannot judge that for them."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For Indian firms, GST e-invoicing is a frequent integration point, because invoices raised in the ERP or billing tool must be reported to the government's invoice registration system. Secondary sources say e-invoicing applies to registered businesses above a turnover threshold, and that reporting time limits apply to larger ones. Rules and thresholds change, so check the current position on the GST portal or the official notifications, or ask your chartered accountant, before you design anything around them. We are not giving tax advice here."
+    }
+   ]
+  },
+  {
+   "id": "mid-cta",
+   "title": "Talk it through before you commit",
+   "navLabel": "Talk it through",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you are not sure which of these problems apply to you, a short conversation usually clears it up faster than a long document."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "ERP integration best practices: 8 rules for owners",
+       "to": "/blogs/erp-integration-best-practices"
+      },
+      {
+       "text": "How to create a data pipeline, in plain words",
+       "to": "/blogs/how-to-create-data-pipeline"
+      },
+      {
+       "text": "Our services for connecting business systems",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "checks-before-building",
+   "title": "The order of checks we would follow before building",
+   "navLabel": "Checks before building",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "This is a general approach, not a description of past projects. The idea is to settle questions on paper before any code is written, because paper is cheap to change."
+    },
+    {
+     "kind": "diagram",
+     "title": "Before any connection is built",
+     "steps": [
+      "List every system and who uses it",
+      "Decide which system owns each data item",
+      "Clean and match the records",
+      "Agree what happens on failure",
+      "Test with real volume",
+      "Review after go-live"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "List systems and users",
+       "text": "Write down every tool that holds customer, product, stock or money data, including spreadsheets. Note who touches each one daily."
+      },
+      {
+       "title": "Pick one owner per data item",
+       "text": "Decide which system is the source of truth for customers, products, prices and stock. Two sources for the same item is the root of most mismatches."
+      },
+      {
+       "title": "Clean and map the data",
+       "text": "Agree one naming and unit standard, remove duplicates, and have the business owner of each data set sign off."
+      },
+      {
+       "title": "Plan for failure",
+       "text": "Define alerts, retries and who responds. Decide how errors are shown to staff in plain language."
+      },
+      {
+       "title": "Test with real volume and messy records",
+       "text": "Use a copy of real data, including the odd entries, not a tidy sample."
+      },
+      {
+       "title": "Review after go-live",
+       "text": "Set a date to check mismatches, staff workarounds and access rights, then repeat on a schedule."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hiring help does not remove your part in this. You decide which system is the source of truth and who signs off data. A good partner will ask you these questions early and will not skip them."
+    }
+   ]
+  },
+  {
+   "id": "questions-and-next-steps",
+   "title": "Questions owners ask, and where to go next",
+   "navLabel": "Questions and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "What is the most common ERP integration challenge?",
+       "a": "Data that does not match between systems is the one most often described: different product codes, units or address formats for the same thing. Fixing it means agreeing one standard and cleaning the records before connecting anything."
+      },
+      {
+       "q": "Do we need developers to integrate an ERP?",
+       "a": "Sometimes ready-made connectors are enough, and sometimes custom work is needed, especially with older systems. Either way, someone must own the data decisions, and that should be you or your team, not only the developers."
+      },
+      {
+       "q": "Is integration finished once testing passes?",
+       "a": "No. Real volume, bad data and outages can break a connection that passed testing. Plan alerts, a failure process and a review after go-live."
+      },
+      {
+       "q": "Does moving to a cloud ERP solve integration problems?",
+       "a": "Not by itself. Cloud ERPs have their own integration challenges, so you still need to plan data ownership, sync and security."
+      },
+      {
+       "q": "How much will ERP integration cost?",
+       "a": "It depends on how many systems are involved, how clean the data is, whether older systems have usable connections, and how much testing and training you need. Ask for a written scope and check current rates with each vendor."
+      },
+      {
+       "q": "Who should sign off the data before migration?",
+       "a": "The business owner of each data set, for example purchasing for suppliers and accounts for ledgers, along with whoever does the technical move."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "We design, build and automate software, and our services include workflow automation, payment integrations and technical architecture. The person who scopes the work is the person who builds it, which keeps the questions above from getting lost between a sales call and delivery."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the work we have shown on our work page",
+       "to": "/work"
+      },
+      {
+       "text": "Salesforce integration for small business",
+       "to": "/blogs/salesforce-integration-for-small-business"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See the services we offer for connecting and automating business systems.",
+     "linkText": "View our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "16 December 2026",
+ "imageAlt": "Two office workers in a Pune workplace sit together at a desk going over printed papers and making notes, with a whiteboard of handwritten diagrams behind them."
+}
