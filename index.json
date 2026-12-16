@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "lead-generation-automation-tools",
+   "name": "Lead generation tools",
+   "title": "Lead Generation Automation Tools: A Buyer's Guide",
+   "excerpt": "A plain guide to lead generation automation tools for Indian business owners: which layers you need, what they cost, and the consent rules to check.",
+   "section": "Automation",
+   "tags": [
+    "lead generation",
+    "automation",
+    "CRM",
+    "WhatsApp",
+    "DPDP Act",
+    "marketing automation"
+   ],
+   "date": "16 December 2026",
+   "imageAlt": "Three people in a bright Indian office sit around a table discussing a printed list, with one person taking notes beside a woman who is pointing at the page.",
+   "minutes": 9,
+   "publishedAt": "2026-12-16T17:06:00+05:30"
+  },
+  {
    "slug": "erp-integration-challenges",
    "name": "ERP integration",
    "title": "ERP Integration Challenges and How to Handle Them",
