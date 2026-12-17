@@ -1,0 +1,252 @@
+{
+ "name": "Website redesign cost",
+ "title": "Website Redesign Cost in India: What to Expect",
+ "excerpt": "What a website redesign costs in India, why quotes differ so widely, whether GST is added, and which costs a quote often leaves out.",
+ "slug": "website-redesign-cost-india",
+ "section": "Web",
+ "tags": [
+  "website redesign",
+  "website cost",
+  "GST",
+  "small business website",
+  "India"
+ ],
+ "sections": [
+  {
+   "id": "why-quotes-differ",
+   "title": "Why website redesign cost varies so much",
+   "navLabel": "Why quotes differ",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you have asked three agencies for a website redesign cost, you have probably received three very different numbers. That is normal, and it does not always mean someone is cheating you. The numbers differ because the scope behind them differs."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is no official or government benchmark for what a redesign should cost in India. Every range you read online is a vendor's view. Published figures for the same question run from a few tens of thousands of rupees to several lakh. The spread reflects what is being built, not a fixed market price."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This post is written for owners who need to compare quotes. We will cover the ranges vendors publish, what pushes a price up, how GST changes the final bill, and what a quote often leaves out. Treat every number here as a starting point for your own questions, not a promise."
+    }
+   ]
+  },
+  {
+   "id": "price-ranges",
+   "title": "The ranges vendors publish",
+   "navLabel": "Price ranges",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "For a small business site, some Indian vendors quote from about ₹20,000 to ₹35,000. Others quote ₹50,000 to ₹2,50,000 for the same broad category. For mid-size or complete redesigns, published ranges include ₹1.5 lakh to ₹4 lakh and ₹1.5 lakh to ₹6 lakh. These come from vendor blogs that describe themselves as current for 2026."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Please do not read these as benchmarks. We could point you to no reliable data on what Indian businesses actually paid. A vendor selling low-cost templates and a vendor building custom features will both call their work a redesign, and both ranges will look reasonable on their own pages."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Some figures online are in US dollars and describe the US market. If you see one, convert it at the current exchange rate and remember that agency rates in other countries may not match what you would pay here."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A cheap quote is not automatically bad and an expensive one is not automatically good. One vendor claims to have seen good work from freelancers at ₹18,000, but that is a single anecdote. Judge a quote by what it lists, who does the work and what you can see of their earlier sites."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether your quote is fair or complete? Bring it to a free consultation call. It is a first conversation about your problem, at no cost and with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "cost-drivers",
+   "title": "What actually moves the price",
+   "navLabel": "Cost drivers",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many articles say page count is the biggest factor. Others argue that the number of unique page templates matters more than the total pages. We lean towards the second view: fifty pages that share one layout are cheaper to build than ten pages that each need their own design."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Unique templates",
+       "text": "Each different layout needs design, build and testing. A blog, a product page and a contact page are three templates, however many posts you have."
+      },
+      {
+       "title": "Integrations",
+       "text": "Payment gateways, CRMs, booking tools and WhatsApp links all add work. Ask which ones are included and which are extra."
+      },
+      {
+       "title": "Content migration",
+       "text": "Moving existing text, images and blog posts into the new site takes time. Large old sites can make this the costliest part."
+      },
+      {
+       "title": "SEO work",
+       "text": "Keeping your search visibility needs planning, such as page titles, structure and redirects. If it is not in the quote, it is probably not being done."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Another myth is that a redesign is always cheaper than a new build. Some sources point out that a large migration can cost more than starting fresh. Ask your vendor to compare both honestly for your case."
+    }
+   ]
+  },
+  {
+   "id": "gst-and-extras",
+   "title": "GST and the costs a quote leaves out",
+   "navLabel": "GST and extras",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The most common surprise is tax. Website design and development services are commonly cited at 18% GST. For supply within the same state, that is split into 9% CGST and 9% SGST. For supply to another state, it is 18% IGST. These points come from secondary sources, so please confirm the current rate with your CA or on the official GST portal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Some designers quote without GST unless they say otherwise. One vendor example shows a ₹50,000 design quote becoming ₹59,000 after tax. That is a practice note, not a rule, so the fix is simple: ask whether the number you were given includes GST."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Domain and hosting may be billed separately, and sources disagree on the rate that applies to them. We would not state one here. Whether a vendor must charge GST at all depends on their turnover and registration, which is a question for your CA. We do not give tax advice."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The quote does not say whether GST is included.",
+      "Hosting, domain renewal and maintenance are not mentioned.",
+      "There is no line for moving existing content.",
+      "Nothing is said about redirects from old page addresses.",
+      "The quote lists a page count but not what each page contains.",
+      "The vendor cannot say who will actually do the work."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ongoing costs are also often missing. Hosting, updates, security fixes and small edits continue after launch, so ask for a yearly figure alongside the project price."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "A step-by-step redesign checklist",
+       "to": "/blogs/website-redesign-checklist-for-small-business"
+      },
+      {
+       "text": "Compare Next.js and WordPress for your site",
+       "to": "/blogs/nextjs-vs-wordpress-for-business-website"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protecting-traffic",
+   "title": "Protecting your traffic and spreading the cost",
+   "navLabel": "Traffic and phasing",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A redesign can quietly lose you the visitors you already have. When page addresses change and the old ones are not pointed to the new ones, search engines and customers hit dead ends. A redirect map, which lists every old address and where it should now go, protects against this. A launch checklist helps too. Ask whether both are part of the work."
+    },
+    {
+     "kind": "diagram",
+     "title": "A safer redesign path",
+     "steps": [
+      "List current pages and traffic",
+      "Agree scope and templates",
+      "Design and build",
+      "Map old addresses to new",
+      "Test and launch",
+      "Check search and forms"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If the full price is too high, consider phasing. Launch the core pages first, such as home, services and contact, and add the rest in a second phase. This spreads the spend and lets you see how the new site performs before committing more."
+    }
+   ]
+  },
+  {
+   "id": "how-to-compare",
+   "title": "How to compare quotes and decide",
+   "navLabel": "Comparing quotes",
+   "blocks": [
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Ask for the same scope from everyone",
+       "text": "Give each vendor the same list of pages, features and integrations so the quotes can be compared fairly."
+      },
+      {
+       "title": "Ask what is included",
+       "text": "Check GST, content migration, redirects, hosting setup, training and a support period after launch."
+      },
+      {
+       "title": "Ask who does the work",
+       "text": "At Apna Project, the person who scopes the work is the person who builds it. Whoever you choose, find out whether the person you speak to is the person who delivers."
+      },
+      {
+       "title": "Look at finished sites",
+       "text": "Open their earlier work on a phone and on a laptop. Check speed, clarity and whether the site does its job."
+      },
+      {
+       "title": "Plan the year, not just the launch",
+       "text": "Add hosting, domain renewal and maintenance to the project price to see the true first-year cost."
+      }
+     ]
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "How much should a small business website redesign cost in India?",
+       "a": "Published vendor ranges are wide, from about ₹20,000 to ₹2,50,000 for small business sites. There is no official benchmark, so compare quotes on scope, not just the total."
+      },
+      {
+       "q": "Is GST added to a website redesign quote?",
+       "a": "Website design is commonly cited at 18% GST, but some designers quote without it. Ask directly, and confirm rates with your CA or the GST portal."
+      },
+      {
+       "q": "Is a redesign cheaper than a new website?",
+       "a": "Not always. Large migrations of content can cost more than a fresh build, so ask for both options."
+      },
+      {
+       "q": "Does page count decide the price?",
+       "a": "It matters, but unique page templates, integrations and content migration often matter more."
+      },
+      {
+       "q": "What costs are usually missing from quotes?",
+       "a": "Hosting, domain renewal, maintenance, content migration and redirects are the common gaps."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our website and software services",
+       "to": "/services"
+      },
+      {
+       "text": "See websites we have built",
+       "to": "/work"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See the services we offer, or look at the websites and products we have built, before you ask for quotes.",
+     "linkText": "See our work",
+     "href": "https://www.apnaproject.com/work"
+    }
+   ]
+  }
+ ],
+ "date": "17 December 2026",
+ "imageAlt": "A business owner and a web designer sit across a desk in a bright Pune office, reviewing printed notes and a rough page layout together."
+}
