@@ -1,0 +1,275 @@
+{
+ "name": "API integration pricing",
+ "title": "API Integration Cost: What You Really Pay",
+ "excerpt": "API integration cost is more than the build quote. See what drives the price, which monthly fees sit on top, and how to compare quotes.",
+ "slug": "api-integration-cost",
+ "section": "Product",
+ "tags": [
+  "api integration",
+  "pricing",
+  "software integration",
+  "business automation",
+  "india"
+ ],
+ "sections": [
+  {
+   "id": "why-quotes-vary",
+   "title": "Why one integration quote is Rs 20,000 and another is Rs 2,00,000",
+   "navLabel": "Why quotes vary",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you have asked two vendors to connect your billing tool to your CRM, you have probably received two very different numbers. That is normal, and it does not always mean one vendor is cheating you. API integration cost depends on what sits at both ends of the connection, how much can go wrong in between, and what you pay every month after launch."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most articles on this topic give dollar ranges from US or offshore firms, and most are written by companies selling the work. Very few separate the one-time build cost from the monthly fees you pay to the API provider itself. This post separates them, in rupees where we can, so you can read a quote with some confidence."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One rough reference: a single Indian vendor's 2026 estimate puts API integration in India at Rs 15,000 to Rs 3,00,000 per connection, and a simple setup of Razorpay checkout, SMS OTP and Google Maps at Rs 15,000 to Rs 40,000. Treat that as one vendor's opinion, not a market average. The width of that range is the real lesson. The same words, \"an integration\", can describe a weekend of work or a project of several months."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The rest of this post explains what moves a quote up or down, which costs repeat every month, and what to ask a vendor to put in writing before you agree."
+    }
+   ]
+  },
+  {
+   "id": "what-drives-the-build-cost",
+   "title": "What drives the build cost",
+   "navLabel": "Build cost drivers",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The number of APIs is a poor guide to price. What matters is the quality of the systems involved. A modern tool with a well-documented REST API is far cheaper to connect than an old on-premise system with no documentation, where someone has to work out how it behaves by trial and error. A vendor article we reviewed makes the same point, though it is not dated recently, so treat it as general guidance."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Quality of the API documentation",
+       "text": "Clear documentation, a test environment and stable behaviour save days of effort. Missing or outdated documentation is the quickest way for a small job to become a large one."
+      },
+      {
+       "title": "Direction and volume of data",
+       "text": "Pushing one order into an accounts tool is simple. Syncing two-way changes across thousands of records, where both sides can edit the same data, needs rules for which side wins."
+      },
+      {
+       "title": "Error handling",
+       "text": "Retries, logs, alerts and reconciliation add effort, but they are what stop data from going missing without anyone noticing. A cheap quote often leaves these out."
+      },
+      {
+       "title": "Licences and partner access",
+       "text": "Some partner or licensed APIs carry licence or usage fees on top of the build. Ask early whether the system you want to connect charges for API access."
+      },
+      {
+       "title": "Your own data and processes",
+       "text": "If customer names are spelt three ways across your systems, the integration has to deal with that. Cleaning data is real work and is often missing from first quotes."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Timelines follow the same logic. One vendor source suggests a simple integration may take a few weeks, while complex multi-system projects can run for several months. Your own timeline depends on how quickly the other side gives you access and test accounts, which is often the slowest part."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure what your own integration would involve? Tell us which two systems you want connected and we will talk it through on a free consultation call, with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "costs-after-launch",
+   "title": "The costs that arrive after launch",
+   "navLabel": "Ongoing costs",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "An integration is not a one-time purchase like a poster. It is closer to a pipe between two buildings. Both buildings keep changing, and someone has to watch the joints. Monitoring, handling failures, rotating credentials and adapting to changes in the provider's API all continue after go-live."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vendor sites commonly suggest budgeting a percentage of the build cost each year for this. The figures quoted vary: some say 10% to 20%, others 15% to 25%, others up to 30%. These are rules of thumb from firms selling the work, not measured averages, so use them only as a planning assumption and ask your vendor what their maintenance actually covers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The second category is fees you pay the API provider, which have nothing to do with your developer. Here the pricing model changes everything. A one-time build might be modest, yet per-message or per-transaction charges can grow with your volume and eventually exceed the build cost. Labour is not always the biggest line."
+    },
+    {
+     "kind": "stat",
+     "value": "2%",
+     "text": "Domestic transaction fee on Razorpay's pay-as-you-go plan as reported by third-party pricing sites, plus 18% GST on the fee, with no setup or monthly fee. Check the current rate on Razorpay's pricing page before you budget."
+    }
+   ]
+  },
+  {
+   "id": "provider-fees",
+   "title": "Provider fees: payments and WhatsApp",
+   "navLabel": "Provider fees",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Two providers come up in almost every Indian small business project, so they are worth a closer look. Both have rates that change, so confirm each figure on the provider's own pricing page before you put it in a budget."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For payments, the cost is a percentage of each transaction. The sources we checked report a 2% fee on domestic Razorpay transactions plus 18% GST on that fee, with no setup or monthly charge on the pay-as-you-go plan. Whether GST on that fee is claimable for you is a question for your accountant, not for us."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For WhatsApp Business API, Meta charges per message by category. As reported for India from 1 October 2026, marketing messages are Rs 0.8631 each, while utility, authentication and service messages are Rs 0.115 each, with the first 1,000 service messages per business number per month free. Verify these on Meta's developer pricing page, because older pages online still show different rules."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On top of Meta's rates, the platform or provider you use to reach the API may add its own charge. One source puts this at roughly Rs 0.08 to Rs 1.20 per message as markup, or a monthly platform fee of Rs 999 to Rs 9,999. Prices vary by platform, so ask for the full rate card and work out the monthly bill at your expected message volume."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A quick way to sense-check: multiply your expected monthly messages or transactions by the per-unit rate, then add the platform fee. If that number surprises you, it is better to learn it before the build than after."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How much business automation costs",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      },
+      {
+       "text": "Payment gateway integration steps",
+       "to": "/blogs/how-to-integrate-a-payment-gateway-in-a-web-app"
+      },
+      {
+       "text": "Common ERP integration problems",
+       "to": "/blogs/erp-integration-challenges"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comparing-quotes",
+   "title": "How to compare integration quotes",
+   "navLabel": "Comparing quotes",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Two quotes are only comparable if they cover the same scope. Before you compare prices, make each vendor answer the same set of questions in writing. A lower number that leaves out error handling and support is not cheaper, it is just incomplete."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Ask for the scope in plain words",
+       "text": "Which systems, which data, which direction, and what triggers each transfer. If a vendor cannot describe this in a paragraph, the price is a guess."
+      },
+      {
+       "title": "Ask what happens when it fails",
+       "text": "Retries, logs, alerts and who gets told. This is the difference between a demo and something your team can rely on."
+      },
+      {
+       "title": "Ask for recurring costs separately",
+       "text": "Maintenance, hosting, provider fees and platform fees should each be a separate line, so you can see the monthly total."
+      },
+      {
+       "title": "Ask who owns the accounts and code",
+       "text": "API keys and developer accounts should be in your name, and you should receive the code and documentation."
+      },
+      {
+       "title": "Ask about the other side's limits",
+       "text": "Rate limits, access fees, approval waiting times and test accounts can all change cost and timeline."
+      }
+     ]
+    },
+    {
+     "kind": "diagram",
+     "title": "From first idea to a running integration",
+     "steps": [
+      "Define systems and data",
+      "Check API access and fees",
+      "Build and test with sample data",
+      "Add retries, logs and alerts",
+      "Go live and monitor"
+     ]
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The quote is a single number with no breakdown.",
+      "No mention of errors, retries or monitoring.",
+      "Provider fees are not mentioned at all.",
+      "The vendor will not say who holds the API keys.",
+      "A fixed price is offered before anyone has looked at the other system's documentation."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "keeping-cost-sensible",
+   "title": "Keeping the cost sensible",
+   "navLabel": "Keeping it sensible",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Start with one connection that removes real manual work, rather than connecting everything at once. Pick the flow your team repeats daily, such as copying orders into accounts or sending booking confirmations, and get that working and monitored. Add more only when the first one proves its value."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also check whether you need custom work at all. Some tools already offer a built-in connector, and a ready-made automation platform can cover simple cases. Custom work makes sense when the logic is specific to your business, the volume is high, or you need proper error handling that a generic connector does not give."
+    },
+    {
+     "kind": "paragraph",
+     "text": "At Apna Project we offer a free consultation call, and the person who scopes the work is the person who builds it. Our services include payment integrations, workflow automation and WhatsApp automation, so a first conversation can cover both the build and the provider fees you would carry afterwards."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "What is a realistic API integration cost in India?",
+       "a": "It depends on the systems, so a single number would mislead you. One Indian vendor estimates Rs 15,000 to Rs 3,00,000 per connection in 2026, which shows how wide the range is. Ask for a quote based on your actual systems and a written scope."
+      },
+      {
+       "q": "Is API integration a one-time cost?",
+       "a": "No. The build is one-time, but monitoring, fixes, credential changes and provider updates continue. Provider fees such as per-message or per-transaction charges also repeat every month."
+      },
+      {
+       "q": "How much should I budget for maintenance?",
+       "a": "Vendor sites suggest a yearly percentage of the build cost, but the figures vary from 10% to 30% depending on the source. Use it only as a planning assumption and ask your vendor what their support covers."
+      },
+      {
+       "q": "Do I pay the API provider separately from my developer?",
+       "a": "Often yes. Payment gateways, WhatsApp and SMS providers charge their own fees, and some licensed or partner APIs charge for access. Check each provider's current pricing page."
+      },
+      {
+       "q": "How long does an integration take?",
+       "a": "A simple one may take a few weeks, while complex multi-system projects can take several months. Access to the other system and test accounts often decides the timeline."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services",
+       "to": "/services"
+      },
+      {
+       "text": "Client work we have shown",
+       "to": "/work"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See the kinds of software and automation we build, from websites to payment integrations.",
+     "linkText": "View our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "18 December 2026",
+ "imageAlt": "A woman and a younger colleague in a bright office go through a printed quotation together, with a closed laptop on the desk between them."
+}
