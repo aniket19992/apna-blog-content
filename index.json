@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "email-automation-ideas-for-lead-generation",
+   "name": "Email lead automation",
+   "title": "Email Automation Ideas for Lead Generation",
+   "excerpt": "Practical email automation ideas for lead generation: what to set up first, how to stay on the right side of Gmail rules and India's DPDP law.",
+   "section": "Automation",
+   "tags": [
+    "email automation",
+    "lead generation",
+    "DPDP Act",
+    "email deliverability",
+    "small business automation"
+   ],
+   "date": "18 December 2026",
+   "imageAlt": "A small team of three people in a bright office discusses a printed sheet of paper together while one of them takes notes.",
+   "minutes": 9,
+   "publishedAt": "2026-12-18T17:02:30+05:30"
+  },
+  {
    "slug": "api-integration-cost",
    "name": "API integration pricing",
    "title": "API Integration Cost: What You Really Pay",
