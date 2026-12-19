@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "linkedin-lead-generation-automation",
+   "name": "LinkedIn lead automation",
+   "title": "LinkedIn Lead Generation Automation Explained",
+   "excerpt": "A plain guide to LinkedIn lead generation automation: what LinkedIn allows, where Indian consent rules fit, and a safe way to start.",
+   "section": "Automation",
+   "tags": [
+    "LinkedIn",
+    "lead generation",
+    "automation",
+    "Lead Gen Forms",
+    "DPDP"
+   ],
+   "date": "19 December 2026",
+   "imageAlt": "A woman at a wooden desk by a window in a Pune office marks up a printed list with a pen while a colleague talks on the phone beside her.",
+   "minutes": 8,
+   "publishedAt": "2026-12-19T17:19:39+05:30"
+  },
+  {
    "slug": "email-automation-ideas-for-lead-generation",
    "name": "Email lead automation",
    "title": "Email Automation Ideas for Lead Generation",
