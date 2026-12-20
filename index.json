@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "how-api-integration-works",
+   "name": "API integration",
+   "title": "How API Integration Works: A Plain Guide",
+   "excerpt": "How API integration works, explained for business owners: the steps, how data moves, what can break, and what to decide before you hire anyone.",
+   "section": "Product",
+   "tags": [
+    "API integration",
+    "automation",
+    "webhooks",
+    "business software",
+    "integration"
+   ],
+   "date": "20 December 2026",
+   "imageAlt": "Two people in an office in India study a printed flowchart on a desk, with a whiteboard covered in diagrams behind them.",
+   "minutes": 8,
+   "publishedAt": "2026-12-20T17:09:15+05:30"
+  },
+  {
    "slug": "brand-protection-monitoring-service",
    "name": "Brand monitoring service",
    "title": "Brand Protection Monitoring Service Explained",

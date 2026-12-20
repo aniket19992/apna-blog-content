@@ -1,0 +1,258 @@
+{
+ "name": "API integration",
+ "title": "How API Integration Works: A Plain Guide",
+ "excerpt": "How API integration works, explained for business owners: the steps, how data moves, what can break, and what to decide before you hire anyone.",
+ "slug": "how-api-integration-works",
+ "section": "Product",
+ "tags": [
+  "API integration",
+  "automation",
+  "webhooks",
+  "business software",
+  "integration"
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What API integration actually is",
+   "navLabel": "What it is",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you run a business, you probably use several tools: an accounting package, a CRM, a website, a payment service, maybe WhatsApp for customers. Each holds a piece of your data. Someone on your team likely copies information between them by hand. API integration is the fix for that. In plain terms, it connects two or more applications so they exchange data and trigger actions automatically."
+    },
+    {
+     "kind": "paragraph",
+     "text": "To understand how API integration works, it helps to separate two words that get mixed up. The API is the door a system opens for other software: a defined way to ask for data or to send it. The integration is the working connection someone builds using that door. One API can serve many integrations, which is why a payment provider or a CRM can connect to thousands of different businesses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A simple picture: your online store takes an order. The integration tells your accounting tool to create an invoice, tells your warehouse system to reserve stock, and tells the customer by message that the order is confirmed. Nobody types anything. That is the whole idea, and the rest of this post explains what sits behind it."
+    }
+   ]
+  },
+  {
+   "id": "how-a-job-runs",
+   "title": "How one integration job runs",
+   "navLabel": "How a job runs",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Every integration, however large, repeats the same small cycle. Something happens in system A. The integration notices. It reads the relevant data, reshapes it so system B can understand it, sends it, and checks that B accepted it. If B refuses, the integration records the failure and tries again or raises an alert."
+    },
+    {
+     "kind": "diagram",
+     "title": "One data transfer, start to finish",
+     "steps": [
+      "Event happens in system A",
+      "Integration notices the event",
+      "Data is read and reshaped",
+      "Request is sent to system B",
+      "Reply is checked and logged"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The reshaping step is where most of the work hides. One system may store a customer name in a single field while another splits it into first and last name. Dates, phone formats, tax fields and status words rarely match. Someone has to decide how each field maps across, and that decision is a business decision as much as a technical one."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether your tools can even be connected, or which way of connecting makes sense? We offer a free consultation call, with no cost and no commitment, to talk through your problem.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "how-it-is-built",
+   "title": "How an integration is built, step by step",
+   "navLabel": "Build steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The usual stages are the same whether the project is small or large. They run roughly in this order."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Identify the systems and the data",
+       "text": "List which tools need to talk and exactly which records move: orders, contacts, invoices, stock levels. Also note the direction. Does data flow one way or both ways? Two-way flows need rules for what happens when both sides change the same record."
+      },
+      {
+       "title": "Choose the APIs",
+       "text": "Check what each system offers. Some expose a full API, some a limited one, some need a higher plan to unlock access. Read the provider's own documentation for current limits and terms."
+      },
+      {
+       "title": "Build the connection",
+       "text": "This covers sign-in with the provider, the field mapping, the logic for what triggers a transfer, and the handling of errors. Good builders spend as much effort on failures as on the happy path."
+      },
+      {
+       "title": "Test, then deploy",
+       "text": "Test with realistic data, including messy records, duplicates and empty fields. Then switch on in a controlled way, ideally with a person watching the first real transfers."
+      },
+      {
+       "title": "Monitor after launch",
+       "text": "Integrations are not finished at launch. Providers change their APIs, passwords expire and volumes grow. Someone must own the alerts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "webhooks-polling-auth",
+   "title": "Webhooks, polling and sign-in, in business terms",
+   "navLabel": "Webhooks and security",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "There are two common ways for your integration to learn that something changed. With a webhook, the other system sends you a notification the moment an event happens. With polling, your system asks on a timer, for example every few minutes, whether anything is new, whether or not it has changed."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Neither is always better. Webhooks are quick and light, but they need your receiving side to be reachable from the internet, and they only start from the moment you subscribe, so older records are not included. Polling is simpler when the receiving system cannot be reached from outside, and it is how you fetch past records. Polling too often can hit the provider's rate limits. Many teams use both: webhooks for speed and an occasional catch-up poll to fill any gaps."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Webhooks can also be imperfect. Stripe's documentation says that events may arrive out of order or more than once, so a careful integration records event IDs and fetches missing data through the API. Check the provider's own documentation for how its notifications behave."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On security, most APIs ask the caller to prove who it is with an API key or an OAuth token, limited to what that caller may do. A key mainly identifies and meters a caller. It does not confirm which user is behind a request, so for customer data it should not be the only protection. Keep keys out of shared documents and chat, and give each integration only the access it needs."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "What integration work costs and why",
+       "to": "/blogs/api-integration-cost"
+      },
+      {
+       "text": "A worked example with payments",
+       "to": "/blogs/how-to-integrate-a-payment-gateway-in-a-web-app"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "what-goes-wrong",
+   "title": "What goes wrong after launch",
+   "navLabel": "What breaks",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most integration trouble appears months after go-live, not on day one. Providers cap how many requests you can make in a given period. GitHub, for instance, publishes its own limits for its REST API. Those numbers belong to that provider alone, and every service sets its own, so look up the current rules for the tools you use. A well-built integration reads the limit response, waits and retries instead of failing."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Records appear twice in the destination system, often because a notification arrived more than once.",
+      "Numbers in two systems no longer match and nobody knows which is right.",
+      "A transfer fails silently and you only find out when a customer complains.",
+      "Everything stopped after a provider updated its API or an access token expired.",
+      "Only one person understands the connection, and that person has left or is unavailable."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Each of these has a plain remedy: duplicate checks, a log you can read, alerts that reach a real person, a note of who owns the integration, and a habit of reading provider change notices. Ask any builder how they handle each one before you sign."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Personal data deserves a separate thought. India's Digital Personal Data Protection Act, 2023 and the rules made under it commence in stages set by government notification, with the main obligations due from May 2027, so check the official notifications from the government. Whether and how it applies to your business is a question for a qualified lawyer, not something this post can answer. What you can do now is know which systems hold customer data and which integrations move it."
+    }
+   ]
+  },
+  {
+   "id": "decide-before-hiring",
+   "title": "What to decide before you hire help",
+   "navLabel": "Before you hire",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "You do not need to understand the code. You do need to bring clear answers, because the builder cannot guess your business rules. Prepare these before the first conversation."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "The outcome in one sentence",
+       "text": "For example: when an order is paid, an invoice is created and the customer is told. A clear sentence keeps the scope honest."
+      },
+      {
+       "title": "Which system is the source of truth",
+       "text": "When two systems disagree about a customer's phone number, which one wins? Decide this in advance."
+      },
+      {
+       "title": "Who gets the alert",
+       "text": "Name the person who is told when a transfer fails, and what they should do next."
+      },
+      {
+       "title": "Access and plan levels",
+       "text": "Check whether your current plans include API access. Some providers restrict it to certain plans, so confirm on their site."
+      },
+      {
+       "title": "Budget as a range",
+       "text": "Cost depends on how many systems, how messy the data is and how much monitoring you want. Check current vendor pricing for any platform or API usage fees, and ask for scope before a number."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also ask who will actually do the work. At Apna Project, the person who scopes the work is the person who builds it, which means the questions you answer in the first conversation are not lost on the way to the developer. Whoever you choose, ask for the same continuity."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Is an API the same as an integration?",
+       "a": "No. The API is the interface a system offers. The integration is the working connection built on top of it. One API can support many integrations."
+      },
+      {
+       "q": "Do I need a developer to connect two tools?",
+       "a": "Sometimes not. Some platforms let non-developers set up simple connections, but results depend on the systems involved and how tidy your data is. Anything touching payments, customer data or two-way syncing is worth professional help."
+      },
+      {
+       "q": "Are webhooks better than polling?",
+       "a": "Not always. Webhooks are faster, but they need a reachable address and do not cover older records. Many teams use webhooks plus an occasional catch-up poll."
+      },
+      {
+       "q": "Is an API key enough to keep data safe?",
+       "a": "Usually not on its own. Keys identify and meter callers but do not confirm which user is acting. For customer data, use scoped access such as OAuth where the provider supports it, and keep keys private."
+      },
+      {
+       "q": "How long does an integration take and what does it cost?",
+       "a": "Both depend on scope: number of systems, data quality, and monitoring needs. Ask for a written scope first, and check current vendor pricing for any usage fees."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the work we have shown",
+       "to": "/work"
+      },
+      {
+       "text": "Rules for connecting an ERP",
+       "to": "/blogs/erp-integration-best-practices"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you have a list of tools that should talk to each other, see how we build and automate software for teams.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "20 December 2026",
+ "imageAlt": "Two people in an office in India study a printed flowchart on a desk, with a whiteboard covered in diagrams behind them."
+}
