@@ -1,0 +1,277 @@
+{
+ "name": "Brand monitoring service",
+ "title": "Brand Protection Monitoring Service Explained",
+ "excerpt": "What a brand protection monitoring service does, what it cannot control, how takedowns work in India, and what drives the cost.",
+ "slug": "brand-protection-monitoring-service",
+ "section": "Security",
+ "tags": [
+  "brand protection",
+  "monitoring",
+  "fake websites",
+  "takedown",
+  "domains"
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What a brand protection monitoring service is",
+   "navLabel": "What it is",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A brand protection monitoring service watches the internet for people who use your name without permission. That usually means fake websites, copycat domain names, misleading ads, fake marketplace sellers and fake helpline numbers. When something suspicious turns up, the service checks it and, if it is a real problem, reports it to whoever can act."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most owners look for this after a bad moment: a customer calls to say they paid a website that was not yours, or a fake number shows up when someone searches for your brand. At that point you want to know who to contact, how long it takes and what it costs. This post answers those questions in plain terms, so you can judge a service before you pay for one."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you want the wider idea first, our post on what brand protection is and why it matters covers the basics. Here we stay on the monitoring side: what the work consists of, where it stops, and how to compare providers."
+    }
+   ]
+  },
+  {
+   "id": "what-it-covers",
+   "title": "What monitoring actually covers",
+   "navLabel": "What it covers",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Providers describe their services in different words, but the useful parts are usually the same. Ask any vendor to show you which of these they do, and how."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Search and ad watching",
+       "text": "Regular checks of search results and paid ads for your brand name, so that imitators are spotted where customers actually look."
+      },
+      {
+       "title": "Lookalike domain tracking",
+       "text": "Watching for domain names that copy yours with a changed letter, an extra word or a different ending."
+      },
+      {
+       "title": "Marketplace checks",
+       "text": "For product brands, scanning online marketplaces for fake or unauthorised sellers. One Indian vendor describes daily scans across Amazon, Flipkart, Meesho and IndiaMART; check what any provider covers on their own site."
+      },
+      {
+       "title": "Review before reporting",
+       "text": "A person looks at each suspicious site before a complaint is filed, because not every similar site is fake."
+      },
+      {
+       "title": "Complaints and follow-up",
+       "text": "Sending evidence to the right party, then checking back until the site is down or the complaint is refused."
+      },
+      {
+       "title": "Reporting to you",
+       "text": "A regular summary of what was found, what was reported and what is still open."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The review step matters more than it sounds. A reseller, a fan page or a competitor with a similar name may be annoying but legal. Reporting everything creates noise and can make registrars take your later complaints less seriously."
+    },
+    {
+     "kind": "cta",
+     "text": "Seeing fake sites or copycat domains using your name? Talk it through with us on a free consultation call. There is no cost and no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "our-example",
+   "title": "How we run it for hotels",
+   "navLabel": "Our example",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "We run this kind of monitoring for hotels in Nainital, finding and reporting fake hotel booking websites. We watch search results, ads and imitating domain names continuously. Each suspicious site is checked before it is reported. Formal complaints with evidence go to the registrar and the hosting provider, and we follow up and re-check. Each hotel gets a monthly report."
+    },
+    {
+     "kind": "stat",
+     "value": "75 of 80",
+     "text": "fake sites taken down so far, as of October 2026, across three hotels: Alka, The Lakeside Inn and Himalayan Hotel. The rest are still being chased."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We say this plainly: not every similar site is fake, and not every fake can be removed. Registrars and hosts make that decision, not us. A good provider will tell you the same thing up front."
+    }
+   ]
+  },
+  {
+   "id": "takedown-route",
+   "title": "How a takedown usually runs, and who decides",
+   "navLabel": "Takedown route",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The monitoring firm finds and documents the problem. It does not control the outcome. Abuse reports go to the host for content problems and to the registrar for domain-level abuse. Registrars are expected to publish an abuse contact, so check the registrar's own site for it."
+    },
+    {
+     "kind": "diagram",
+     "title": "A typical takedown order",
+     "steps": [
+      "Capture evidence",
+      "Report to the host",
+      "Report to the registrar",
+      "Escalate if ignored",
+      "Re-check the site"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Capture evidence",
+       "text": "Save screenshots with dates, the web address, and anything showing your name, logo or phone number being misused."
+      },
+      {
+       "title": "Report to the host",
+       "text": "Find who hosts the site and use their abuse form. Some large hosts, Cloudflare for one, have dedicated forms with categories such as trademark infringement and phishing. Check the current form on the host's own site."
+      },
+      {
+       "title": "Report to the registrar",
+       "text": "For fake domains, send the same evidence to the registrar's abuse contact."
+      },
+      {
+       "title": "Escalate if ignored",
+       "text": "If both stay silent, a formal domain dispute may be the next route, which depends on the domain ending."
+      },
+      {
+       "title": "Re-check",
+       "text": "Sites can reappear under a new name, so the work only counts if someone looks again."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be careful with promises of fixed timelines. A report can lead to suspension in hours or in days, depending on the registrar and how clear your evidence is. Treat claims like unlimited takedowns or guaranteed response times as marketing."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "The basics of brand protection",
+       "to": "/blogs/what-is-brand-protection-and-why-it-matters"
+      },
+      {
+       "text": "Our hotel brand protection work",
+       "to": "/hospitality"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "domain-disputes",
+   "title": "Domain disputes: .in and .com are different",
+   "navLabel": "Domain disputes",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Some guides mix this up, so it is worth being exact. For .in and .Bharat domains, disputes go under the .IN Domain Name Dispute Resolution Policy, known as INDRP, administered by NIXI. For generic domains such as .com and .net, the UDRP applies, decided by approved providers such as WIPO. Using the UDRP for a .in domain is a common mistake."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Under INDRP the outcome is transfer or cancellation of the domain. It does not award damages. A registrar does not decide the dispute; it carries out the result the policy requires. The complainant pays the registry's fees. We are not quoting amounts or time limits here because they can change, so read the policy on the registry website before you file."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Recent changes to Indian IT Rules shortened the time intermediaries have to act on unlawful content. Whether those timelines apply to a private brand complaint about a fake website is not settled in anything we would rely on, so do not assume a three-hour or two-hour clock for your case. For legal questions, including trademark rights, speak to a lawyer."
+    }
+   ]
+  },
+  {
+   "id": "choosing",
+   "title": "Choosing a provider and understanding cost",
+   "navLabel": "Choosing one",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "We cannot give you a market price. Supplier listings online vary widely and are not a reliable benchmark. Cost usually depends on a few things, and the current rate is best taken from a written quote."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Scope",
+       "text": "How many brand names, domains, countries and channels are watched."
+      },
+      {
+       "title": "Depth of review",
+       "text": "Whether a person checks each find or alerts are passed to you raw."
+      },
+      {
+       "title": "Takedown work",
+       "text": "Whether complaints and follow-up are included or charged per case."
+      },
+      {
+       "title": "Reporting",
+       "text": "How often you hear back and in what form."
+      }
+     ]
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "They promise every fake will come down",
+      "They quote a fixed takedown time with no conditions",
+      "They cannot explain who decides a takedown",
+      "They send long alert lists with no checking",
+      "They do not separate .in domain disputes from .com ones",
+      "They give no sample report before you sign"
+     ]
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "What does a brand protection monitoring service do?",
+       "a": "It watches search results, ads, domains and marketplaces for misuse of your brand, checks what it finds, and reports real cases to hosts and registrars."
+      },
+      {
+       "q": "Can a monitoring service guarantee removal?",
+       "a": "No. Hosts and registrars decide. A good service gathers strong evidence and follows up, but cannot promise every site will go."
+      },
+      {
+       "q": "Is the process the same for .in and .com domains?",
+       "a": "No. .in and .Bharat disputes go under INDRP through NIXI. .com and .net disputes go under the UDRP. Check the current policy before filing."
+      },
+      {
+       "q": "How much does it cost?",
+       "a": "It depends on scope, depth of review, takedown work and reporting. Ask for a written quote and a sample report rather than relying on listed prices."
+      },
+      {
+       "q": "Is every similar website a fake?",
+       "a": "No. Some are resellers or unrelated businesses. Each one should be checked before a complaint is made."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See what we build and automate",
+       "to": "/services"
+      },
+      {
+       "text": "Look at our client work",
+       "to": "/work"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you would like to see how we work across services and projects, start here.",
+     "linkText": "See our work",
+     "href": "https://www.apnaproject.com/work"
+    }
+   ]
+  }
+ ],
+ "date": "20 December 2026",
+ "imageAlt": "A woman sits at a desk by a window in a Pune office with a notebook, looking out thoughtfully while a colleague stands nearby with a cup of tea."
+}

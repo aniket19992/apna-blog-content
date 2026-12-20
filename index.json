@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "brand-protection-monitoring-service",
+   "name": "Brand monitoring service",
+   "title": "Brand Protection Monitoring Service Explained",
+   "excerpt": "What a brand protection monitoring service does, what it cannot control, how takedowns work in India, and what drives the cost.",
+   "section": "Security",
+   "tags": [
+    "brand protection",
+    "monitoring",
+    "fake websites",
+    "takedown",
+    "domains"
+   ],
+   "date": "20 December 2026",
+   "imageAlt": "A woman sits at a desk by a window in a Pune office with a notebook, looking out thoughtfully while a colleague stands nearby with a cup of tea.",
+   "minutes": 7,
+   "publishedAt": "2026-12-20T08:17:54+05:30"
+  },
+  {
    "slug": "linkedin-lead-generation-automation",
    "name": "LinkedIn lead automation",
    "title": "LinkedIn Lead Generation Automation Explained",
