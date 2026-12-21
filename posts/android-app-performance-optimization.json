@@ -1,0 +1,306 @@
+{
+ "name": "Android app performance",
+ "title": "Android App Performance Optimization Explained",
+ "excerpt": "A plain guide to android app performance optimization for business owners: what Google Play measures, how to check it, and what to ask your developer.",
+ "slug": "android-app-performance-optimization",
+ "section": "Infrastructure",
+ "tags": [
+  "Android",
+  "App performance",
+  "Google Play",
+  "Mobile apps",
+  "Android vitals"
+ ],
+ "sections": [
+  {
+   "id": "what-it-means",
+   "title": "What performance means for an Android app",
+   "navLabel": "What it means",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Android app performance optimization sounds like a task for engineers, but the outcome matters to the person who owns the app. A slow app loses patience. A crashing app loses trust. If your customers, staff or field team use an Android app, performance decides whether they keep using it."
+    },
+    {
+     "kind": "paragraph",
+     "text": "In plain terms, performance has four parts. Speed: how quickly the app opens and responds to a tap. Stability: how often it crashes or freezes. Resource use: how much memory, battery and mobile data it consumes. Smoothness: whether scrolling and screen changes feel natural or jerky."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This post explains each part without jargon. It covers what Google Play measures and what it says about discoverability, how you can look at the numbers yourself, what a developer actually does to fix problems, and what to ask for before you pay for the work."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One note on scope. Phones differ a great deal, and an app that feels fine on a new handset can struggle on an older, cheaper one. We could not confirm India-specific figures on how common older or low-memory devices are among your users, so we do not quote any. Your own data is the better guide, and we show where to find it."
+    }
+   ]
+  },
+  {
+   "id": "what-google-measures",
+   "title": "What Google Play measures and why it matters",
+   "navLabel": "What Google measures",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Google Play collects technical quality data under a set of measures called Android vitals. Two of them are the most important for an owner to know: ANRs and crashes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "An ANR, short for Application Not Responding, happens when the app's main thread, the one that draws the screen and handles taps, is blocked for too long. The user sees a frozen screen and a prompt asking whether to wait or close the app. A crash is simpler: the app stops and closes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Google publishes levels it calls bad behavior thresholds. On its Android Developers pages, the overall ANR threshold is at least 0.47% of daily active users experiencing a user-perceived ANR. The overall crash threshold is at least 1.09% of daily active users experiencing a user-perceived crash."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is a second, separate test per phone model. If at least 8% of daily active users on a single device model hit a user-perceived crash or ANR, that model crosses the per-device threshold. Both rules can apply at the same time, so an app can look healthy overall and still be weak on one popular handset."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The official wording matters here. The pages say an app at or above these levels is likely to be less discoverable on Google Play. For the per-device case, the app is likely less discoverable on those devices, and a warning may appear on the store listing. Google says likely, not certain, and we would not describe it as an automatic ranking drop. Some websites do, but that is stronger than Google's own words."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The existing core vitals are assessed over a 28-day window, according to Google's Play Console help. That means a fix today shows up in the numbers gradually, not overnight."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Google has also announced that memory usage will become a core vital from February 2027, based on the 90th percentile over 28 days. It is upcoming, not in force yet. The Android vitals page describes a rolling 7-day window for memory, so the two Google pages differ on the window. Check both when the time comes. If your app is memory hungry, it is worth looking at before that date."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Thresholds can change, so read the live numbers in your own Play Console rather than trusting any article, including this one."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure whether your app has a performance problem or what to fix first? Book a free consultation call and we will talk through what you are seeing, with no cost and no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "check-your-app",
+   "title": "How to check your app without a developer",
+   "navLabel": "Check your app",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "You do not need to read code to get a first view. If you have access to the Google Play Console for your app, the Android vitals area shows crash and ANR rates, and you can look at them by device model. Menu names change from time to time, so look for the quality or vitals section in the current version."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Open the vitals for your app",
+       "text": "Find the crash rate and the ANR rate. Compare them with the thresholds above, and note whether they are close to or past them."
+      },
+      {
+       "title": "Look at the device breakdown",
+       "text": "See which phone models have the worst numbers. A single model with a high rate points to a device-specific problem, often memory or an older Android version."
+      },
+      {
+       "title": "Read the reviews",
+       "text": "Search recent reviews for words like slow, hangs, crashes, battery and data. Users describe symptoms in their own words, and patterns show up quickly."
+      },
+      {
+       "title": "Try the app on a modest phone",
+       "text": "Borrow an older, cheaper handset and use the app on mobile data, not office Wi-Fi. Time how long it takes to open and to finish your most important task."
+      },
+      {
+       "title": "Write down what you find",
+       "text": "A short list of slow screens, crash reports and affected devices makes any conversation with a developer faster and cheaper."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If your app has no crash reporting beyond what Play provides, ask your developer to add it. Firebase Performance Monitoring is one commonly used tool for production data, but check its current pricing and limits before committing, as we could not confirm them."
+    }
+   ]
+  },
+  {
+   "id": "what-developers-do",
+   "title": "What a developer actually does to fix it",
+   "navLabel": "What developers do",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Good optimization work follows a sequence. The mistake we see recommended too often in generic articles is a long list of tweaks applied without measuring first. Measure, fix the biggest cause, then measure again."
+    },
+    {
+     "kind": "diagram",
+     "title": "A sensible optimization sequence",
+     "steps": [
+      "Measure with real data",
+      "Find the biggest cause",
+      "Fix one thing at a time",
+      "Test on older phones",
+      "Release and watch the vitals"
+     ]
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Move heavy work off the main thread",
+       "text": "Google names a blocked main thread as the cause of ANRs, so keeping slow work such as file reading, database calls and network requests away from it is the main fix. The right tools for background work change over time, so ask your developer which current Android approach they use rather than accepting older advice."
+      },
+      {
+       "title": "Profile before guessing",
+       "text": "Android Studio includes a Profiler that measures CPU, memory, network and battery use. It shows where time and memory actually go. Screen names inside Android Studio change between versions, so your developer will use whatever the current version offers."
+      },
+      {
+       "title": "Find memory problems",
+       "text": "Apps that hold on to memory they no longer need can slow down and eventually crash, especially on phones with little memory. Developers commonly use a tool called LeakCanary during testing to catch such leaks."
+      },
+      {
+       "title": "Improve start-up time",
+       "text": "The first few seconds set the impression. Developers often look at what the app loads before showing the first screen and defer what is not needed. Tools such as Baseline Profiles and Macrobenchmark are commonly used for this, though you should ask your developer to explain their choice."
+      },
+      {
+       "title": "Reduce data and battery use",
+       "text": "Fewer and smaller network calls help on slow connections and on limited data plans. Avoiding constant background activity helps battery life."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Not every fix is inside the app. A slow server or a heavy API response can make the app feel slow even when the Android code is fine. If screens wait a long time for data, the problem may be on the backend, and the fix lives there."
+    }
+   ]
+  },
+  {
+   "id": "ask-your-vendor",
+   "title": "What to ask before you pay for optimization",
+   "navLabel": "Ask your vendor",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Performance work is easy to oversell, so ask for specifics. A vendor who cannot say what they will measure and how you will see the result is selling effort, not outcomes."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "They promise to fix your Play visibility or ranking. Google describes discoverability in terms of likely effects, and no vendor controls that.",
+      "They quote a fixed price without looking at the app or the data. Cost depends on app size, number of screens and the age of the codebase.",
+      "They start changing code before measuring anything.",
+      "They only test on new, high-end phones.",
+      "They give no before-and-after numbers from Play Console or a monitoring tool.",
+      "They cannot explain in plain words what the main cause of the problem is."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Better questions: Which screens or devices are worst, and how do you know? What will you measure before and after? How long until the Play vitals reflect the change, given the 28-day window? What do you need from us, such as Console access? Will you test on low-end phones?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "We would not quote a price or timeline here, because honest numbers depend on the app. Ask for a scoped quote after someone has looked at your vitals and a sample of the code."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How to reduce web app loading time, the web side of the same problem",
+       "to": "/blogs/how-to-reduce-web-app-loading-time"
+      },
+      {
+       "text": "How API integration works, useful when the backend is the slow part",
+       "to": "/blogs/how-api-integration-works"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "keep-it-healthy",
+   "title": "Keeping the app healthy after the fix",
+   "navLabel": "Keep it healthy",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Performance is not a one-time job. Every new feature adds code, images and network calls, and each can slow things down. A few habits keep the problem from returning."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Look at the Play Console vitals once a month, and again after each release. Ask your developer to test new versions on at least one older phone. Keep a short list of your app's most important tasks, such as logging in, searching, paying or submitting a form, and time them now and then."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be careful about promising yourself better reviews or lower churn as a result. It is a reasonable expectation that a faster, steadier app pleases users, but we know of no source that measures how much, so treat it as a hope to verify with your own numbers."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you are planning a new app, build these checks in from the start. It costs far less to test on modest phones during development than to repair a reputation afterward."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "What is a good crash rate for an Android app?",
+       "a": "Google's bad behavior threshold for crashes is at least 1.09% of daily active users overall, and at least 8% on a single device model. Lower is better, and you should confirm the live numbers in your Play Console."
+      },
+      {
+       "q": "Will Google lower my app's ranking if it crashes a lot?",
+       "a": "Google's own pages say an app above the thresholds is likely to be less discoverable, and a warning may appear on the store listing for affected devices. It does not describe a fixed penalty, so we would not promise or fear a specific ranking change."
+      },
+      {
+       "q": "How long until improvements show in Play Console?",
+       "a": "The existing core vitals are assessed over a 28-day window, so expect the numbers to move gradually after a fixed release reaches your users."
+      },
+      {
+       "q": "Can I check app performance myself?",
+       "a": "Yes, to a point. Look at the vitals in Play Console, check which phone models are worst, read recent reviews, and try the app on an older phone over mobile data. A developer can then dig into causes."
+      },
+      {
+       "q": "How much does optimization cost?",
+       "a": "It depends on the size of the app, the number of screens and how old the codebase is. Ask for a scoped quote after the vendor has seen your vitals."
+      },
+      {
+       "q": "Is memory going to matter more?",
+       "a": "Google has said memory usage becomes a core vital from February 2027. It is not in force yet, so check the current Google pages for the exact window and thresholds."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "next-steps",
+   "title": "Where to go from here",
+   "navLabel": "Next steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Start with the numbers you already have. Open your Play Console, note the crash and ANR rates and the worst device models, and try the app on an older phone. That alone will tell you whether you have a real problem or a few rough edges."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you need help, we design, build and automate software, and the person who scopes the work is the person who builds it. Our services page lists what we do, and our work page shows what we have built."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services, from app builds to scaling and securing them",
+       "to": "/services"
+      },
+      {
+       "text": "Examples of products and websites we have built",
+       "to": "/work"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See the kinds of software we build and the services we offer, then decide what help you need.",
+     "linkText": "View our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "21 December 2026",
+ "imageAlt": "A woman and a colleague in a small Pune office discuss work over a notebook and a cup of tea, with a phone resting face down on the desk."
+}

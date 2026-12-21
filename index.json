@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "android-app-performance-optimization",
+   "name": "Android app performance",
+   "title": "Android App Performance Optimization Explained",
+   "excerpt": "A plain guide to android app performance optimization for business owners: what Google Play measures, how to check it, and what to ask your developer.",
+   "section": "Infrastructure",
+   "tags": [
+    "Android",
+    "App performance",
+    "Google Play",
+    "Mobile apps",
+    "Android vitals"
+   ],
+   "date": "21 December 2026",
+   "imageAlt": "A woman and a colleague in a small Pune office discuss work over a notebook and a cup of tea, with a phone resting face down on the desk.",
+   "minutes": 10,
+   "publishedAt": "2026-12-21T08:20:15+05:30"
+  },
+  {
    "slug": "how-api-integration-works",
    "name": "API integration",
    "title": "How API Integration Works: A Plain Guide",
