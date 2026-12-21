@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "data-pipeline-management-tools",
+   "name": "Data pipeline tools",
+   "title": "Data Pipeline Management Tools: A Plain Guide",
+   "excerpt": "A plain guide to data pipeline management tools for business owners: the jobs they do, how they are billed, who maintains them, and what to ask first.",
+   "section": "Data",
+   "tags": [
+    "data pipeline",
+    "data integration",
+    "orchestration",
+    "ETL",
+    "DPDP"
+   ],
+   "date": "21 December 2026",
+   "imageAlt": "Two colleagues sit together at a desk in a bright Indian office, discussing a plan in front of a whiteboard covered with drawn boxes and arrows.",
+   "minutes": 7,
+   "publishedAt": "2026-12-21T17:07:17+05:30"
+  },
+  {
    "slug": "android-app-performance-optimization",
    "name": "Android app performance",
    "title": "Android App Performance Optimization Explained",
