@@ -1,0 +1,271 @@
+{
+ "name": "Cloud deployment models",
+ "title": "Cloud Deployment Models: A Plain Guide",
+ "excerpt": "Public, private, community and hybrid cloud explained for business owners, with a simple way to choose and the Indian rules worth checking first.",
+ "slug": "cloud-deployment-models",
+ "section": "Infrastructure",
+ "tags": [
+  "cloud deployment models",
+  "public cloud",
+  "private cloud",
+  "hybrid cloud",
+  "DPDP",
+  "CERT-In"
+ ],
+ "sections": [
+  {
+   "id": "what-they-are",
+   "title": "What cloud deployment models are",
+   "navLabel": "What they are",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Cloud deployment models describe who owns and uses the computing resources behind your software, and where they sit. NIST, the US standards body, recognises four: public, private, community and hybrid. That definition dates from 2011 and is still the standard reference, so you can check it on the NIST website (csrc.nist.gov) if you want the original wording."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Before the definitions, here is the point most pages skip. Most small and mid-sized businesses do not pick a deployment model and build it. They buy a public cloud service or a SaaS product, and the model comes with it. The real decisions are usually smaller: which provider, which region, who holds the admin access, and what you must keep for legal reasons."
+    },
+    {
+     "kind": "paragraph",
+     "text": "You will also see lists with six or more models. Terms such as hosted private cloud or sovereign cloud are industry labels, not NIST models. They can be useful descriptions, but they are variations on the four below."
+    }
+   ]
+  },
+  {
+   "id": "the-four-models",
+   "title": "The four models in plain words",
+   "navLabel": "Four models",
+   "blocks": [
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Public cloud",
+       "text": "Made available to the general public or a large industry group, and owned by a provider that sells cloud services. You rent a share of its resources. Many customers use the same underlying platform, kept separate by the provider."
+      },
+      {
+       "title": "Private cloud",
+       "text": "Operated solely for one organisation. It may sit on your premises or off them, and it may be owned, managed or hosted by a third party. It does not have to be in your own office."
+      },
+      {
+       "title": "Community cloud",
+       "text": "Shared by several organisations with common concerns, such as a group of institutions in the same sector. It is the least common of the four for ordinary businesses."
+      },
+      {
+       "title": "Hybrid cloud",
+       "text": "Two or more clouds that stay distinct but are linked by technology that lets data and applications move between them. A typical case is a private system for sensitive records and a public cloud for a website or reporting."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "One confusion is worth clearing up. Hybrid and multi-cloud are not the same thing. Hybrid mixes private or on-premises systems with public cloud. Multi-cloud means using more than one public provider. A business can be one, the other, or both."
+    },
+    {
+     "kind": "cta",
+     "text": "If you are unsure which model fits your business, we offer a free consultation call to talk through your situation, at no cost and with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "myths",
+   "title": "Three common beliefs to treat carefully",
+   "navLabel": "Common myths",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Private cloud is the most secure. This is often assumed, but it is disputed. Security depends on how a system is configured, patched, monitored and accessed. A well-run public cloud setup can be stronger than a neglected private server."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Private cloud must sit in your own office. It does not. A provider can host a private cloud for you, which removes the burden of running hardware while keeping the environment dedicated to your organisation."
+    },
+    {
+     "kind": "paragraph",
+     "text": "All business data must stay in India. This is overstated. The DPDP Rules, 2025 were notified in November 2025, and as described in current commentary, the law has no blanket localisation rule: personal data can generally leave India unless the government restricts it. Specific sector rules and CERT-In requirements can still apply in particular cases, which is why a check is needed rather than an assumption either way."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We would also leave out any claim that public cloud is always the cheapest. Cost depends on how much you use, how the system is designed and what support you need. Ask for an estimate based on your own workload."
+    }
+   ]
+  },
+  {
+   "id": "indian-rules",
+   "title": "Indian rules to check before you choose",
+   "navLabel": "Indian rules",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "This is general information, not legal advice. Confirm the details with your lawyer or the official texts."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "DPDP Act and Rules",
+       "text": "If you store customer personal data with a cloud provider, you remain the accountable party, called the data fiduciary. The provider does not take that responsibility away. Core obligations are described as applying from 13 May 2027, so confirm the timeline in the official gazette."
+      },
+      {
+       "title": "CERT-In Directions, 2022",
+       "text": "These require ICT system logs to be kept for a rolling 180 days within India, and incidents to be reported within six hours. Ask whether this covers your setup, especially if you only use SaaS tools, and check the directions or CERT-In's FAQ."
+      },
+      {
+       "title": "MeitY empanelment",
+       "text": "MeitY empanels cloud providers after an STQC audit. It is mainly relevant for government and public sector buyers. If it matters to you, check each provider's current status on the official portal, ambud.meity.gov.in."
+      },
+      {
+       "title": "Sector rules",
+       "text": "Banks, payment companies and healthcare firms may have extra rules on where and how data is stored. For payment data, confirm the current position on rbi.org.in."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how-to-choose",
+   "title": "How to choose for your business",
+   "navLabel": "How to choose",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "We would approach this as a short series of questions, not a technology contest. The aim is to find the simplest model that meets your legal and business needs."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "List what you store",
+       "text": "Write down the kinds of data you hold: customer details, payment information, health records, staff files. Mark which are personal data."
+      },
+      {
+       "title": "Note the rules that apply",
+       "text": "Check DPDP, CERT-In and any sector regulator for your industry. Put the answers in one page that your provider can respond to."
+      },
+      {
+       "title": "Start with public cloud or SaaS",
+       "text": "For most businesses this is the sensible default. Move to private or hybrid only when a rule, a contract or a real technical need calls for it."
+      },
+      {
+       "title": "Decide who has access",
+       "text": "Name who holds admin accounts, how access is removed when staff leave, and who gets alerted when something goes wrong."
+      },
+      {
+       "title": "Plan for exit",
+       "text": "Ask how you would export your data and move elsewhere. A model that traps your data is a risk whichever name it carries."
+      }
+     ]
+    },
+    {
+     "kind": "diagram",
+     "title": "A simple decision path",
+     "steps": [
+      "List the data you hold",
+      "Check legal and sector rules",
+      "Default to public cloud or SaaS",
+      "Add private or hybrid only if needed",
+      "Review access and exit plan"
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Compare two hosting platforms for a Next.js site",
+       "to": "/blogs/vercel-vs-cloudflare-pages-for-nextjs"
+      },
+      {
+       "text": "See how a custom web app is built",
+       "to": "/blogs/custom-web-application-development-process"
+      },
+      {
+       "text": "Our services, including deployments and architecture",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "when-to-ask-for-help",
+   "title": "Signs you need a second opinion",
+   "navLabel": "When to get help",
+   "blocks": [
+    {
+     "kind": "signs",
+     "items": [
+      "You cannot say which region your customer data is stored in.",
+      "Nobody on your team owns cloud access, backups or logs.",
+      "A client or regulator has asked where your data sits and you had no ready answer.",
+      "You run a mix of old servers and cloud tools with no clear plan for either.",
+      "Your monthly cloud bill is rising and nobody can explain why."
+     ]
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Which cloud deployment model suits a small business?",
+       "a": "Usually public cloud or SaaS, because it needs no hardware and is quick to start. Move to private or hybrid only when a regulation, contract or technical need requires it."
+      },
+      {
+       "q": "Is private cloud safer than public cloud?",
+       "a": "Not automatically. Security depends on how the environment is configured, monitored and managed, not on the model name."
+      },
+      {
+       "q": "Do I have to keep my data in India?",
+       "a": "There is no blanket rule under DPDP as commonly described, but CERT-In log requirements and sector rules can apply in specific cases. Check the official texts or ask a lawyer for your situation."
+      },
+      {
+       "q": "What is the difference between hybrid and multi-cloud?",
+       "a": "Hybrid links private or on-premises systems with public cloud. Multi-cloud uses more than one public cloud provider."
+      },
+      {
+       "q": "Does MeitY empanelment matter for my business?",
+       "a": "It is mainly relevant if you sell to government or public sector bodies. Check a provider's current status on the official MeitY portal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "next-steps",
+   "title": "Where to go from here",
+   "navLabel": "Next steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The four cloud deployment models are a useful vocabulary, but the choice that matters is practical: what data you hold, which rules apply, who can access it and how easily you could leave. Write those answers down first, and the model usually becomes clear."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Prices, regions and certifications change, so check each provider's current terms before you commit. Treat any single-model recommendation, including ours, as a starting point to test against your own needs."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the work we have delivered",
+       "to": "/work"
+      },
+      {
+       "text": "How API integration connects your systems",
+       "to": "/blogs/how-api-integration-works"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "We design, build and deploy software for businesses, including technical architecture and deployments. Have a look at what we offer.",
+     "linkText": "Explore our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "22 December 2026",
+ "imageAlt": "Two office colleagues stand by a window in a small Pune office, discussing a neatly cabled server rack beside them."
+}

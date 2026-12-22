@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "cloud-deployment-models",
+   "name": "Cloud deployment models",
+   "title": "Cloud Deployment Models: A Plain Guide",
+   "excerpt": "Public, private, community and hybrid cloud explained for business owners, with a simple way to choose and the Indian rules worth checking first.",
+   "section": "Infrastructure",
+   "tags": [
+    "cloud deployment models",
+    "public cloud",
+    "private cloud",
+    "hybrid cloud",
+    "DPDP",
+    "CERT-In"
+   ],
+   "date": "22 December 2026",
+   "imageAlt": "Two office colleagues stand by a window in a small Pune office, discussing a neatly cabled server rack beside them.",
+   "minutes": 7,
+   "publishedAt": "2026-12-22T17:11:24+05:30"
+  },
+  {
    "slug": "reporting-automation-best-practices",
    "name": "Reporting automation",
    "title": "Reporting Automation Best Practices: 8 Rules",
