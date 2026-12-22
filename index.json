@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "reporting-automation-best-practices",
+   "name": "Reporting automation",
+   "title": "Reporting Automation Best Practices: 8 Rules",
+   "excerpt": "Eight plain reporting automation best practices for Indian business owners: what to automate first, who owns the numbers, and how to keep them right.",
+   "section": "Automation",
+   "tags": [
+    "reporting automation",
+    "dashboards",
+    "data quality",
+    "GST e-invoice",
+    "business automation"
+   ],
+   "date": "22 December 2026",
+   "imageAlt": "Two colleagues in a bright Pune office review a handwritten whiteboard together, one pointing at a line while the other looks on beside a desk with a printed ledger.",
+   "minutes": 7,
+   "publishedAt": "2026-12-22T08:17:40+05:30"
+  },
+  {
    "slug": "data-pipeline-management-tools",
    "name": "Data pipeline tools",
    "title": "Data Pipeline Management Tools: A Plain Guide",

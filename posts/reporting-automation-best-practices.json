@@ -1,0 +1,262 @@
+{
+ "name": "Reporting automation",
+ "title": "Reporting Automation Best Practices: 8 Rules",
+ "excerpt": "Eight plain reporting automation best practices for Indian business owners: what to automate first, who owns the numbers, and how to keep them right.",
+ "slug": "reporting-automation-best-practices",
+ "section": "Automation",
+ "tags": [
+  "reporting automation",
+  "dashboards",
+  "data quality",
+  "GST e-invoice",
+  "business automation"
+ ],
+ "sections": [
+  {
+   "id": "why-rules-matter",
+   "title": "Why reporting automation needs rules",
+   "navLabel": "Why rules",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many owners want to stop spending the first week of every month copying numbers into a sheet. That is a fair goal. But reporting automation best practices matter more than the tool you pick, because automation does one thing very well. It repeats what you already have, faster and on schedule."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If your source data is messy or two people define \"revenue\" differently, an automated report will publish that confusion every Monday morning. Some vendor blogs claim automated reporting eliminates errors. We think that is overstated. Automation copies bad inputs faster, so the care has to go in before you automate."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Below are eight practices we recommend to a small or mid-sized firm. They are general advice, not a promise of any saving. We have kept them in the order you would usually act on them."
+    }
+   ]
+  },
+  {
+   "id": "eight-practices",
+   "title": "Eight practices that keep automated reports right",
+   "navLabel": "Eight practices",
+   "blocks": [
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "1. Start from decisions, not data",
+       "text": "List the decisions someone takes every week or month: who to chase for payment, which product to restock, which campaign to stop. Build the report around those. A useful rule is to keep the main screen to a handful of numbers, roughly five to nine. Everything else can sit one click away."
+      },
+      {
+       "title": "2. Pick one report and one audience first",
+       "text": "Do not try to automate every report in the business at once. Choose the one that eats the most time or causes the most arguments, and a single audience such as the owner or the sales head. Get that right, then copy the pattern."
+      },
+      {
+       "title": "3. Clean the source data before you automate",
+       "text": "Check for duplicate customers, blank fields, mixed date formats and products with three different names. Fix the source or fix the rules that read from it. Automating on top of a mess just makes the mess regular."
+      },
+      {
+       "title": "4. Give every metric one owner",
+       "text": "Each number needs a named person who approves any change to its definition. When \"active customer\" changes from 30 days to 60 days, that should be a decision someone signs off, not a quiet edit inside a formula."
+      },
+      {
+       "title": "5. Validate before you publish",
+       "text": "Add checks that run before the report goes out. Do the totals match the accounting system? Is any value impossible, such as negative stock or a sale dated next year? If the checks fail, the report should stop and tell someone, not send itself anyway."
+      },
+      {
+       "title": "6. Alert when a feed fails",
+       "text": "The most dangerous report is one that looks fine but runs on yesterday's data because a connection broke. Set an alert for failed or empty data pulls so stale numbers are never passed on silently."
+      },
+      {
+       "title": "7. Keep history and an audit trail",
+       "text": "Record what ran, when, and on which data. When a partner asks why last month's figure changed, you want to answer from a log, not from memory."
+      },
+      {
+       "title": "8. Automate assembly and delivery, keep people on decisions",
+       "text": "Let the system collect, calculate, format and send. Keep humans on the exceptions: the unusual drop, the late payer, the number that looks off. That is where judgement is worth paying for."
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure which tier fits your reports? Tell us what you produce every month and who reads it, and we will talk it through on a free consultation call, with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "build-order",
+   "title": "The order to build in",
+   "navLabel": "Build order",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The practices above are easier to apply if you follow a fixed order. Teams that skip straight to a polished dashboard tend to discover data problems after everyone has already seen the wrong numbers."
+    },
+    {
+     "kind": "diagram",
+     "title": "A sensible build order for one report",
+     "steps": [
+      "Name the decision it supports",
+      "Agree metric definitions and owners",
+      "Clean and connect the source data",
+      "Add validation and failure alerts",
+      "Automate delivery and logging",
+      "Review with the audience after a month"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Notice that delivery comes late. The first half of the work is agreement and data hygiene, and that is mostly conversation, not code. It is also the half that decides whether people trust the report."
+    }
+   ]
+  },
+  {
+   "id": "tool-choice",
+   "title": "Buy, build or hire: choosing the simplest tier",
+   "navLabel": "Choosing a tier",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A common mistake is jumping to a custom build when the accounting or CRM software you already pay for has scheduled reports. We suggest working up through three tiers and stopping at the first one that does the job."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Built-in reports",
+       "text": "Most accounting, CRM and e-commerce tools can email a saved report on a schedule. Free to try, quick to set up, limited when you need to combine two systems."
+      },
+      {
+       "title": "A BI tool",
+       "text": "A tool such as Power BI can join data from several sources into one dashboard with scheduled refresh. Refresh limits and licence terms depend on your plan, so check Microsoft's current pages before you commit."
+      },
+      {
+       "title": "A custom build",
+       "text": "Worth considering when your data sits in odd places, your rules are specific, or you want reports inside your own admin panel. It costs more up front and needs someone to maintain it."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you do want help, ask who will scope the work and who will build it. At Apna Project the person who scopes the work is the person who builds it, which keeps the definitions you agree on from getting lost along the way."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Automating Reports with Power BI: A Plain Guide",
+       "to": "/blogs/automating-reports-with-power-bi"
+      },
+      {
+       "text": "How to Automate Repetitive Business Tasks",
+       "to": "/blogs/how-to-automate-repetitive-business-tasks"
+      },
+      {
+       "text": "Our services",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gst-reporting",
+   "title": "Reporting that has a deadline: GST e-invoices",
+   "navLabel": "GST e-invoicing",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Some reporting is not optional. If your business has to generate e-invoices, the reporting side has a clock on it, and automation can help you meet it. Please treat what follows as a pointer, not tax advice, and confirm everything with your accountant and the GST portal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "According to a GSTN advisory, effective 1 April 2025, businesses with annual aggregate turnover of Rs 10 crore or more must report e-invoices to the Invoice Registration Portal within 30 days of the invoice date, and older invoices are rejected. Secondary sources describe the Rs 5 crore e-invoicing threshold as dating from 1 August 2023. Rules like these can change, so check the portal for the current position."
+    },
+    {
+     "kind": "paragraph",
+     "text": "There is a practical reason to care. Secondary sources note that an invoice without a valid IRN is not a valid tax invoice, which can stop your buyer from claiming input tax credit on it. A simple automated check that lists invoices still unreported, say every week, is the kind of exception report that earns its place. For penalties, do not rely on blog posts. Read the portal or ask your tax adviser."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Invoices are raised in one system and reported from another by hand",
+      "Nobody can say how many invoices are still waiting to be reported",
+      "Corrections are made after month-end with no record of what changed",
+      "Your accountant asks for the same export every month"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If two or more of these sound familiar, an exceptions report for unreported invoices is a good first project."
+    }
+   ]
+  },
+  {
+   "id": "mistakes-next-steps",
+   "title": "Mistakes to avoid and where to go next",
+   "navLabel": "Mistakes and next steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Three mistakes come up again and again in advice on this topic. First, building a dashboard with thirty charts that nobody opens. Second, leaving definitions in one person's head. Third, treating the report as finished once it sends. Reports need a short review each quarter: is anyone using this, and does it still answer a decision?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be wary of big promises, too. Claims about percentages of teams reaching advanced reporting or payback within a few months come without a source we can check, so we leave them out. Your own baseline is better evidence: note how many hours the report takes today, and compare after a quarter."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Which report should I automate first?",
+       "a": "The one that takes the most time or causes the most disagreement, for a single audience. A monthly sales or collections report is a common choice."
+      },
+      {
+       "q": "Do I need a BI tool or can I use spreadsheets?",
+       "a": "Start with what you have. If scheduled reports in your accounting or CRM software cover the need, stop there. Move to a BI tool when you must combine several sources."
+      },
+      {
+       "q": "How do I know an automated report is correct?",
+       "a": "Add validation checks, such as totals matching your accounts and no impossible values, and stop publishing when they fail. Keep a log of each run."
+      },
+      {
+       "q": "Who should own a metric?",
+       "a": "One named person who approves any change to its definition. Without that, numbers drift and meetings turn into arguments about whose figure is right."
+      },
+      {
+       "q": "Does automation remove errors?",
+       "a": "No. It repeats whatever is in the source data, so clean the data and add checks first."
+      },
+      {
+       "q": "Do GST e-invoice rules affect my reporting?",
+       "a": "They can, depending on your turnover. Check the current GST portal and speak to your tax adviser for your case."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the work we have shown",
+       "to": "/work"
+      },
+      {
+       "text": "ERP Integration Best Practices: 8 Rules for Owners",
+       "to": "/blogs/erp-integration-best-practices"
+      },
+      {
+       "text": "Data Pipeline Management Tools: A Plain Guide",
+       "to": "/blogs/data-pipeline-management-tools"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "We build and automate software, including Power BI and workflow automation. See the full list of what we do.",
+     "linkText": "Explore our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "22 December 2026",
+ "imageAlt": "Two colleagues in a bright Pune office review a handwritten whiteboard together, one pointing at a line while the other looks on beside a desk with a printed ledger."
+}
