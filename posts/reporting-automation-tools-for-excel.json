@@ -1,0 +1,250 @@
+{
+ "name": "Excel reporting automation",
+ "title": "Reporting Automation Tools for Excel: 6 Options",
+ "excerpt": "Six ways to automate Excel reports, from Power Query to Power BI, with what each one needs, where it breaks and when to ask for help.",
+ "slug": "reporting-automation-tools-for-excel",
+ "section": "Automation",
+ "tags": [
+  "Excel",
+  "reporting automation",
+  "Power Query",
+  "Power Automate",
+  "Power BI"
+ ],
+ "sections": [
+  {
+   "id": "before-you-pick",
+   "title": "Before you pick a tool",
+   "navLabel": "Before you pick",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If someone in your team spends the first two days of every month copying numbers into the same Excel file, you are looking for reporting automation tools for Excel. The good news is that several options exist, and some are already inside the Microsoft 365 plan you pay for. The less good news is that most articles on this topic are written for analysts. They show formulas and scripts, but skip the questions that decide whether the tool will actually save you time."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This list covers six options in plain language. For each one we say what it does, what it quietly needs, and where it tends to disappoint. Prices and limits change often, so we do not quote amounts. Check Microsoft's current pages, and remember that Indian prices are usually quoted without GST."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One warning first. The claim that Excel reports run themselves is only partly true. Some tools need the file to be open, and the step of sending the report to people usually sits outside Excel. Keep that in mind as you read."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The same report is rebuilt by hand every week or month.",
+      "Numbers differ between two people's copies of the file.",
+      "Only one person knows how the report is made.",
+      "The report is late because someone was on leave.",
+      "Data is copied from emails, exports or other software before it reaches Excel."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-six-options",
+   "title": "Six options, from simple to heavy",
+   "navLabel": "The six options",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "We have ordered these by effort, not by quality. The simplest option is often the right one for a small team."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "1. Excel formulas and PivotTables",
+       "text": "Before adding any tool, check whether the report can be a PivotTable on a clean data sheet. Paste new data in, refresh, done. It is free and everyone understands it. It breaks when the data arrives in different layouts each time."
+      },
+      {
+       "title": "2. Power Query inside Excel",
+       "text": "Power Query pulls data from files, folders and databases, cleans it the same way every time, and loads it into a table. It can refresh when the file opens or at a set interval. The catch is that this happens only while Excel has the file open. A closed file stays as it was."
+      },
+      {
+       "title": "3. Office Scripts with Power Automate",
+       "text": "This is the route for running things with the file closed. It needs a business Microsoft 365 plan. Power Automate can read and update rows in an Excel Table kept in OneDrive for Business or SharePoint, and it can then email the result. It is more technical than the first two, and someone must own it."
+      },
+      {
+       "title": "4. Power BI",
+       "text": "Power BI moves the report out of Excel into a dashboard that refreshes on a schedule. It is priced per user, in dollars on most published lists, and plans differ in model size and refreshes per day. Check Microsoft's current page for the plan and the rupee cost, plus GST."
+      },
+      {
+       "title": "5. Copilot in Microsoft 365",
+       "text": "Copilot can help people build formulas, summaries and charts faster. It is an assistant for the person, not a scheduled report. Its India price has been quoted differently by different sites, so check Microsoft India's page directly."
+      },
+      {
+       "title": "6. A custom-built reporting setup",
+       "text": "When data lives in several systems, or the report must go to customers or branches, a small custom tool can collect, calculate and send the report without anyone opening Excel. It costs more upfront and suits repeated, high-stakes reports."
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure which of these six fits your reports? Talk it through with us on a free consultation call. It is a first conversation about your problem, with no cost and no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "traps-to-know",
+   "title": "Traps that catch first-time buyers",
+   "navLabel": "Common traps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Most disappointment comes from limits nobody mentioned at the start. These are the ones we would ask about before you commit."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Is the file open or closed?",
+       "text": "Power Query refresh needs Excel open. If your plan is that the report appears overnight, you need a different route, such as Power Automate or Power BI."
+      },
+      {
+       "title": "Does the flow skip rows quietly?",
+       "text": "The Power Automate action that lists rows in a table returns only 256 rows unless pagination is turned on, and rows beyond that are skipped without an error. Sources disagree on the higher caps, so check Microsoft Learn for the current figure. Always compare the row count in the report with the source."
+      },
+      {
+       "title": "Does the refresh really refresh?",
+       "text": "Sources dispute whether Power Automate can refresh Power Query. One says the run may report success without updating the data for many data sources. Test with a known change in the source and see whether it arrives."
+      },
+      {
+       "title": "Who needs a licence?",
+       "text": "Licences are often per person, and flow allowances can depend on the owner's licence. Count everyone who will build, view or receive."
+      },
+      {
+       "title": "Who sends the report?",
+       "text": "Even a perfectly refreshed file still has to reach people. Decide whether that is an email, a shared folder or a WhatsApp message, and automate that step too."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how-to-choose",
+   "title": "How to choose without over-buying",
+   "navLabel": "How to choose",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A common mistake is buying the biggest tool because the report feels important. We recommend working backwards from the report itself. Write down who reads it, how often, where each number comes from, and what happens if it is wrong or late."
+    },
+    {
+     "kind": "diagram",
+     "title": "A sensible order for choosing",
+     "steps": [
+      "List every report and its readers",
+      "Mark where data comes from",
+      "Fix the data layout first",
+      "Try Power Query or PivotTables",
+      "Move up only if a real limit appears"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fixing the data layout deserves emphasis. Teams that skip it tend to automate a messy process and get messy reports faster. If three branches send files in three formats, agree on one template before any tool is chosen."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Eight rules for reports that stay reliable",
+       "to": "/blogs/reporting-automation-best-practices"
+      },
+      {
+       "text": "Moving reports into Power BI, explained plainly",
+       "to": "/blogs/automating-reports-with-power-bi"
+      },
+      {
+       "text": "What business automation can cost",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "who-should-own-it",
+   "title": "Who should own the setup",
+   "navLabel": "Who owns it",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Automation that only one person understands is just a new kind of key-person risk. Whoever builds the setup, we recommend three habits. Keep a one-page note of where the data comes from and what each step does. Keep the original source data untouched, so the report can be rebuilt. And name one person who checks the output each cycle, at least for the first few months."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For simple Power Query and PivotTable work, a capable member of your team can often do it after a short learning period. For flows, scripts, several data sources or reports that go outside the company, a developer is usually worth it, because the failure points are less visible. A flow that stops quietly, a file locked by a previous run, or a licence that lapses will not announce itself."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you hire help, ask these things: what happens when the source changes its format, who gets alerted when a run fails, which licences are needed and who pays for them, and whether you will own the files and accounts afterwards. Our approach is that the person who scopes the work is the person who builds it, so the questions you ask get answered by the one doing the job."
+    }
+   ]
+  },
+  {
+   "id": "faq-and-next-steps",
+   "title": "Questions owners ask, and where to go next",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Can Excel send a report by itself?",
+       "a": "Not on its own. Excel can refresh data, but sending usually needs Power Automate, a script or another tool outside the file. A business Microsoft 365 plan is needed for the closed-file route."
+      },
+      {
+       "q": "Do I need Power BI instead of Excel?",
+       "a": "Not always. If the report is a table or a few charts read by a handful of people, Excel with Power Query may be enough. Power BI makes sense when many people need a live dashboard."
+      },
+      {
+       "q": "Why is my automated report missing some rows?",
+       "a": "A common cause is a Power Automate action that returns only 256 rows unless pagination is on. Turn it on, check the current limits on Microsoft Learn, and compare row counts with the source."
+      },
+      {
+       "q": "Are the prices in rupees?",
+       "a": "Many published prices are in dollars, and Indian prices are usually quoted without GST. Check Microsoft's India page for the current rate and confirm the tax treatment with your accountant."
+      },
+      {
+       "q": "Can a custom tool replace Excel completely?",
+       "a": "It can, for reports that come from several systems or go to customers. Many teams keep Excel for analysis and let a tool handle collecting and sending."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Start small. Pick the one report that eats the most time, fix its data layout, and try the simplest tool that removes the manual steps. Move up the list only when you hit a limit you can name."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See our services",
+       "to": "/services"
+      },
+      {
+       "text": "Browse our work",
+       "to": "/work"
+      },
+      {
+       "text": "Automate other repetitive tasks in your business",
+       "to": "/blogs/how-to-automate-repetitive-business-tasks"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you want to see what we build and automate for businesses, start with our services.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "23 December 2026",
+ "imageAlt": "A woman and a colleague review a printed sales report together at a desk in a small office, with a laptop turned away from view."
+}

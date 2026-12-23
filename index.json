@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "reporting-automation-tools-for-excel",
+   "name": "Excel reporting automation",
+   "title": "Reporting Automation Tools for Excel: 6 Options",
+   "excerpt": "Six ways to automate Excel reports, from Power Query to Power BI, with what each one needs, where it breaks and when to ask for help.",
+   "section": "Automation",
+   "tags": [
+    "Excel",
+    "reporting automation",
+    "Power Query",
+    "Power Automate",
+    "Power BI"
+   ],
+   "date": "23 December 2026",
+   "imageAlt": "A woman and a colleague review a printed sales report together at a desk in a small office, with a laptop turned away from view.",
+   "minutes": 7,
+   "publishedAt": "2026-12-23T17:13:01+05:30"
+  },
+  {
    "slug": "website-security-audit-report",
    "name": "Security audit report",
    "title": "Website Security Audit Report: How to Read One",
