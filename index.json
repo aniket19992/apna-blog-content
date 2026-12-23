@@ -2,6 +2,25 @@
  "version": 1,
  "posts": [
   {
+   "slug": "website-security-audit-report",
+   "name": "Security audit report",
+   "title": "Website Security Audit Report: How to Read One",
+   "excerpt": "A website security audit report only helps if you can read it and act on it. Here is what it should contain, what it misses, and how to check the fixes.",
+   "section": "Security",
+   "tags": [
+    "website security audit report",
+    "security audit",
+    "web security",
+    "OWASP",
+    "DPDP",
+    "business website"
+   ],
+   "date": "23 December 2026",
+   "imageAlt": "A business owner and a consultant review a printed report together across a desk in a bright Pune office.",
+   "minutes": 8,
+   "publishedAt": "2026-12-23T08:13:19+05:30"
+  },
+  {
    "slug": "cloud-deployment-models",
    "name": "Cloud deployment models",
    "title": "Cloud Deployment Models: A Plain Guide",

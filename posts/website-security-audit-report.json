@@ -1,0 +1,275 @@
+{
+ "name": "Security audit report",
+ "title": "Website Security Audit Report: How to Read One",
+ "excerpt": "A website security audit report only helps if you can read it and act on it. Here is what it should contain, what it misses, and how to check the fixes.",
+ "slug": "website-security-audit-report",
+ "section": "Security",
+ "tags": [
+  "website security audit report",
+  "security audit",
+  "web security",
+  "OWASP",
+  "DPDP",
+  "business website"
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "title": "What a website security audit report is",
+   "navLabel": "What it is",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A website security audit report is the written record of someone testing your website or web application for weaknesses. It tells you what was looked at, what was found, how serious each problem is, and what should be done about it. If you run a business and have paid for an audit, this document is what you actually receive."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Many owners get a report, see a long list of technical words, and file it away. That wastes the money. A good report is a work plan, and you do not need to be a developer to judge whether it is a good one. You need to know what a usable report contains, what it cannot tell you, and how to confirm that the fixes were done."
+    },
+    {
+     "kind": "paragraph",
+     "text": "This post explains those three things in plain terms. It is general guidance, not legal advice, and where a rule is mentioned we point you to the place to check it."
+    }
+   ]
+  },
+  {
+   "id": "what-it-contains",
+   "title": "What a usable report contains",
+   "navLabel": "Contents",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Practitioner guidance on audit reports is fairly consistent. It is advice rather than an official rule, but it is a sensible yardstick. When a report lands on your desk, look for the parts below."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Scope",
+       "text": "A clear statement of which sites, subdomains, apps and environments were tested, and on which dates. Everything else in the report depends on this."
+      },
+      {
+       "title": "Findings with evidence",
+       "text": "Each problem should come with proof, such as the page or request where it was found and how it was reproduced. A finding with no evidence is only an opinion."
+      },
+      {
+       "title": "Risk rating",
+       "text": "Each finding should be rated, for example high, medium or low, with a reason. The rating tells you what to fix first."
+      },
+      {
+       "title": "Fix list with owners and deadlines",
+       "text": "Each fix should say what to change, who is responsible and by when. Without owners and dates, a list of fixes tends to stay a list."
+      },
+      {
+       "title": "What was not tested",
+       "text": "A good report says plainly what was left out. This stops you from assuming that silence means safety."
+      },
+      {
+       "title": "Re-test result",
+       "text": "A final check showing that the fixes worked. Check that a re-test is included, because without one you cannot tell the fixes worked."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If a report is missing the scope or the re-test, ask the auditor for them before you pay the final invoice."
+    },
+    {
+     "kind": "cta",
+     "text": "If you have a report you cannot make sense of, or you are not sure what to ask an auditor for, we are happy to talk it through on a free consultation call. It costs nothing and carries no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "scope-and-limits",
+   "title": "Scope, limits and what a report cannot promise",
+   "navLabel": "Scope and limits",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A report covers only what was agreed in writing. One common example is a subdomain that nobody named in the scope. The auditor never tests it, the report says nothing about it, and the owner assumes it was checked. Before the audit starts, list every address, app and login area your business uses, including old campaign pages and staging copies."
+    },
+    {
+     "kind": "paragraph",
+     "text": "An audit is also a snapshot. It describes the scope tested on the dates tested. A new plugin, a code change or a new integration next month can open a new gap. So a clean report is good news about that moment, not a guarantee that the site is safe from now on."
+    },
+    {
+     "kind": "quote",
+     "text": "A report describes what was tested, on which dates. It is not a safety seal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The same applies to certificates. For Indian government websites, a security audit clearance is a step before going live. The government web guidelines (GIGW 3.0) also ask for periodic audits, at least yearly or after source code changes. Those rules apply to government sites, not to private firms, and the page is worth checking for the current wording. For a private business, a certificate is not a general badge that says the site is secure."
+    }
+   ]
+  },
+  {
+   "id": "scanner-or-audit",
+   "title": "Scanner output is not the same as an audit",
+   "navLabel": "Scanner vs audit",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Some reports are simply the output of an automated scanner with a company logo on top. Scanners are useful. They find known problems quickly, such as outdated software or missing security settings. But vendors who write about this draw a line between automated scans and manual testing, where a person tries to misuse the site the way an attacker would. Treat that as opinion from sellers, but it matches common sense: a tool cannot understand your business rules."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The same goes for letter grades. A grade from A to F is a quick summary from a tool. It is not an audit, and a good grade on one test says little about whether a customer can see another customer's orders."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "The report is mostly a tool export with no explanation in plain words",
+      "Findings have no evidence, only a name and a score",
+      "There is no scope page or list of what was not tested",
+      "The only headline is a grade or a pass mark",
+      "There is no re-test after fixes",
+      "Nobody is named as responsible for any fix"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you see several of these, ask the auditor what manual testing was done and on which parts of the site."
+    }
+   ]
+  },
+  {
+   "id": "owasp-and-rules",
+   "title": "OWASP categories and Indian rules, briefly",
+   "navLabel": "OWASP and rules",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many reports group findings under the OWASP Top 10. The current edition is 2025, so check that your report is not using an older list. The categories include broken access control, security misconfiguration, software supply chain failures, cryptographic failures, injection, insecure design, authentication failures, integrity failures, logging and alerting failures, and mishandling of exceptional conditions. OWASP describes the list as an awareness document. It is not a test standard, so a report that only says it checked the Top 10 does not tell you much about depth."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On the legal side, India's Digital Personal Data Protection Rules 2025 were notified on 13 November 2025. Secondary summaries say Rule 6 covers reasonable security safeguards such as encryption or masking, access controls, logging and monitoring, backups, and security terms in contracts with processors. The same summaries say different parts apply from different dates, and mention a penalty for failing to keep reasonable safeguards. Please read the Gazette notification and the MeitY site for exact wording, dates and penalties, and ask a lawyer how it applies to you."
+    },
+    {
+     "kind": "paragraph",
+     "text": "CERT-In also published Comprehensive Cyber Security Audit Policy Guidelines dated 25 July 2025. They deal with the roles of auditors and the organisation being audited. Summaries say the scope should be approved by senior management and tools authorised in writing. Read the guideline itself on the CERT-In site. We would not assume that every private company must use a particular type of auditor. Check which directions apply to your organisation."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "A simple security checklist to work through first",
+       "to": "/blogs/website-security-checklist-for-small-business"
+      },
+      {
+       "text": "What we build and secure for businesses",
+       "to": "/services"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acting-on-it",
+   "title": "How to act on the report",
+   "navLabel": "Acting on it",
+   "blocks": [
+    {
+     "kind": "diagram",
+     "title": "From report to closed findings",
+     "steps": [
+      "Confirm scope matches your list",
+      "Sort findings by risk",
+      "Assign owner and date",
+      "Fix and record the change",
+      "Re-test and sign off"
+     ]
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Check the scope first",
+       "text": "Compare the scope page with your own list of sites, apps and logins. If something is missing, ask for it to be tested or note it as a known gap."
+      },
+      {
+       "title": "Fix the high risks first",
+       "text": "Start with findings rated high, especially those about login, access to other users' data and payments. Leave cosmetic items for later."
+      },
+      {
+       "title": "Give every fix an owner",
+       "text": "Name one person per fix, whether inside your team or your developer, and a date. Ask for a short note on what was changed."
+      },
+      {
+       "title": "Ask for a re-test",
+       "text": "Request that the auditor test the same findings again and update the report. Keep both versions."
+      },
+      {
+       "title": "Set the next review",
+       "text": "Plan another check after major changes, such as a redesign, a new payment flow or new integrations."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "On cost, we will not quote a figure. Audit prices depend on the size of the site, the number of user roles and integrations, and how much manual testing is included. Ask for a written scope and a quote against it, and compare quotes on the same scope."
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "title": "Common questions and next steps",
+   "navLabel": "FAQ",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Does a security audit certificate mean my site is safe?",
+       "a": "No. It describes the scope tested on the dates tested. New changes can introduce new problems. For government sites, the audit clearance is a step before launch, not a general safety seal."
+      },
+      {
+       "q": "Is a scanner report the same as an audit?",
+       "a": "Not quite. Scanners are useful for known issues, but a fuller audit usually includes manual testing and an explanation of each finding. Ask what was tested by hand."
+      },
+      {
+       "q": "Is a security audit compulsory for a private business in India?",
+       "a": "We cannot give a general answer. Government websites have their own audit rules. For a private business, it depends on your sector and the directions that apply to you, so check with CERT-In material and a legal adviser."
+      },
+      {
+       "q": "How often should we audit?",
+       "a": "The yearly and six-monthly schedules in government guidelines apply to government bodies. For a private site, we recommend a fresh check after major changes, and a regular review you can afford to keep."
+      },
+      {
+       "q": "What should I ask for before the audit starts?",
+       "a": "A written scope, permission for the tools to be used, a sample report format, and a commitment to a re-test after fixes."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The report is only the start. The value comes from the fixes and the re-test that proves them. Keep the scope honest, ask for evidence, and treat the document as a plan with owners and dates."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See the websites and products we have built",
+       "to": "/work"
+      },
+      {
+       "text": "How a business website is chosen and built",
+       "to": "/blogs/nextjs-vs-wordpress-for-business-website"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you want help building or tightening a site that a team relies on, see how we work across build, automate and secure.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "23 December 2026",
+ "imageAlt": "A business owner and a consultant review a printed report together across a desk in a bright Pune office."
+}
