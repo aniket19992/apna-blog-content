@@ -1,0 +1,282 @@
+{
+ "name": "Security audit cost",
+ "title": "Website Security Audit Cost in India Explained",
+ "excerpt": "What a website security audit costs in India, why quotes differ so widely, and how to compare them: scope, manual testing, empanelment and re-tests.",
+ "slug": "website-security-audit-cost",
+ "section": "Security",
+ "tags": [
+  "website security audit cost",
+  "security audit",
+  "VAPT",
+  "CERT-In",
+  "small business"
+ ],
+ "sections": [
+  {
+   "id": "why-quotes-differ",
+   "title": "Why website security audit quotes differ so much",
+   "navLabel": "Why quotes differ",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you ask three firms for a website security audit cost, you may get three numbers that look unrelated. One says Rs 15,000. Another says Rs 80,000. A third says several lakh. Owners often assume someone is overcharging or someone is cutting corners. Sometimes that is true. More often, the three firms are quoting three different products under one name."
+    },
+    {
+     "kind": "paragraph",
+     "text": "We want to help you read those quotes. This post does not give you one average price, because we could not find a trustworthy one. Every figure we came across is published by a firm that sells audits, and the ranges conflict. What we can do is explain what moves the price, what to ask for in writing, and how to check an auditor before you pay."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Here is a sense of how wide the published ranges are. Qualysec, a vendor, lists Rs 25,000 to Rs 8.5 lakh for a web application audit in 2026, and its own page puts a full web application audit at roughly Rs 75,000 and up. Other vendors publish much lower or narrower ranges, and some of those pages mix security with general website audits or cover only a basic ecommerce check. Treat all published figures as indicative, not as benchmarks, and check the current rate with each firm."
+    },
+    {
+     "kind": "paragraph",
+     "text": "The gap between the low and high end is not noise. It tells you that scope and method decide the price far more than the word audit does."
+    }
+   ]
+  },
+  {
+   "id": "what-you-are-buying",
+   "title": "What you are actually buying",
+   "navLabel": "Types of audit",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Before comparing rupees, make sure you are comparing the same thing. Four different products get sold as a security audit, and they are priced very differently."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "Automated scan",
+       "text": "A tool is run against your site and produces a list of findings. It is quick and cheap, and it is a useful first look. On its own, it is not a full audit."
+      },
+      {
+       "title": "Penetration test",
+       "text": "A person tries to break into your site the way an attacker would, using tools and manual effort. It costs more because skilled time is the main expense."
+      },
+      {
+       "title": "VAPT",
+       "text": "Vulnerability assessment and penetration testing, bundled. It usually means a scan to find weak points plus manual testing to confirm which ones can really be used."
+      },
+      {
+       "title": "CERT-In style audit",
+       "text": "An audit carried out by an organisation on the CERT-In empanelled list, with a formal report. Some buyers need this for procurement or compliance reasons."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A common claim is that a security audit is just a scanner run. That is wrong. CERT-In's auditor guidelines (version 3.0, May 2018) say that solely tool-based testing should be discouraged, and the more recent CERT-In Comprehensive Cyber Security Audit Policy Guidelines (version 1.0, 25 July 2025) repeat the point. Read the current document on cert-in.org.in before you rely on either."
+    },
+    {
+     "kind": "paragraph",
+     "text": "So when one quote is far below the others, the first question is simple: is this a scan with a report, or is a person testing the site by hand?"
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure what scope to ask for, or how to read the quotes you already have? Talk it through with us on a free consultation call. It is a first conversation about your problem, at no cost and with no commitment.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "what-drives-cost",
+   "title": "What drives the price",
+   "navLabel": "Cost drivers",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "The price of a website security audit depends on a handful of things. If a quote does not tell you how it handled each one, ask."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Scope of the target",
+       "text": "A five-page brochure site is a smaller job than a site with customer logins, payments or APIs. Each extra login role, form or integration adds testing time. Ask exactly which URLs, apps and servers are included."
+      },
+      {
+       "title": "Manual versus automated testing",
+       "text": "Qualysec, a vendor, attributes the spread in price to the amount of manual testing and the seniority of the tester. That is a vendor view, but it matches how the work is done: people cost more than software."
+      },
+      {
+       "title": "Servers and hosting",
+       "text": "Some quotes cover only the application. Others include the server, the database and the hosting setup. A narrower scope is cheaper but leaves parts untested."
+      },
+      {
+       "title": "Depth of the report",
+       "text": "A list of findings is one thing. A report with proof, risk ratings and clear fix instructions takes more effort to write, and it is the part you will actually use."
+      },
+      {
+       "title": "Re-testing after fixes",
+       "text": "Some vendors offer a free re-test after you fix the problems. That is a vendor term, not a rule. Check what any quote says about re-tests, how many are included and within what period."
+      },
+      {
+       "title": "Tax",
+       "text": "One vendor quotes 18 percent GST on top. We could not confirm the current rate for audit services, so ask whether the quote includes GST and check the current tax rules."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Put differently: a low number usually means a narrow scope, mostly automated testing, or a thin report. A high number usually means a wide scope, senior manual testing, or a formal certificate. Neither is automatically right for you."
+    }
+   ]
+  },
+  {
+   "id": "compare-quotes",
+   "title": "How to compare quotes and check the auditor",
+   "navLabel": "Comparing quotes",
+   "blocks": [
+    {
+     "kind": "diagram",
+     "title": "A simple path from need to signed quote",
+     "steps": [
+      "Decide why you need the audit",
+      "List what the site does",
+      "Ask for scope in writing",
+      "Check the auditor",
+      "Compare like for like"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Start with the reason. Are you doing this because a customer asked, because you handle payments or personal data, because you are about to launch, or because you simply want to know where you stand? A launch check on a small site may need a scoped manual test. A buyer who demands a formal certificate needs something else."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Next, write down what the site does: logins, forms, payment pages, admin panel, third-party integrations, the server it runs on. Give the same list to every firm. Quotes only compare fairly when every firm is pricing the same list."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Then check the auditor. If you need a CERT-In empanelled firm, do not rely on a badge on a website or a third-party list. CERT-In publishes the list of empanelled organisations as a PDF on its official site, at cert-in.org.in. Open it directly and look for the firm by name. CERT-In's policy guidance also says the owner of the website content can choose any auditing organisation on that list, under its own procurement rules. The guidelines were issued as version 1.0 on 25 July 2025, so re-check the current text on the official site."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Be careful with marketing claims. A line such as a report from an empanelled firm is accepted by all regulators is vendor marketing, and we could not confirm it. If a regulator or a customer requires a specific kind of report, ask them directly what they accept."
+    }
+   ]
+  },
+  {
+   "id": "cta-mid",
+   "title": "Questions to put to every auditor",
+   "navLabel": "Questions to ask",
+   "blocks": [
+    {
+     "kind": "signs",
+     "items": [
+      "The quote does not say which URLs, apps or servers are in scope.",
+      "The price is given without saying whether testing is manual, automated or both.",
+      "No sample report is offered, so you cannot see what you will receive.",
+      "There is no mention of what happens after fixes, such as a re-test.",
+      "The firm claims empanelment but cannot be found on the official CERT-In list.",
+      "The quote is far below every other one and the firm cannot explain why."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Another useful habit is to ask what standard the testers work from. The OWASP Top 10 is the common list of web application risks. The 2025 edition has Broken Access Control first and Security Misconfiguration moved up to second; the official list is at owasp.org/Top10. A good auditor should be able to explain how their testing maps to it, in plain words. Do not treat it as the whole standard, though. The July 2025 CERT-In guidelines reportedly say that limited lists such as the OWASP Top 10 should not be treated as the standard or reference for an audit, so a CERT-In style audit is expected to go beyond it."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "How to read the report you receive",
+       "to": "/blogs/website-security-audit-report"
+      },
+      {
+       "text": "A practical security checklist to run first",
+       "to": "/blogs/website-security-checklist-for-small-business"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "do-you-need-one",
+   "title": "Do you need a formal audit at all?",
+   "navLabel": "Do you need one?",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Some sites say every Indian business must get a CERT-In audit. That is disputed. CERT-In's policy document assigns responsibility for auditing website software and data to the site owner, and a vendor says organisations must undergo periodic audits. Whether your business is legally bound depends on your sector and your regulators. We have not confirmed it for any specific case, so speak to a lawyer or your regulator before assuming either way. We are not giving legal advice here."
+    },
+    {
+     "kind": "paragraph",
+     "text": "For many small businesses, a sensible order is to fix the basics first, then book a scoped test. Basics mean updated software, strong admin passwords, limited admin access and backups. Paying for an audit while known gaps remain open is an expensive way to be told what you already know."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Also remember that an audit is a snapshot. It describes the site on the day it was tested. If you add a payment page or change your hosting next month, the result is no longer complete. Plan for a re-check after major changes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you are also rebuilding your site, it can be cheaper to think about security during the build than to audit afterwards. Our services cover building websites and web apps, and securing them, and the person who scopes the work is the person who builds it."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "What is the average website security audit cost in India?",
+       "a": "We would not trust any single average. Published figures come from firms that sell audits, and they range from about Rs 10,000 for a basic ecommerce check to several lakh for a large web application. Scope and testing method explain most of the gap. Ask for quotes against the same written scope."
+      },
+      {
+       "q": "Is an automated scan enough?",
+       "a": "A scan is a reasonable first look, but CERT-In's auditor guidelines say solely tool-based testing should be discouraged. Manual testing finds problems that tools miss."
+      },
+      {
+       "q": "How do I check that a firm is CERT-In empanelled?",
+       "a": "Open the official list of empanelled organisations, which is a PDF on cert-in.org.in, and look for the firm by name. Do not rely on a logo on the firm's own site or on a third-party directory."
+      },
+      {
+       "q": "Should I check if GST is included?",
+       "a": "Yes. One vendor quotes 18 percent GST on top of its price. We could not confirm the current rate for audit services, so ask each firm whether the quote includes GST and check current tax rules."
+      },
+      {
+       "q": "Does the audit fee include re-testing after fixes?",
+       "a": "Not always. Some vendors offer a free re-test, but that is their own term. Ask how many re-tests are included and for how long after the report."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "next-steps",
+   "title": "What to do next",
+   "navLabel": "Next steps",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A fair website security audit cost is the one that matches your scope, uses manual testing where it matters, and comes from an auditor you have verified. Write the scope down, send it to two or three firms, and compare the answers line by line. Prices change, so check the current rate with each firm rather than relying on any figure in a blog, including those quoted above."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services, including building and securing sites",
+       "to": "/services"
+      },
+      {
+       "text": "Client work we have shown publicly",
+       "to": "/work"
+      },
+      {
+       "text": "What a website redesign costs in India",
+       "to": "/blogs/website-redesign-cost-india"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you want to see what we build and how we work, start with our services.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "24 December 2026",
+ "imageAlt": "A woman in a cotton kurta sits at a desk by a window in a small office, reviewing a printed document while a colleague stands behind her."
+}
