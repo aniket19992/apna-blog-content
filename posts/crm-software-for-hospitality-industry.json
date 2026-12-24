@@ -1,0 +1,264 @@
+{
+ "name": "Hospitality CRM",
+ "title": "CRM Software for Hospitality Industry: 7 Checks",
+ "excerpt": "Choosing CRM software for the hospitality industry in India? Seven checks on PMS links, guest data, DPDP duties and exit terms before you buy.",
+ "slug": "crm-software-for-hospitality-industry",
+ "section": "Product",
+ "tags": [
+  "CRM",
+  "hospitality",
+  "hotels",
+  "DPDP",
+  "guest data",
+  "software buying"
+ ],
+ "sections": [
+  {
+   "id": "crm-vs-pms",
+   "title": "First, know what a CRM does that your PMS does not",
+   "navLabel": "CRM vs PMS",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If you run a hotel, guest house or homestay, you have probably been pitched CRM software for the hospitality industry more than once. Most of the articles you will find are vendor lists. They rarely explain the basic difference between a CRM and the system you may already use, and they rarely help a non-technical owner decide what to ask before paying. This post gives you seven checks you can run yourself."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A property management system (PMS) runs the stay: rooms, rates, check-in, check-out and billing. A CRM looks after the relationship: who the guest is, how they found you, what they asked for last time, and whether anyone followed up after they left. Some products bundle both. Some do only one. Before you compare any product, write down which of these two jobs you actually need done."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A simple test helps. If your problem is double-booked rooms or messy invoices, you need a better PMS. If your problem is that repeat guests are treated like strangers, enquiries go cold, or only one staff member remembers who prefers which room, you need a CRM. Many owners buy a big bundle to solve a small problem and then use a fraction of it."
+    }
+   ]
+  },
+  {
+   "id": "seven-checks",
+   "title": "Seven checks before you buy",
+   "navLabel": "Seven checks",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Here are the checks we recommend, in the order we would run them. None needs technical knowledge. You only need to ask the vendor, then ask them to show you the answer on screen rather than describe it."
+    },
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "1. One clear guest profile",
+       "text": "Ask the vendor to show a guest who has stayed twice, with both stays, notes and messages on one screen. Claims such as duplicate guests being prevented automatically are marketing until you see it work on your own sample data."
+      },
+      {
+       "title": "2. Link to your PMS and billing",
+       "text": "A CRM that cannot read bookings from your PMS means your staff type everything twice. Ask exactly how the two connect, who maintains the link, and what happens when either side changes."
+      },
+      {
+       "title": "3. Follow-up through the channels guests use",
+       "text": "Many guests reply on WhatsApp or phone, not email. Ask which channels the CRM supports, and check the current rules and costs for messaging with the provider directly, because they change."
+      },
+      {
+       "title": "4. Simple tasks for your team",
+       "text": "A good CRM tells staff what to do today: call this enquiry back, thank this guest, check on that group booking. If it only stores records, it will be ignored within a month."
+      },
+      {
+       "title": "5. Reports you will read",
+       "text": "Ask for a report on repeat guests, enquiry sources and lost enquiries. Treat claims like AI predicting booking trends as something to be demonstrated, not accepted."
+      },
+      {
+       "title": "6. Guest data handling",
+       "text": "Where the data sits, who can see it, and what the vendor signs. We cover this in the next section because it matters more than owners expect."
+      },
+      {
+       "title": "7. Exit terms",
+       "text": "Can you export all guest data in a usable format, and can the vendor delete it when you leave? Few vendor articles mention this. Ask before you sign, not after."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Pick a few real situations from last month, such as a repeat guest, a cancelled group and an enquiry that never booked, and ask each vendor to walk through them. The vendor who handles your real cases well is usually better than the one with the longest feature list."
+    },
+    {
+     "kind": "cta",
+     "text": "If you are unsure whether you need a CRM, a PMS add-on or something built around your own process, we are happy to talk it through on a free consultation call.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "guest-data",
+   "title": "Guest data is personal data, and you are responsible for it",
+   "navLabel": "Guest data",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Booking details and ID details are personal data. Under India's data protection law, a hotel that decides why and how it collects guest data is a Data Fiduciary, which is the party carrying the main responsibility. A CRM vendor that handles that data for you is a Data Processor. Sources we reviewed say a written contract with the processor is needed. Please confirm this with your lawyer against the Act itself, as this post is not legal advice."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On timing, the Digital Personal Data Protection Rules, 2025 were notified through G.S.R. 846(E) with phased dates. The main duties for businesses begin about 18 months after notification, which works out to around 13 May 2027. That date is arithmetic from the gazette date, and some sources say 14 May. Check the gazette. The rules are not fully in force today, but a CRM you buy now will still be in use when they are."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Say what you collect and why",
+       "text": "The privacy notice should itemise the data collected, the specific purposes, and how a guest can withdraw consent or complain. Check that the CRM lets you store this clearly."
+      },
+      {
+       "title": "Be careful with consent",
+       "text": "One check-in form covering everything is a disputed approach. Some sources suggest separate purposes, such as marketing messages, may need separate consent. Ask your lawyer, and ask the vendor whether consent can be recorded by purpose."
+      },
+      {
+       "title": "Set retention windows",
+       "text": "Personal data should be erased once its purpose is met, unless law requires you to keep it. The Act sets no fixed periods, so you must define your own and need a CRM that can delete on request or on schedule."
+      },
+      {
+       "title": "Plan for breaches, including the vendor's",
+       "text": "The Rules require notice to the Data Protection Board and affected people without undue delay. Ask the vendor how they would tell you about a breach on their side, and how quickly."
+      },
+      {
+       "title": "Ask where data is stored",
+       "text": "The Act permits transfer abroad except to countries the Centre restricts, and sector rules such as RBI payment data rules can override. Verify against the official text, and ask where the vendor hosts your data."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta-mid",
+   "title": "Where owners usually get stuck",
+   "navLabel": "Common snags",
+   "blocks": [
+    {
+     "kind": "signs",
+     "items": [
+      "Staff keep a separate Excel sheet or WhatsApp group because the CRM is too slow to use.",
+      "The vendor cannot show a data export during the demo.",
+      "Pricing is quoted without saying what it depends on, such as guest count, properties or modules.",
+      "The vendor has no written contract covering how guest data is handled.",
+      "Repeat guests still get asked for the same details at every check-in."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If two or three of these appear during a trial, pause. It is cheaper to walk away before data migration than after."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Software for hotels and guest houses compared",
+       "to": "/blogs/software-solutions-for-the-hospitality-industry"
+      },
+      {
+       "text": "How to choose a CRM for a service business",
+       "to": "/blogs/best-crm-for-a-growing-service-business"
+      },
+      {
+       "text": "How software systems connect through APIs",
+       "to": "/blogs/how-api-integration-works"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "billing-and-costs",
+   "title": "Billing, tax and cost: what to verify and what to leave to your CA",
+   "navLabel": "Billing and cost",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Many CRM pitches in India mention GST billing. Keep a clear line: tax invoicing is usually the PMS or accounting system's job, and the CRM should read from it. Whatever the vendor says, have your chartered accountant confirm how invoices are produced."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Some points from our reading, all to be confirmed with your CA and the official notifications. Under notification 15/2025-CT(R), room tariffs up to Rs 7,500 attract 5% GST without input tax credit, and this includes rooms priced under Rs 1,000. Rooms above Rs 7,500 attract 18% with input tax credit. This applies from 22 September 2025. Do not rely on older articles that show rooms under Rs 1,000 as nil, because that exemption was removed earlier, and please confirm the current position with your CA. The old 12% room slab is also outdated, so be wary of any article or demo still showing it. A limited input credit change for 5% hotels from 1 November 2026 is reported under notification N/N 06/2026-CT(R); read the notification itself."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Restaurant GST rates and SAC code details are described differently by different sources, so we are not going to settle them here. E-invoicing is reported to apply to B2B invoices above a turnover threshold, not to ordinary guest bills; check the current threshold on the e-invoice portal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "On price, we cannot give you a reliable figure for CRM software in India. Ask for a current written quote and find out what the price depends on: number of properties, number of users or guests, modules, WhatsApp or SMS charges, and support. Also ask what happens to the price at renewal."
+    }
+   ]
+  },
+  {
+   "id": "decision",
+   "title": "How to run the decision",
+   "navLabel": "Decision steps",
+   "blocks": [
+    {
+     "kind": "diagram",
+     "title": "A simple buying process",
+     "steps": [
+      "List your guest follow-up problems",
+      "Shortlist two or three vendors",
+      "Demo with your own cases",
+      "Review data contract and exit",
+      "Trial with one team",
+      "Decide and migrate"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "Keep the trial small. One property, one front-desk team and one month is enough to see whether staff actually use it. If your needs do not fit any off-the-shelf product, for instance because your booking flow is unusual, a custom build or a link between existing tools may be the better route. We design, build and automate software, including CRM, workflow automation and payment integrations, and the person who scopes the work is the person who builds it."
+    },
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Do small hotels and homestays need a CRM?",
+       "a": "Not always. If you have few repeat guests and one person handles all messages, a simple sheet may do. A CRM starts to help when several staff handle enquiries and guests are lost between conversations."
+      },
+      {
+       "q": "Is a CRM the same as a hotel management system?",
+       "a": "No. A PMS runs rooms, check-in and billing. A CRM manages the guest relationship and follow-up. Some products combine them, so check which parts you actually get."
+      },
+      {
+       "q": "Are DPDP rules already in force for hotels?",
+       "a": "The Rules were notified, but the main duties begin about 18 months later, around May 2027. Confirm the exact date from the gazette and take advice from your lawyer."
+      },
+      {
+       "q": "What should I ask about prices?",
+       "a": "Ask for a current written quote and what it depends on, such as properties, users, modules and messaging charges. Prices change, so we do not quote amounts here."
+      },
+      {
+       "q": "Can I take my guest data with me if I switch vendors?",
+       "a": "You should ask this before signing. Request a sample export and a written statement on deletion when the contract ends."
+      }
+     ]
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "See our services",
+       "to": "/services"
+      },
+      {
+       "text": "See our client work",
+       "to": "/work"
+      },
+      {
+       "text": "What API integration costs",
+       "to": "/blogs/api-integration-cost"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "If you want to see the kind of software we design and build, start with our services.",
+     "linkText": "Explore our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "24 December 2026",
+ "imageAlt": "A front desk manager in a neat blazer chats with a visiting couple across a wooden reception counter in a small hotel lobby."
+}
