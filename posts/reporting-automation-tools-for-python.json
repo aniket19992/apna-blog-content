@@ -1,0 +1,275 @@
+{
+ "name": "Python reporting tools",
+ "title": "Reporting Automation Tools for Python: 6 Picks",
+ "excerpt": "Six Python tools for automating Excel, PDF and dashboard reports, what each suits, and what owners should check before asking a developer to build one.",
+ "slug": "reporting-automation-tools-for-python",
+ "section": "Automation",
+ "tags": [
+  "reporting automation",
+  "python",
+  "excel reports",
+  "pdf reports",
+  "dashboards"
+ ],
+ "sections": [
+  {
+   "id": "before-you-pick",
+   "title": "Before you pick a Python tool",
+   "navLabel": "Before you pick",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "If someone on your team spends the first days of every month copying numbers into a spreadsheet, you have probably wondered whether reporting automation tools for Python could do it for them. They can. Python is a general programming language, and it has free libraries that read your data, shape it and write out an Excel file, a PDF or a live dashboard."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Most articles on this topic are written for developers and are full of code. This one is for the person who has to decide whether to build, who to ask and what to expect. We will go through six tools, what each is good for, and the questions worth asking before work starts."
+    },
+    {
+     "kind": "paragraph",
+     "text": "One point first. No single library does everything. The right tool depends on what your report looks like at the end: a formatted spreadsheet, a printable PDF, or a page people open in a browser. Choose the output first and the tool follows."
+    },
+    {
+     "kind": "diagram",
+     "title": "How a typical Python report runs",
+     "steps": [
+      "Connect to the data source",
+      "Clean and shape the data",
+      "Write the Excel, PDF or dashboard",
+      "Run on a schedule",
+      "Send or publish the result"
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "A common pattern is a few simple steps: connect to a database, tidy the data with pandas, then write the output file. The six tools below mostly sit in the third step."
+    }
+   ]
+  },
+  {
+   "id": "the-six-tools",
+   "title": "Six tools worth knowing",
+   "navLabel": "The six tools",
+   "blocks": [
+    {
+     "kind": "features",
+     "items": [
+      {
+       "title": "1. pandas for shaping the data",
+       "text": "pandas is the usual way to load, clean, group and total your data before it goes into a report. It can also write Excel files, usually through openpyxl (or a similar library such as XlsxWriter). If you need formatting or formulas, you end up using one of those libraries directly. So treat pandas as the data step, not the whole report."
+      },
+      {
+       "title": "2. openpyxl for Excel files",
+       "text": "openpyxl reads and writes .xlsx files, including formulas, formatting and charts, and it does not need Excel installed on the machine. That makes it suitable for scheduled jobs on a server. Check the official openpyxl documentation for current details before your developer commits to it."
+      },
+      {
+       "title": "3. ReportLab for PDFs built in code",
+       "text": "ReportLab builds PDFs directly from code, with tables, page splitting and repeated header rows. It suits reports with a fixed, structured layout such as statements or schedules. Your developer should confirm the current version and licence on PyPI and reportlab.com."
+      },
+      {
+       "title": "4. WeasyPrint for PDFs from HTML",
+       "text": "WeasyPrint turns HTML and CSS into a PDF. It is a good fit when your report already exists as a web page or an email template, because the same design can be reused. It needs system components as well as a normal Python install, so ask your developer to check the current requirements in the WeasyPrint documentation, and to test your actual template."
+      },
+      {
+       "title": "5. Streamlit for dashboards",
+       "text": "Streamlit is an open-source Python framework for interactive apps and dashboards. It suits cases where people want to filter and explore data rather than receive a fixed file. It has a Community Cloud deployment option, and its official documentation is the place to check current terms."
+      },
+      {
+       "title": "6. Schedule or cron for timing",
+       "text": "Python libraries such as Schedule, or the cron system on a server, run report generation at set times. They are not report tools themselves, but without them someone still has to press a button every month."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "You will rarely use just one. A monthly sales pack might use pandas to prepare numbers, openpyxl for the Excel version, WeasyPrint for the PDF that goes to the owner, and cron to run it all on the first of the month."
+    },
+    {
+     "kind": "cta",
+     "text": "Not sure which output suits your report? Tell us what you produce today and who reads it, and we will talk through the options on a free consultation call.",
+     "linkText": "Book a free call",
+     "href": "https://www.apnaproject.com/contact"
+    }
+   ]
+  },
+  {
+   "id": "choose-by-output",
+   "title": "Choose by the output you need",
+   "navLabel": "Choose by output",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A simple way to decide is to ask who reads the report and what they do with it."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Finance team that edits numbers",
+       "text": "They want Excel. Use pandas with openpyxl, and keep the formulas visible so people can trust the file."
+      },
+      {
+       "title": "Owner or client who just reads",
+       "text": "They want a PDF. Use WeasyPrint if the report already exists as HTML, or ReportLab if the layout is strict and built from tables."
+      },
+      {
+       "title": "Managers who want to explore",
+       "text": "They want a dashboard. Streamlit lets a developer build one in Python without a separate web front end, though someone has to host it."
+      },
+      {
+       "title": "Everyone, but already in Microsoft tools",
+       "text": "Look at whether Power BI covers the need before writing code. We have a separate plain guide on automating reports with Power BI, and it is worth comparing."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "One pitfall to know about with Excel. openpyxl stores formulas but does not calculate them. If a file was never opened in Excel, reading the calculated values can return nothing. A developer who knows this will either write the values directly or plan around it. If yours does not mention it, ask."
+    }
+   ]
+  },
+  {
+   "id": "what-to-avoid",
+   "title": "Claims to be careful with",
+   "navLabel": "Claims to avoid",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "A few statements come up often in articles and sales pitches. They are worth questioning."
+    },
+    {
+     "kind": "signs",
+     "items": [
+      "Python reports cost nothing. Only the libraries are free. Setup, scheduling, hosting and upkeep take time and money, so ask for quotes rather than assuming.",
+      "One library does everything. Excel, HTML-to-PDF and code-built PDFs are usually handled by different tools.",
+      "pandas alone makes Excel reports. It usually writes Excel through openpyxl (or a similar library such as XlsxWriter), and formatted output needs one of those libraries.",
+      "Datapane is the easy choice. It is no longer actively maintained, and its final release is 0.17.0, so it is a poor pick for something new.",
+      "A script that runs on one laptop is a system. A schedule needs a machine that stays on, such as a server or cloud instance."
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "The last point matters most for owners. A report that depends on one person's laptop being open on the first of the month is not automated, only moved. Decide early where the job will run and who is responsible when it fails."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Reporting automation best practices in eight rules",
+       "to": "/blogs/reporting-automation-best-practices"
+      },
+      {
+       "text": "Reporting tools for teams that live in Excel",
+       "to": "/blogs/reporting-automation-tools-for-excel"
+      },
+      {
+       "text": "Moving data between systems with pipelines",
+       "to": "/blogs/data-pipeline-management-tools"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hiring-and-upkeep",
+   "title": "Hiring help and keeping it running",
+   "navLabel": "Hiring and upkeep",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Python reporting is a good fit for a developer to build once and for your team to use afterwards. These are the questions we recommend you ask anyone you hire, including us."
+    },
+    {
+     "kind": "steps",
+     "items": [
+      {
+       "title": "Ask where the data comes from",
+       "text": "A database, a spreadsheet, an accounting tool or an API each need different handling. Access and permissions are often the slowest part."
+      },
+      {
+       "title": "Ask where it runs",
+       "text": "Get a clear answer on the server or cloud service, who pays for it and who restarts it if it stops."
+      },
+      {
+       "title": "Ask what happens on failure",
+       "text": "Good setups send an alert when a report fails, rather than staying silent until someone notices the missing email."
+      },
+      {
+       "title": "Ask who maintains the libraries",
+       "text": "Libraries release updates and fix security issues. Someone should check them from time to time, which is why a maintenance plan matters."
+      },
+      {
+       "title": "Ask for the code and the notes",
+       "text": "You should own the code and have a short written explanation of how to run and change the report."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "We design, build and automate software, and workflow automation and data work are part of our services. The person who scopes the work is the person who builds it, so the questions above are answered by someone who will actually do it."
+    }
+   ]
+  },
+  {
+   "id": "faq-next-steps",
+   "title": "Common questions and next steps",
+   "navLabel": "FAQ and next steps",
+   "blocks": [
+    {
+     "kind": "faq",
+     "items": [
+      {
+       "q": "Do we need a developer to use these tools?",
+       "a": "For anything beyond a simple one-off script, yes. The libraries are free, but connecting your data, scheduling the job, hosting it and handling failures need technical work."
+      },
+      {
+       "q": "Is Python better than Power BI for reports?",
+       "a": "Neither wins in every case. Power BI suits interactive dashboards inside Microsoft tools. Python suits custom Excel or PDF output and scheduled jobs. Check Microsoft Learn for what Power BI supports today."
+      },
+      {
+       "q": "Which tool should we use for PDF reports?",
+       "a": "WeasyPrint is a good choice when the report already exists as HTML. ReportLab suits layouts built in code with tables and page breaks. Test your real template either way."
+      },
+      {
+       "q": "Can Python reports run automatically every month?",
+       "a": "Yes, with a scheduler such as cron or a Python scheduling library. The job needs a machine that stays on, such as a server or cloud instance."
+      },
+      {
+       "q": "What does it cost to set up?",
+       "a": "It depends on your data sources, the number of reports, hosting and upkeep. We do not quote a figure here. Get quotes from a few developers and compare what each includes."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "text": "If you want to try this yourself, pick one report that costs your team the most hours and automate only that. Write down the data source, the output and the person who receives it. That short note is enough to start a useful conversation with a developer."
+    },
+    {
+     "kind": "related",
+     "items": [
+      {
+       "text": "Our services for automation and data work",
+       "to": "/services"
+      },
+      {
+       "text": "Projects we have delivered",
+       "to": "/work"
+      },
+      {
+       "text": "What business automation can cost",
+       "to": "/blogs/how-much-does-business-automation-cost"
+      }
+     ]
+    },
+    {
+     "kind": "cta",
+     "text": "See the kinds of software and automation we build, or look at the projects we have delivered.",
+     "linkText": "See our services",
+     "href": "https://www.apnaproject.com/services"
+    }
+   ]
+  }
+ ],
+ "date": "25 December 2026",
+ "imageAlt": "Two people in an office in Pune look over printed reports together at a desk in late afternoon light."
+}

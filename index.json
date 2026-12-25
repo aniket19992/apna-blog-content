@@ -2,6 +2,24 @@
  "version": 1,
  "posts": [
   {
+   "slug": "reporting-automation-tools-for-python",
+   "name": "Python reporting tools",
+   "title": "Reporting Automation Tools for Python: 6 Picks",
+   "excerpt": "Six Python tools for automating Excel, PDF and dashboard reports, what each suits, and what owners should check before asking a developer to build one.",
+   "section": "Automation",
+   "tags": [
+    "reporting automation",
+    "python",
+    "excel reports",
+    "pdf reports",
+    "dashboards"
+   ],
+   "date": "25 December 2026",
+   "imageAlt": "Two people in an office in Pune look over printed reports together at a desk in late afternoon light.",
+   "minutes": 8,
+   "publishedAt": "2026-12-25T08:09:45+05:30"
+  },
+  {
    "slug": "website-security-audit-cost",
    "name": "Security audit cost",
    "title": "Website Security Audit Cost in India Explained",
